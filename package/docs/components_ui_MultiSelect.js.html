@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="utf-8">
+    <title>components/ui/MultiSelect.js - Documentation</title>
+    
+    
+    <script src="scripts/prettify/prettify.js"></script>
+    <script src="scripts/prettify/lang-css.js"></script>
+    <!--[if lt IE 9]>
+      <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+    <link type="text/css" rel="stylesheet" href="styles/prettify.css">
+    <link type="text/css" rel="stylesheet" href="styles/jsdoc.css">
+    <script src="scripts/nav.js" defer></script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<input type="checkbox" id="nav-trigger" class="nav-trigger" />
+<label for="nav-trigger" class="navicon-button x">
+  <div class="navicon"></div>
+</label>
+
+<label for="nav-trigger" class="overlay"></label>
+
+<nav >
+    
+    
+    <h2><a href="index.html">Home</a></h2><h3>Modules</h3><ul><li><a href="module-AdditionalDetails.html">AdditionalDetails</a><ul class='methods'><li data-type='method'><a href="module-AdditionalDetails.html#~AdditionalDetails">AdditionalDetails</a></li><li data-type='method'><a href="module-AdditionalDetails.html#~GenericFileViewerModal">GenericFileViewerModal</a></li></ul></li><li><a href="module-ApprovalForm.html">ApprovalForm</a><ul class='methods'><li data-type='method'><a href="module-ApprovalForm.html#~ApprovalForm">ApprovalForm</a></li><li data-type='method'><a href="module-ApprovalForm.html#~GenericFileViewerModal">GenericFileViewerModal</a></li></ul></li><li><a href="module-ApproverSection.html">ApproverSection</a><ul class='methods'><li data-type='method'><a href="module-ApproverSection.html#~ApproverSection">ApproverSection</a></li><li data-type='method'><a href="module-ApproverSection.html#~ApproverSection">ApproverSection</a></li></ul></li><li></li><li><a href="module-AuthLogin.html">AuthLogin</a><ul class='methods'><li data-type='method'><a href="module-AuthLogin.html#~AuthLogin">AuthLogin</a></li><li data-type='method'><a href="module-AuthLogin.html#~cleanupSession">cleanupSession</a></li><li data-type='method'><a href="module-AuthLogin.html#~performAggressiveCleanup">performAggressiveCleanup</a></li></ul></li><li><a href="module-BlankLayout.html">BlankLayout</a><ul class='methods'><li data-type='method'><a href="module-BlankLayout.html#~BlankLayout">BlankLayout</a></li></ul></li><li><a href="module-CertificateDetails.html">CertificateDetails</a></li><li></li><li><a href="module-CityMaster.html">CityMaster</a></li><li><a href="module-CommentsHistory.html">CommentsHistory</a><ul class='methods'><li data-type='method'><a href="module-CommentsHistory.html#~CommentsHistory">CommentsHistory</a></li></ul></li><li><a href="module-CountryMaster.html">CountryMaster</a></li><li><a href="module-CustomTextField.html">CustomTextField</a></li><li><a href="module-Dashboard.html">Dashboard</a><ul class='methods'><li data-type='method'><a href="module-Dashboard.html#~Dashboard">Dashboard</a></li></ul></li><li><a href="module-DateWithNextDayConstraint.html">DateWithNextDayConstraint</a></li><li><a href="module-DependentSectionCard.html">DependentSectionCard</a><ul class='methods'><li data-type='method'><a href="module-DependentSectionCard.html#~DependentSectionCard">DependentSectionCard</a></li><li data-type='method'><a href="module-DependentSectionCard.html#~DependentSectionCard">DependentSectionCard</a></li></ul></li><li></li><li><a href="module-DocumentGrid.html">DocumentGrid</a><ul class='methods'><li data-type='method'><a href="module-DocumentGrid.html#~DocumentGrid">DocumentGrid</a></li><li data-type='method'><a href="module-DocumentGrid.html#~UploadAction">UploadAction</a></li><li data-type='method'><a href="module-DocumentGrid.html#~getEmpIdFromCookies">getEmpIdFromCookies</a></li><li data-type='method'><a href="module-DocumentGrid.html#~getFiles">getFiles</a></li><li data-type='method'><a href="module-DocumentGrid.html#~sortDocuments">sortDocuments</a></li><li data-type='method'><a href="module-DocumentGrid.html#~validate">validate</a></li><li data-type='method'><a href="module-DocumentGrid.html#~validateFile">validateFile</a></li></ul></li><li></li><li><a href="module-DocumentsDetails.html">DocumentsDetails</a><ul class='methods'><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li></ul></li><li></li><li></li><li><a href="module-EmployeeEfileDataHandlers.html">EmployeeEfileDataHandlers</a><ul class='methods'><li data-type='method'><a href="module-EmployeeEfileDataHandlers.html#~EmployeeEfile">EmployeeEfile</a></li><li data-type='method'><a href="module-EmployeeEfileDataHandlers.html#~EmployeeEfile">EmployeeEfile</a></li></ul></li><li></li><li><a href="module-EmployeeEfilePopup.html">EmployeeEfilePopup</a><ul class='methods'><li data-type='method'><a href="module-EmployeeEfilePopup.html#~EmployeeEfilePopup">EmployeeEfilePopup</a></li></ul></li><li><a href="module-EmployeeVisitForm.html">EmployeeVisitForm</a><ul class='methods'><li data-type='method'><a href="module-EmployeeVisitForm.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~GenericFileViewerModal">GenericFileViewerModal</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~calculateDuration">calculateDuration</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~formatTimestamp">formatTimestamp</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~getToColumnHtml">getToColumnHtml</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~stripNonEnglish">stripNonEnglish</a></li></ul></li><li><a href="module-Error.html">Error</a><ul class='methods'><li data-type='method'><a href="module-Error.html#~Error">Error</a></li></ul></li><li><a href="module-Footer.html">Footer</a><ul class='methods'><li data-type='method'><a href="module-Footer.html#~Footer">Footer</a></li></ul></li><li><a href="module-FullLayout.html">FullLayout</a><ul class='methods'><li data-type='method'><a href="module-FullLayout.html#~FullLayout">FullLayout</a></li></ul></li><li><a href="module-GenericTableGrid.html">GenericTableGrid</a><ul class='methods'><li data-type='method'><a href="module-GenericTableGrid.html#~GenericTableGrid">GenericTableGrid</a></li></ul></li><li><a href="module-Header.html">Header</a><ul class='methods'><li data-type='method'><a href="module-Header.html#~Header">Header</a></li></ul></li><li><a href="module-HeaderData.html">HeaderData</a></li><li><a href="module-HeaderSection.html">HeaderSection</a></li><li></li><li><a href="module-Icons.html">Icons</a><ul class='methods'><li data-type='method'><a href="module-Icons.html#~Icons">Icons</a></li></ul></li><li><a href="module-LivePreviewDropdown.html">LivePreviewDropdown</a></li><li><a href="module-Logo.html">Logo</a><ul class='methods'><li data-type='method'><a href="module-Logo.html#~Logo">Logo</a></li></ul></li><li><a href="module-ModuleRights.html">ModuleRights</a><ul class='methods'><li data-type='method'><a href="module-ModuleRights.html#~callSaveAndUpdateAPI">callSaveAndUpdateAPI</a></li><li data-type='method'><a href="module-ModuleRights.html#~fetchMenus">fetchMenus</a></li><li data-type='method'><a href="module-ModuleRights.html#~fetchRoles">fetchRoles</a></li><li data-type='method'><a href="module-ModuleRights.html#~funSetTableByRole">funSetTableByRole</a></li><li data-type='method'><a href="module-ModuleRights.html#~funSetTableByRole">funSetTableByRole</a></li></ul></li><li><a href="module-MultiSearchableSelect.html">MultiSearchableSelect</a></li><li></li><li><a href="module-NOC.html">NOC</a><ul class='methods'><li data-type='method'><a href="module-NOC.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-NOC.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-NOC.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-NOC.html#~getCookie">getCookie</a></li></ul></li><li></li><li></li><li></li><li><a href="module-OfficeOrderCard.html">OfficeOrderCard</a><ul class='methods'><li data-type='method'><a href="module-OfficeOrderCard.html#~OfficeOrderCard">OfficeOrderCard</a></li><li data-type='method'><a href="module-OfficeOrderCard.html#~OfficeOrderPage">OfficeOrderPage</a></li></ul></li><li><a href="module-OfficeOrderPreview.html">OfficeOrderPreview</a><ul class='methods'><li data-type='method'><a href="module-OfficeOrderPreview.html#~OfficeOrderPreview">OfficeOrderPreview</a></li><li data-type='method'><a href="module-OfficeOrderPreview.html#~base64ToBlob">base64ToBlob</a></li></ul></li><li><a href="module-OtpVerification.html">OtpVerification</a><ul class='methods'><li data-type='method'><a href="module-OtpVerification.html#~OtpVerification">OtpVerification</a></li><li data-type='method'><a href="module-OtpVerification.html#~addTrustedDevice">addTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~checkTrustedDevice">checkTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~clearOtpInputs">clearOtpInputs</a></li><li data-type='method'><a href="module-OtpVerification.html#~focusInput">focusInput</a></li><li data-type='method'><a href="module-OtpVerification.html#~forcePageRefresh">forcePageRefresh</a></li><li data-type='method'><a href="module-OtpVerification.html#~formatDate">formatDate</a></li><li data-type='method'><a href="module-OtpVerification.html#~formatTime">formatTime</a></li><li data-type='method'><a href="module-OtpVerification.html#~generateDeviceFingerprint">generateDeviceFingerprint</a></li><li data-type='method'><a href="module-OtpVerification.html#~getAuthHeaders">getAuthHeaders</a></li><li data-type='method'><a href="module-OtpVerification.html#~getDeviceInfo">getDeviceInfo</a></li><li data-type='method'><a href="module-OtpVerification.html#~getUsername">getUsername</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleKeyDown">handleKeyDown</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleOtpChange">handleOtpChange</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleOtpSubmit">handleOtpSubmit</a></li><li data-type='method'><a href="module-OtpVerification.html#~handlePaste">handlePaste</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleResendOtp">handleResendOtp</a></li><li data-type='method'><a href="module-OtpVerification.html#~registerCurrentTab">registerCurrentTab</a></li><li data-type='method'><a href="module-OtpVerification.html#~removeTrustedDevice">removeTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~skipOtpForTrustedDevice">skipOtpForTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~startOtpTimer">startOtpTimer</a></li></ul></li><li><a href="module-PageContainer.html">PageContainer</a><ul class='methods'><li data-type='method'><a href="module-PageContainer.html#~PageContainer">PageContainer</a></li></ul></li><li><a href="module-PurposeofVisit.html">PurposeofVisit</a></li><li><a href="module-QmsEsateApproval.html">QmsEsateApproval</a></li><li><a href="module-RemarksAndActions.html">RemarksAndActions</a><ul class='methods'><li data-type='method'><a href="module-RemarksAndActions.html#~RemarksAndActions">RemarksAndActions</a></li><li data-type='method'><a href="module-RemarksAndActions.html#~RemarksAndActions">RemarksAndActions</a></li></ul></li><li></li><li></li><li><a href="module-Router.html">Router</a><ul class='methods'><li data-type='method'><a href="module-Router.html#~DynamicComponent">DynamicComponent</a></li><li data-type='method'><a href="module-Router.html#~DynamicRouterProvider">DynamicRouterProvider</a></li><li data-type='method'><a href="module-Router.html#~RouteLoader">RouteLoader</a></li><li data-type='method'><a href="module-Router.html#~requireAuth">requireAuth</a></li></ul></li><li><a href="module-SaveandHold.html">SaveandHold</a><ul class='methods'><li data-type='method'><a href="module-SaveandHold.html#~GenericFileViewerModal">GenericFileViewerModal</a></li><li data-type='method'><a href="module-SaveandHold.html#~SaveandHold">SaveandHold</a></li><li data-type='method'><a href="module-SaveandHold.html#~calculateDuration">calculateDuration</a></li><li data-type='method'><a href="module-SaveandHold.html#~formatTimestamp">formatTimestamp</a></li><li data-type='method'><a href="module-SaveandHold.html#~getToColumnHtml">getToColumnHtml</a></li></ul></li><li><a href="module-Scrollbar.html">Scrollbar</a><ul class='methods'><li data-type='method'><a href="module-Scrollbar.html#~Scrollbar">Scrollbar</a></li></ul></li><li><a href="module-SearchableSelect.html">SearchableSelect</a></li><li><a href="module-Settings.html">Settings</a><ul class='methods'><li data-type='method'><a href="module-Settings.html#~Settings">Settings</a></li><li data-type='method'><a href="module-Settings.html#~decodeUserData">decodeUserData</a></li><li data-type='method'><a href="module-Settings.html#~getCookie">getCookie</a></li></ul></li><li><a href="module-Sidebar.html">Sidebar</a><ul class='methods'><li data-type='method'><a href="module-Sidebar.html#~Sidebar">Sidebar</a></li></ul></li><li><a href="module-SidebarItems.html">SidebarItems</a></li><li><a href="module-StateMaster.html">StateMaster</a></li><li><a href="module-TextEdit.html">TextEdit</a><ul class='methods'><li data-type='method'><a href="module-TextEdit.html#~TextEdit">TextEdit</a></li></ul></li><li><a href="module-Topbar;.html">Topbar;</a><ul class='methods'><li data-type='method'><a href="module-Topbar;.html#~Topbar">Topbar</a></li><li data-type='method'><a href="module-Topbar;.html#~getCookie">getCookie</a></li></ul></li><li><a href="module-UIComponents.html">UIComponents</a><ul class='methods'><li data-type='method'><a href="module-UIComponents.html#~DaysCell">DaysCell</a></li><li data-type='method'><a href="module-UIComponents.html#~OverdueBadge">OverdueBadge</a></li><li data-type='method'><a href="module-UIComponents.html#~PriorityIcon">PriorityIcon</a></li><li data-type='method'><a href="module-UIComponents.html#~ProfileAvatar">ProfileAvatar</a></li><li data-type='method'><a href="module-UIComponents.html#~ProgressBar">ProgressBar</a></li><li data-type='method'><a href="module-UIComponents.html#~SmartTooltip">SmartTooltip</a></li><li data-type='method'><a href="module-UIComponents.html#~getDaysAgo">getDaysAgo</a></li><li data-type='method'><a href="module-UIComponents.html#~getNumericDaysAgo">getNumericDaysAgo</a></li><li data-type='method'><a href="module-UIComponents.html#~getStatusColor">getStatusColor</a></li></ul></li><li><a href="module-components_Roadmap.html">components/Roadmap</a><ul class='methods'><li data-type='method'><a href="module-components_Roadmap.html#~Roadmap">Roadmap</a></li></ul></li><li><a href="module-src_components_UIShowcase.html">src/components/UIShowcase</a><ul class='methods'><li data-type='method'><a href="module-src_components_UIShowcase.html#~UIShowcase">UIShowcase</a></li></ul></li><li><a href="module-src_components_employeeEfile_employeeEfileData.html">src/components/employeeEfile/employeeEfileData</a></li><li></li><li><a href="module-src_components_ui.html">src/components/ui</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui.html#~AnimatedSlide">AnimatedSlide</a></li></ul></li><li></li><li></li><li><a href="module-src_components_ui_Alerts.html">src/components/ui/Alerts</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Alerts.html#~Alerts">Alerts</a></li></ul></li><li><a href="module-src_components_ui_Avatar.html">src/components/ui/Avatar</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Avatar.html#~Avatar">Avatar</a></li></ul></li><li><a href="module-src_components_ui_Badge.html">src/components/ui/Badge</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Badge.html#~Badge">Badge</a></li></ul></li><li><a href="module-src_components_ui_Button.html">src/components/ui/Button</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Button.html#~Button">Button</a></li><li data-type='method'><a href="module-src_components_ui_Button.html#~ButtonGroup">ButtonGroup</a></li><li data-type='method'><a href="module-src_components_ui_Button.html#~NavigationContainer">NavigationContainer</a></li></ul></li><li></li><li><a href="module-src_components_ui_Card.html">src/components/ui/Card</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Card.html#~Card">Card</a></li></ul></li><li><a href="module-src_components_ui_Checkbox.html">src/components/ui/Checkbox</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Checkbox.html#~Checkbox">Checkbox</a></li></ul></li><li><a href="module-src_components_ui_Checkboxes.html">src/components/ui/Checkboxes</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Checkboxes.html#~CommonCheckbox">CommonCheckbox</a></li></ul></li><li><a href="module-src_components_ui_DialogBox.html">src/components/ui/DialogBox</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_DialogBox.html#~DialogBox">DialogBox</a></li></ul></li><li><a href="module-src_components_ui_Input.html">src/components/ui/Input</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Input.html#~Input">Input</a></li></ul></li><li><a href="module-src_components_ui_Pagination.html">src/components/ui/Pagination</a></li><li><a href="module-src_components_ui_PriorityIcon.html">src/components/ui/PriorityIcon</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_PriorityIcon.html#~PriorityIcon">PriorityIcon</a></li></ul></li><li><a href="module-src_components_ui_TextArea.html">src/components/ui/TextArea</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_TextArea.html#~TextArea">TextArea</a></li></ul></li><li><a href="module-src_hooks_useUserMonitor.html">src/hooks/useUserMonitor</a></li><li><a href="module-src_pages_Inbox_Inbox.html">src/pages/Inbox/Inbox</a></li><li><a href="module-src_services_EnhancedDynamicDecryption.html">src/services/EnhancedDynamicDecryption</a><ul class='methods'><li data-type='method'><a href="module-src_services_EnhancedDynamicDecryption.html#~base64ToArrayBuffer">base64ToArrayBuffer</a></li><li data-type='method'><a href="module-src_services_EnhancedDynamicDecryption.html#~getAuthHeaders">getAuthHeaders</a></li></ul></li><li><a href="module-src_utils_decrypt.html">src/utils/decrypt</a><ul class='methods'><li data-type='method'><a href="module-src_utils_decrypt.html#~base64ToArrayBuffer">base64ToArrayBuffer</a></li></ul></li><li><a href="module-src_views_Menus_EFile.html">src/views/Menus/EFile</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DetailItem">DetailItem</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DetailItem">DetailItem</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DocumentStatus">DocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DocumentStatus">DocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~FileChip">FileChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~FileChip">FileChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~StatusChip">StatusChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~StatusChip">StatusChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~TableField">TableField</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~TableField">TableField</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getDocumentStatus">getDocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getDocumentStatus">getDocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInitials">getInitials</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInitials">getInitials</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInsuranceDisplay">getInsuranceDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInsuranceDisplay">getInsuranceDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getLTCDisplay">getLTCDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getLTCDisplay">getLTCDisplay</a></li></ul></li><li></li><li><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html">src/views/Menus/StaffAdditionalDetails/DependentDetails</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html#~DependentDetails">DependentDetails</a></li><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html#~useResponsive">useResponsive</a></li></ul></li><li><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html">src/views/Menus/StaffAdditionalDetails/ExperienceDetails</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html#~ExperienceDetails">ExperienceDetails</a></li><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html#~useResponsive">useResponsive</a></li></ul></li><li><a href="module-src_views_OfficeOrder_OfficeOrderTable.html">src/views/OfficeOrder/OfficeOrderTable</a><ul class='methods'><li data-type='method'><a href="module-src_views_OfficeOrder_OfficeOrderTable.html#~OfficeOrderTable">OfficeOrderTable</a></li></ul></li><li><a href="module-src_views_authentication_auth_encryption.html">src/views/authentication/auth/encryption</a><ul class='methods'><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.authenticateUser">authenticateUser</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.decryptGCM">decryptGCM</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.encryptECB">encryptECB</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getDecryptKeyFromCookies">getDecryptKeyFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getSessionIdFromCookies">getSessionIdFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getUserFromCookies">getUserFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.isUserAuthenticated">isUserAuthenticated</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.logoutUser">logoutUser</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~deleteCookie">deleteCookie</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~generate256BitKey">generate256BitKey</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~getAuthHeaders">getAuthHeaders</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~insertSessionData">insertSessionData</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~saveUserToCookies">saveUserToCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~setCookie">setCookie</a></li></ul></li><li><a href="module-useTracker.html">useTracker</a></li></ul><h3>Global</h3><ul><li><a href="global.html#API_STATIC_TOKEN">API_STATIC_TOKEN</a></li><li><a href="global.html#ActivityTab">ActivityTab</a></li><li><a href="global.html#CommonDataTable">CommonDataTable</a></li><li><a href="global.html#DateInput">DateInput</a></li><li><a href="global.html#DatePicker">DatePicker</a></li><li><a href="global.html#DatePickerField">DatePickerField</a></li><li><a href="global.html#DateRangePicker">DateRangePicker</a></li><li><a href="global.html#DocumentUpload">DocumentUpload</a></li><li><a href="global.html#DocumentsMain">DocumentsMain</a></li><li><a href="global.html#DocumentsTab">DocumentsTab</a></li><li><a href="global.html#DropZone">DropZone</a></li><li><a href="global.html#EmojiRating">EmojiRating</a></li><li><a href="global.html#FancyCircularLoader">FancyCircularLoader</a></li><li><a href="global.html#FeedbackTab">FeedbackTab</a></li><li><a href="global.html#FileUpload">FileUpload</a></li><li><a href="global.html#ImageUpload">ImageUpload</a></li><li><a href="global.html#InlineDateRangePicker">InlineDateRangePicker</a></li><li><a href="global.html#LoaderWrapper">LoaderWrapper</a></li><li><a href="global.html#Login2">Login2</a></li><li><a href="global.html#MenuListProps">MenuListProps</a></li><li><a href="global.html#MultiFileUpload">MultiFileUpload</a></li><li><a href="global.html#MultiSearchableSelect">MultiSearchableSelect</a></li><li><a href="global.html#MultiSelect">MultiSelect</a></li><li><a href="global.html#OverviewTab">OverviewTab</a></li><li><a href="global.html#PDF_ENDPOINT">PDF_ENDPOINT</a></li><li><a href="global.html#PRIORITY_TO_API_ID">PRIORITY_TO_API_ID</a></li><li><a href="global.html#Preview">Preview</a></li><li><a href="global.html#Profile">Profile</a></li><li><a href="global.html#Ring">Ring</a></li><li><a href="global.html#RingA">RingA</a></li><li><a href="global.html#RingB">RingB</a></li><li><a href="global.html#RingC">RingC</a></li><li><a href="global.html#RingD">RingD</a></li><li><a href="global.html#STATUS_TO_API_ID">STATUS_TO_API_ID</a></li><li><a href="global.html#Svg">Svg</a></li><li><a href="global.html#TASK_DETAIL_ENDPOINT">TASK_DETAIL_ENDPOINT</a></li><li><a href="global.html#TASK_SUMMARY_ENDPOINT">TASK_SUMMARY_ENDPOINT</a></li><li><a href="global.html#TaskCards">TaskCards</a></li><li><a href="global.html#Tooltip">Tooltip</a></li><li><a href="global.html#anchorOrigin">anchorOrigin</a></li><li><a href="global.html#base64ToBlob">base64ToBlob</a></li><li><a href="global.html#baseCardStyles">baseCardStyles</a></li><li><a href="global.html#customRoleColors">customRoleColors</a></li><li><a href="global.html#documents">documents</a></li><li><a href="global.html#emojiMap">emojiMap</a></li><li><a href="global.html#executeEncryptedApiCall">executeEncryptedApiCall</a></li><li><a href="global.html#fetchPDFDocument">fetchPDFDocument</a></li><li><a href="global.html#fetchTaskDetails">fetchTaskDetails</a></li><li><a href="global.html#fetchTaskSummary">fetchTaskSummary</a></li><li><a href="global.html#getAuthHeaders">getAuthHeaders</a></li><li><a href="global.html#getContentAnchorEl">getContentAnchorEl</a></li><li><a href="global.html#getEmployeeId">getEmployeeId</a></li><li><a href="global.html#getInitials">getInitials</a></li><li><a href="global.html#getSessionId">getSessionId</a></li><li><a href="global.html#handleChipDelete">handleChipDelete</a></li><li><a href="global.html#handleClearAll">handleClearAll</a></li><li><a href="global.html#mapApiTaskToTaskCard">mapApiTaskToTaskCard</a></li><li><a href="global.html#renderContent">renderContent</a></li><li><a href="global.html#renderSelectedCount">renderSelectedCount</a></li><li><a href="global.html#ringA">ringA</a></li><li><a href="global.html#ringB">ringB</a></li><li><a href="global.html#ringC">ringC</a></li><li><a href="global.html#ringD">ringD</a></li><li><a href="global.html#scrollbarStyles">scrollbarStyles</a></li><li><a href="global.html#selectedCount">selectedCount</a></li><li><a href="global.html#transformOrigin">transformOrigin</a></li><li><a href="global.html#useResponsive">useResponsive</a></li></ul>
+    
+</nav>
+
+<div id="main">
+    
+    <h1 class="page-title">components/ui/MultiSelect.js</h1>
+    
+
+    
+
+
+
+    
+    <section>
+        <article>
+            <pre class="prettyprint source linenums"><code>/**
+ * ---------------------------------------------------------------------------
+ * @file            MultiSearchableSelect.jsx
+ * @fileoverview    Enhanced multi-searchable select dropdown component with 
+ *                  chip display, search filtering, and customizable options.
+ * @purpose         Provides a feature-rich multi-select dropdown with external
+ *                  chip display, search functionality, and responsive design.
+ * @author          Susmitha
+ * @date            06/01/2026
+ * @version         1.0.0
+ * ---------------------------------------------------------------------------
+ *
+ * @component MultiSearchableSelect
+ *
+ * @description
+ * A reusable multi-select dropdown component with:
+ * - Searchable filtering inside dropdown list
+ * - Visual selection indicators for multiple values
+ * - Shows count of selected items inside the select field
+ * - Displays selected values as chips/tags outside the field
+ * - Dynamic rendering of selected items
+ * - Fully controlled state managed by parent component
+ *
+ * @features
+ * ✔ Multi-select without checkboxes (click-based selection)
+ * ✔ Sticky search bar inside dropdown
+ * ✔ Custom value &amp; label extractor functions
+ * ✔ Shows selected count in field (e.g., "3 selected")
+ * ✔ Displays selected items as chips/tags below the field
+ * ✔ Error UI with helper text
+ * ✔ Works with dynamic backend datasets
+ * ✔ Optional chip display (can be toggled on/off)
+ * ✔ Selected items shown below dropdown in selection order
+ * ✔ Unselected items in dropdown sorted A-Z
+ * ✔ Cross icon on chips removes the value
+ * ✔ Fully responsive design
+ * ✔ Cross-browser scrollbar compatibility
+ * ✔ Customizable styling via props
+ * ✔ Accessibility (ARIA) support
+ *
+ * @props
+ * @property {string} label - Label for the select dropdown
+ * @property {boolean} [disabled=false] - Disable entire select control
+ * @property {Array&lt;Object>} [items=[]] - All possible items to choose from
+ * @property {Array&lt;Object>} [selectedItems=[]] - Currently selected values
+ * @property {function} onToggle - Callback triggered when an item is checked or unchecked `(item, isChecked)`
+ * @property {boolean} [error=false] - Indicates validation error state
+ * @property {string} [errorMessage=""] - Error message to display below the component
+ * @property {string} [searchText=""] - Current text for filtering dropdown items
+ * @property {function} onSearchChange - Updates search string in parent component
+ * @property {function} [getValueKey=(item) => item.id] - Returns unique ID for each item
+ * @property {function} [getDisplayLabel=(item) => item.name] - Returns name/label for each item
+ * @property {function} [getCheckedStatus=(item) => selectedItems.includes(item)] - Determines whether an item is selected
+ * @property {boolean} [showChips=true] - Whether to display selected items as chips (default: true)
+ * @property {function} [onRemoveChip] - Callback when a chip is removed (optional)
+ * @property {object} [sx={}] - Additional MUI sx styles for the root container
+ * @property {string|number} [width="100%"] - Width of the component (default: '100%', accepts CSS values)
+ * @property {number} [maxDropdownHeight=300] - Maximum height of dropdown in pixels
+ * @property {string} [placeholder="Select options"] - Placeholder text when nothing selected
+ 
+ * @property {boolean} [showSelectedCount=true] - Whether to show count in select field
+ * @property {boolean} [showSelectedLabel=true] - Whether to show "Selected items" label above chips
+ * @property {object} [chipProps={}] - Additional props to pass to Chip components
+ * @property {object} [selectProps={}] - Additional props to pass to Select component
+ * @property {object} [textFieldProps={}] - Additional props to pass to search TextField
+ *
+ * @ui
+ * - Shows count in select field (e.g., "3 selected")
+ * - Displays selected values as MUI chips below the field in selection order
+ * - Chips have cross icon that removes the value when clicked
+ * - Unselected items in dropdown sorted A-Z
+ * - Responsive design that adapts to container width
+ * - Cross-browser consistent scrollbars
+ * - Sticky search bar remains visible while scrolling dropdown
+ * - Selected items highlighted in dropdown with different background
+ *
+ * @returns {JSX.Element} Filterable multi-select dropdown with count display and external chips.
+ *
+ * @example
+ * // Basic usage
+ * &lt;MultiSearchableSelect
+ *   label="Select Categories"
+ *   items={categories}
+ *   selectedItems={selectedCategories}
+ *   onToggle={(item, isChecked) => handleToggle(item, isChecked)}
+ *   searchText={searchTerm}
+ *   onSearchChange={setSearchTerm}
+ * />
+ *
+ * @example
+ * // With custom extractors
+ * &lt;MultiSearchableSelect
+ *   label="Select Users"
+ *   items={users}
+ *   selectedItems={selectedUsers}
+ *   getValueKey={(user) => user.userId}
+ *   getDisplayLabel={(user) => `${user.firstName} ${user.lastName}`}
+ *   getCheckedStatus={(user) => selectedUsers.some(u => u.userId === user.userId)}
+ *   onToggle={handleUserToggle}
+ * />
+ *
+ * @dependencies React, Material-UI, @mui/icons-material
+ * @requires "@mui/material", "@mui/icons-material", "react"
+ */
+
+import React from "react"; // Import React library for component creation
+import {
+  FormControl, // MUI form control wrapper for form elements
+  InputLabel, // MUI label component for form inputs
+  Select, // MUI select dropdown component
+  MenuItem, // MUI menu item component for dropdown options
+  ListItemText, // MUI text wrapper for list items
+  TextField, // MUI text input component for search
+  Box, // MUI layout container component
+  FormHelperText, // MUI helper/error text component
+  Chip, // MUI chip component for selected items display
+  Stack, // MUI stack layout component for chips
+  Typography, // MUI typography component for text styling
+  useTheme, // MUI hook to access theme object
+  useMediaQuery, // MUI hook for responsive design queries
+} from "@mui/material"; // Import Material-UI components
+import CancelIcon from "@mui/icons-material/Cancel"; // Import cancel icon for chip delete button
+import SearchIcon from "@mui/icons-material/Search"; // Import search icon for search input
+
+/**
+ * Cross-browser scrollbar styles for consistent appearance across different browsers
+ *
+ * @constant scrollbarStyles
+ * @type {Object}
+ * @description CSS styles for custom scrollbars that work in Firefox and WebKit browsers
+ *
+ * @styles
+ * - Firefox: Uses scrollbarWidth and scrollbarColor properties
+ * - WebKit (Chrome, Safari, Edge): Uses ::-webkit-scrollbar pseudo-elements
+ *
+ * @design
+ * - Thin scrollbar (8px width/height)
+ * - Light gray track (#f0f0f0) with rounded corners
+ * - Medium gray thumb (#b0b0b0) that darkens on hover (#909090)
+ * - Consistent across all scrollable containers in component
+ */
+const scrollbarStyles = {
+  /* Firefox scrollbar styling */
+  scrollbarWidth: "thin", // Sets scrollbar width to thin variant in Firefox
+  scrollbarColor: "#b0b0b0 #f0f0f0", // Sets thumb color (#b0b0b0) and track color (#f0f0f0) for Firefox
+
+  /* WebKit (Chrome, Safari, Edge) scrollbar styling */
+  "&amp;::-webkit-scrollbar": {
+    // Targets the scrollbar itself
+    width: "8px", // Sets width of vertical scrollbar
+    height: "8px", // Sets height of horizontal scrollbar
+  },
+  "&amp;::-webkit-scrollbar-track": {
+    // Targets the track (background) of scrollbar
+    background: "#f0f0f0", // Light gray background for track
+    borderRadius: "4px", // Rounded corners for track
+  },
+  "&amp;::-webkit-scrollbar-thumb": {
+    // Targets the draggable scrollbar thumb
+    background: "#b0b0b0", // Medium gray color for thumb
+    borderRadius: "4px", // Rounded corners for thumb
+    "&amp;:hover": {
+      // Hover state for thumb
+      background: "#909090", // Darker gray when hovered
+    },
+  },
+};
+
+/**
+ * MultiSearchableSelect Component
+ * 
+ * @component
+ * @param {Object} props - Component properties object
+ * @param {string} props.label - Label text for the select dropdown
+ * @param {boolean} [props.disabled=false] - Disables the entire select control when true
+ * @param {Array&lt;Object>} [props.items=[]] - Array of all available items for selection
+ * @param {Array&lt;Object>} [props.selectedItems=[]] - Array of currently selected items
+ * @param {Function} props.onToggle - Callback function called when item selection changes
+ * @param {boolean} [props.error=false] - Boolean indicating if component has validation error
+ * @param {string} [props.errorMessage=""] - Error message text to display when error is true
+ * @param {string} [props.searchText=""] - Current search text for filtering dropdown items
+ * @param {Function} props.onSearchChange - Callback to update search text in parent component
+ * @param {Function} [props.getValueKey=(item) => item.id] - Function to extract unique key from item
+ * @param {Function} [props.getDisplayLabel=(item) => item.name] - Function to extract display label from item
+ * @param {Function} [props.getCheckedStatus=(item) => selectedItems.includes(item)] - Function to check if item is selected
+ * @param {boolean} [props.showChips=true] - Controls visibility of chip display for selected items
+ * @param {Function} [props.onRemoveChip] - Optional callback when chip is removed (overrides default behavior)
+ * @param {Object} [props.sx={}] - Additional MUI sx styles to apply to root container
+ * @param {string|number} [props.width="100%"] - Width of component (CSS value like "100%", "300px", etc.)
+ * @param {number} [props.maxDropdownHeight=300] - Maximum height of dropdown menu in pixels
+ * @param {string} [props.placeholder="Select options"] - Placeholder text when no items are selected
+ 
+ * @param {boolean} [props.showSelectedCount=true] - Whether to show selected count in select field
+ * @param {boolean} [props.showSelectedLabel=true] - Whether to show "Selected items" label above chips
+ * @param {Object} [props.chipProps={}] - Additional props to pass to MUI Chip components
+ * @param {Object} [props.selectProps={}] - Additional props to pass to MUI Select component
+ * @param {Object} [props.textFieldProps={}] - Additional props to pass to search TextField component
+ * @returns {JSX.Element} Rendered MultiSearchableSelect component
+ */
+const MultiSearchableSelect = ({
+  label, // Required: Text label for the dropdown field
+  disabled = false, // Optional: Disable state (default: false)
+  items = [], // Optional: Array of items available for selection (default: empty array)
+  selectedItems = [], // Optional: Array of currently selected items (default: empty array)
+  onToggle, // Required: Callback function for toggling item selection
+  error = false, // Optional: Error state indicator (default: false)
+  errorMessage = "", // Optional: Error message text (default: empty string)
+  searchText = "", // Optional: Current search query text (default: empty string)
+  onSearchChange, // Required: Callback function for updating search text
+  getValueKey = (item) => item.id, // Optional: Function to extract unique key from item (default: item.id)
+  getDisplayLabel = (item) => item.name, // Optional: Function to extract display label (default: item.name)
+  getCheckedStatus = (item) => selectedItems.includes(item), // Optional: Function to check selection status (default: includes check)
+  showChips = true, // Optional: Show selected items as chips (default: true)
+  onRemoveChip, // Optional: Custom callback for chip removal
+  sx = {}, // Optional: Additional MUI sx styles (default: empty object)
+  width = "100%", // Optional: Component width (default: "100%")
+  maxDropdownHeight = 300, // Optional: Maximum dropdown height in pixels (default: 300)
+  placeholder = "Select options", // Optional: Placeholder text (default: "Select options")
+
+  showSelectedCount = true, // Optional: Show selected count in field (default: true)
+  showSelectedLabel = true, // Optional: Show label above chips (default: true)
+  chipProps = {}, // Optional: Additional props for Chip components (default: empty object)
+  selectProps = {}, // Optional: Additional props for Select component (default: empty object)
+  textFieldProps = {}, // Optional: Additional props for search TextField (default: empty object)
+}) => {
+  /**
+   * @hook useTheme
+   * @description Accesses the current MUI theme object
+   * @type {Object} theme - MUI theme object containing color palette, breakpoints, etc.
+   */
+  const theme = useTheme();
+
+  /**
+   * @hook useMediaQuery
+   * @description Detects if current viewport is mobile size (sm breakpoint or smaller)
+   * @type {boolean} isMobile - True if viewport width is below sm breakpoint
+   */
+  const isMobile = useMediaQuery(theme.breakpoints.down("sm"));
+
+  /**
+   * @ref selectRef
+   * @description Reference to the Select component DOM element
+   * @type {React.RefObject&lt;HTMLDivElement>}
+   * @usage Used for programmatically blurring/controlling the select element
+   */
+  const selectRef = React.useRef(null);
+
+  /**
+   * @constant selectedCount
+   * @description Number of currently selected items
+   * @type {number}
+   * @calculation selectedItems.length (or 0 if selectedItems is null/undefined)
+   */
+  const selectedCount = selectedItems?.length || 0;
+
+  /**
+   * @memo sortedUnselectedItems
+   * @description Unselected items sorted alphabetically by display label
+   * @type {Array&lt;Object>}
+   * @dependencies [items, getDisplayLabel, getCheckedStatus]
+   *
+   * @steps
+   * 1. Filter items to get only unselected items using getCheckedStatus
+   * 2. Sort unselected items alphabetically using localeCompare on display labels
+   * 3. Memoized to prevent re-sorting on every render
+   */
+  const sortedUnselectedItems = React.useMemo(() => {
+    // Filter out selected items to get only unselected ones
+    const unselected = items.filter((item) => !getCheckedStatus(item));
+
+    // Sort unselected items alphabetically by their display label
+    return unselected.sort(
+      (a, b) => getDisplayLabel(a).localeCompare(getDisplayLabel(b)) // Case-sensitive string comparison
+    );
+  }, [items, getDisplayLabel, getCheckedStatus]); // Recompute when items, label extractor, or selection status changes
+
+  /**
+   * @memo selectedItemsInOrder
+   * @description Selected items in their original selection order (not sorted)
+   * @type {Array&lt;Object>}
+   * @dependencies [selectedItems]
+   *
+   * @note
+   * - Returns selectedItems as-is to preserve selection order
+   * - Important for chip display where users expect to see items in selection order
+   * - Memoized to prevent unnecessary re-renders
+   */
+  const selectedItemsInOrder = React.useMemo(() => {
+    return selectedItems; // Return selected items without sorting
+  }, [selectedItems]); // Recompute only when selectedItems changes
+
+  /**
+   * @memo sortedItemsForDropdown
+   * @description Combined list of selected items (first) and sorted unselected items (last)
+   * @type {Array&lt;Object>}
+   * @dependencies [items, getCheckedStatus, sortedUnselectedItems]
+   *
+   * @logic
+   * 1. Selected items appear first in their selection order
+   * 2. Unselected items appear last in alphabetical order
+   * 3. This ordering helps users easily find and deselect items
+   */
+  const sortedItemsForDropdown = React.useMemo(() => {
+    // Filter items to get only selected items
+    const selected = items.filter((item) => getCheckedStatus(item));
+
+    // Get already sorted unselected items
+    const unselected = sortedUnselectedItems;
+
+    // Combine selected (first) with sorted unselected (last)
+    return [...selected, ...unselected];
+  }, [items, getCheckedStatus, sortedUnselectedItems]); // Recompute when dependencies change
+
+  /**
+   * @memo filteredItems
+   * @description Items filtered based on search text (case-insensitive)
+   * @type {Array&lt;Object>}
+   * @dependencies [sortedItemsForDropdown, searchText, getDisplayLabel]
+   *
+   * @filtering
+   * - If searchText is empty, returns all items
+   * - If searchText exists, filters items where display label includes search text
+   * - Case-insensitive comparison (both converted to lowercase)
+   * - Applied to the pre-sorted dropdown items list
+   */
+  const filteredItems = React.useMemo(() => {
+    // If no search text, return all items without filtering
+    if (!searchText) return sortedItemsForDropdown;
+
+    // Filter items based on search text
+    return sortedItemsForDropdown.filter((item) =>
+      // Check if display label includes search text (case-insensitive)
+      getDisplayLabel(item).toLowerCase().includes(searchText.toLowerCase())
+    );
+  }, [sortedItemsForDropdown, searchText, getDisplayLabel]); // Recompute when dependencies change
+
+  /**
+   * @function renderSelectedCount
+   * @description Renders the display value inside the select field
+   * Shows either placeholder text or selected count based on configuration
+   *
+   * @returns {JSX.Element} Typography component with appropriate text
+   *
+   * @logic
+   * 1. If showSelectedCount is false OR no items selected: show placeholder
+   * 2. Otherwise: show selected count with proper pluralization
+   *
+   * @styling
+   * - Placeholder: Uses text.secondary color for subtle appearance
+   * - Count: Uses noWrap to prevent text overflow with ellipsis
+   */
+  const renderSelectedCount = () => {
+    // Condition 1: Don't show count OR no items selected -> show placeholder
+    if (!showSelectedCount || selectedCount === 0) {
+      return (
+        &lt;Typography variant="body2" color="text.secondary">
+          {placeholder}
+        &lt;/Typography>
+      );
+    }
+
+    // Condition 2: Show selected count
+    return (
+      &lt;Typography variant="body2" noWrap>
+        {selectedCount} {selectedCount === 1 ? "selected" : "selected"}
+      &lt;/Typography>
+    );
+  };
+
+  /**
+   * @function handleChipDelete
+   * @description Handles deletion/removal of a chip (selected item)
+   *
+   * @param {Object} item - The item to remove from selection
+   * @param {Event} event - The click event that triggered deletion
+   *
+   * @logic
+   * 1. Stops event propagation to prevent triggering parent click events
+   * 2. If onRemoveChip callback provided, calls it with the item
+   * 3. Otherwise, calls onToggle with isChecked=true (to uncheck/deselect)
+   *
+   * @note
+   * - onRemoveChip allows parent to override default removal behavior
+   * - Default behavior uses onToggle to maintain consistency with dropdown interaction
+   */
+  const handleChipDelete = (item, event) => {
+    // Prevent event from bubbling up to parent elements
+    event?.stopPropagation();
+
+    // Check if custom removal handler is provided
+    if (onRemoveChip) {
+      // Use custom removal handler
+      onRemoveChip(item);
+    } else if (onToggle) {
+      // Default: toggle item to unchecked state (deselect)
+      onToggle(item, true);
+    }
+  };
+
+  /**
+   * @function handleClearAll
+   * @description Clears all selected items (removes all chips)
+   *
+   * @logic
+   * 1. Checks if there are selected items and onToggle callback exists
+   * 2. Calls onToggle for each selected item with isChecked=true (deselect)
+   *
+   * @note
+   * - This function is called from the "Clear all" link
+   * - Only visible when more than 3 items are selected
+   */
+  const handleClearAll = () => {
+    // Check if there are items to clear and toggle callback exists
+    if (selectedItems.length > 0 &amp;&amp; onToggle) {
+      // Deselect all selected items by calling onToggle for each
+      selectedItems.forEach((item) => onToggle(item, true));
+    }
+  };
+
+  /**
+   * @returns {JSX.Element} The rendered MultiSearchableSelect component
+   *
+   * @structure
+   * 1. Root Box container with responsive width
+   * 2. FormControl with error state and disabled handling
+   * 3. Select component with dropdown menu
+   * 4. Optional chip display below select field
+   */
+  return (
+    /**
+     * Root container Box
+     * @description Wraps the entire component for layout control
+     * @styles
+     * - width: Custom width from props (default: "100%")
+     * - maxWidth: Ensures component doesn't exceed container width
+     * - ...sx: Spreads additional custom styles from props
+     */
+    &lt;Box
+      sx={{
+        width: width, // Sets width from props
+        maxWidth: "100%", // Ensures responsive behavior
+        ...sx, // Spreads additional custom styles
+      }}
+    >
+      {/**
+       * FormControl wrapper
+       * @description MUI form control that manages label, error state, and disabled state
+       * @props
+       * - error: Applies error styling when true
+       * - fullWidth: Takes full width of parent container
+       * - disabled: Disables all child form elements when true
+       * @styles
+       * - mb: Adds bottom margin only when chips are shown and items are selected
+       */}
+      &lt;FormControl
+        error={error} // Applies error styling
+        fullWidth // Takes full width
+        disabled={disabled} // Disables when true
+        sx={{
+          mb: showChips &amp;&amp; selectedCount > 0 ? 1 : 0, // Bottom margin: 1 when chips shown, 0 otherwise
+        }}
+      >
+        {/**
+         * InputLabel for the select field
+         * @description Dynamic label that adjusts position based on selection
+         * @props
+         * - shrink: Controls label shrinkage (shrinks when items selected)
+         * @styles
+         * - backgroundColor: Paper background to cover underlying content
+         * - px: Horizontal padding for better visual appearance
+         * - transform: Dynamic transformation based on selection state
+         *   - Selected: Label moves up and shrinks (Material-UI standard)
+         *   - Not selected: Label stays in placeholder position
+         */}
+        &lt;InputLabel
+          shrink={selectedCount > 0} // Shrink label when items are selected
+          sx={{
+            backgroundColor: theme.palette.background.paper, // Matches background to prevent overlap
+            px: 0.5, // Horizontal padding (0.5 * 8px = 4px)
+            transform:
+              selectedCount > 0
+                ? "translate(14px, -9px) scale(0.75)" // Shrunk position when selected
+                : "translate(14px, 20px) scale(1)", // Normal position when empty
+          }}
+        >
+          {label} {/* Renders the label text */}
+        &lt;/InputLabel>
+
+        {/**
+         * Select component
+         * @description MUI Select component configured for multi-selection
+         * @props
+         * - multiple: Enables multiple selection mode
+         * - value: Current selected values
+         * - label: Label for accessibility
+         * - renderValue: Custom function to render display value
+         * - ref: Reference to select DOM element
+         * - onClose: Callback when dropdown closes (clears search)
+         * - displayEmpty: Shows placeholder when no value selected
+         * - ...selectProps: Additional select props from parent
+         */}
+        &lt;Select
+          multiple // Enables multiple item selection
+          value={selectedItems} // Current selected items array
+          label={label} // Label for accessibility (matches InputLabel)
+          renderValue={renderSelectedCount} // Custom render function for display value
+          ref={selectRef} // Reference for programmatic control
+          /**
+           * MenuProps configuration
+           * @description Customizes the dropdown menu behavior and appearance
+           */
+          MenuProps={{
+            /**
+             * PaperProps: Styles for the dropdown paper container
+             */
+            getContentAnchorEl: null,
+            PaperProps: {
+              sx: {
+                mt: 1,
+                maxHeight: maxDropdownHeight, // Maximum height from props
+                overflow: "auto", // Enables scrolling when content exceeds height
+                ...scrollbarStyles, // Applies custom scrollbar styles
+                [theme.breakpoints.down("sm")]: {
+                  // Mobile responsive adjustment
+                  maxHeight: Math.min(maxDropdownHeight, 250), // Lower max height on mobile
+                },
+              },
+            },
+            /**
+             * MenuListProps: Styles for the menu list container
+             */
+            MenuListProps: {
+              sx: {
+                py: 0, // No vertical padding
+                ...scrollbarStyles, // Applies scrollbar styles to menu list
+              },
+            },
+            /**
+             * anchorOrigin: Dropdown positioning relative to anchor
+             */
+            anchorOrigin: {
+              vertical: "bottom", // Positions dropdown below select field
+              horizontal: "left", // Aligns left edge with select field
+            },
+            /**
+             * transformOrigin: Dropdown transform origin point
+             */
+            transformOrigin: {
+              vertical: "top", // Transforms from top edge
+              horizontal: "left", // Transforms from left edge
+            },
+          }}
+          onClose={() => onSearchChange("")} // Clears search when dropdown closes
+          displayEmpty // Shows placeholder when no value selected
+          /**
+           * Custom styles for Select component
+           */
+          sx={{
+            "&amp; .MuiSelect-select": {
+              // Targets the select input element
+              overflow: "hidden", // Hides overflow content
+              textOverflow: "ellipsis", // Shows ellipsis for overflow text
+              whiteSpace: "nowrap", // Prevents text wrapping
+              pr: 6, // Right padding for icon space (6 * 8px = 48px)
+            },
+          }}
+          {...selectProps} // Spreads additional select props
+        >
+          {/**
+           * Search Bar Container
+           * @description Sticky search bar at top of dropdown
+           * @styles
+           * - position: sticky - Stays at top while scrolling
+           * - top: 0 - Positions at top of container
+           * - background: white - Solid background for readability
+           * - zIndex: 10 - Ensures it stays above other content
+           * - borderBottom: Adds separator between search and list
+           * - backdropFilter: Adds blur effect for modern look
+           */}
+
+          {/**
+           * Dropdown Menu Items
+           * @description Conditionally renders either "no results" message or filtered items
+           */}
+          {filteredItems.length === 0 ? (
+            /**
+             * No Results MenuItem
+             * @description Displayed when no items match search or no items available
+             */
+            &lt;MenuItem disabled sx={{ py: 2 }}>
+              {" "}
+              {/* Disabled and with vertical padding */}
+              &lt;ListItemText
+                primary={
+                  searchText ? "No matches found" : "No options available" // Contextual message
+                }
+                primaryTypographyProps={{
+                  align: "center", // Center aligned text
+                  color: "text.secondary", // Subtle secondary color
+                }}
+              />
+            &lt;/MenuItem>
+          ) : (
+            /**
+             * Filtered Items List
+             * @description Renders all filtered items as selectable MenuItems
+             */
+            filteredItems.map((item) => {
+              // Determine if current item is selected
+              const isChecked = getCheckedStatus(item);
+              // Get display label for the item
+              const displayLabel = getDisplayLabel(item);
+
+              return (
+                /**
+                 * Individual MenuItem
+                 * @description Clickable menu item representing a selectable option
+                 * @props
+                 * - key: Unique key from getValueKey
+                 * - value: Item object as value
+                 * - onClick: Handles selection/deselection
+                 * - dense: Compact spacing
+                 */
+                &lt;MenuItem
+                  key={getValueKey(item)} // Unique React key
+                  value={item} // Item object as value
+                  onClick={(e) => {
+                    e.stopPropagation(); // Prevents event bubbling
+                    onToggle(item, isChecked); // Toggles selection state
+                  }}
+                  dense // Compact menu item
+                  /**
+                   * Custom styles for MenuItem
+                   * @styles
+                   * - backgroundColor: Different background for selected items
+                   * - &amp;:hover: Different hover states for selected vs unselected
+                   * - py: Vertical padding
+                   * - minHeight: auto - Allows natural height
+                   */
+                  sx={{
+                    backgroundColor: isChecked ? "action.selected" : "inherit", // Selected: highlighted
+                    "&amp;:hover": {
+                      backgroundColor: isChecked
+                        ? "action.selectedHover" // Selected hover: different shade
+                        : "action.hover", // Unselected hover: default
+                    },
+                    py: 1, // Vertical padding: 1 * 8px = 8px
+                    minHeight: "auto", // Natural height
+                  }}
+                >
+                  {/**
+                   * ListItemText for menu item content
+                   * @description Displays the item label with appropriate styling
+                   */}
+                  &lt;ListItemText
+                    primary={displayLabel} // The display label text
+                    primaryTypographyProps={{
+                      variant: "body2", // Smaller text variant
+                      fontWeight: isChecked ? 600 : 400, // Bold when selected
+                      color: isChecked ? "primary.main" : "text.primary", // Primary color when selected
+                      noWrap: true, // Prevents text wrapping
+                      title: displayLabel, // Tooltip for overflow text
+                    }}
+                  />
+                &lt;/MenuItem>
+              );
+            })
+          )}
+        &lt;/Select>
+
+        {/**
+         * Error Message Display
+         * @description Shows error message when error prop is true
+         * Conditionally rendered only when error is true and errorMessage is not empty
+         */}
+        {error &amp;&amp; errorMessage &amp;&amp; (
+          &lt;FormHelperText
+            error // Applies error styling
+            sx={{
+              mx: 0, // No horizontal margin
+              display: "flex", // Flex display for alignment
+              alignItems: "center", // Center vertical alignment
+            }}
+          >
+            {errorMessage} {/* Error message text */}
+          &lt;/FormHelperText>
+        )}
+      &lt;/FormControl>
+
+      {/**
+       * Chip Display Section
+       * @description Displays selected items as chips below the select field
+       * Conditionally rendered only when showChips is true and items are selected
+       */}
+      {showChips &amp;&amp; selectedCount > 0 &amp;&amp; (
+        &lt;Box sx={{ mt: 1.5 }}>
+          {" "}
+          {/* Container with top margin */}
+          {/**
+           * Selected Items Label and Clear All Link
+           * @description Header section for chips with optional "Clear all" link
+           * Conditionally rendered when showSelectedLabel is true
+           */}
+          {showSelectedLabel &amp;&amp; (
+            &lt;Box
+              sx={{
+                display: "flex", // Flex layout
+                justifyContent: "space-between", // Space between label and clear link
+                alignItems: "center", // Vertical center alignment
+                mb: 0.5, // Bottom margin: 0.5 * 8px = 4px
+              }}
+            >
+              {/* Selected items count label */}
+              &lt;Typography variant="caption" color="text.secondary">
+                Selected items ({selectedCount}):
+              &lt;/Typography>
+
+              {/* Clear all link - only shown when more than 3 items selected */}
+              {selectedCount > 3 &amp;&amp; (
+                &lt;Typography
+                  variant="caption"
+                  color="primary"
+                  sx={{
+                    cursor: "pointer", // Pointer cursor on hover
+                    "&amp;:hover": {
+                      textDecoration: "underline", // Underline on hover
+                      fontWeight: "bold", // Slightly bolder on hover
+                    },
+                  }}
+                  onClick={handleClearAll} // Click handler for clearing all
+                >
+                  Clear all
+                &lt;/Typography>
+              )}
+            &lt;/Box>
+          )}
+          {/**
+           * Chips Container
+           * @description Scrollable container for selected item chips
+           * @props
+           * - direction: row - Horizontal layout
+           * - spacing: 1 - Space between chips
+           * - flexWrap: wrap - Allows wrapping to next line
+           * - useFlexGap: Uses flex gap for spacing (modern approach)
+           */}
+          &lt;Stack
+            direction="row" // Horizontal layout
+            spacing={1} // Space between chips: 1 * 8px = 8px
+            flexWrap="wrap" // Allows wrapping
+            useFlexGap // Uses flex gap property
+            sx={{
+              gap: 0.75, // Gap between chips: 0.75 * 8px = 6px
+              maxHeight: isMobile ? 100 : 120, // Responsive max height
+              overflowY: "auto", // Vertical scrolling when chips exceed height
+              pr: 1, // Right padding for scrollbar space
+              ...scrollbarStyles, // Applies custom scrollbar styles
+            }}
+          >
+            {/**
+             * Chip Rendering
+             * @description Maps selected items to Chip components in selection order
+             */}
+            {selectedItemsInOrder.map((item) => (
+              &lt;Chip
+                key={getValueKey(item)} // Unique key for each chip
+                label={getDisplayLabel(item)} // Chip label text
+                size="small" // Small chip size
+                onDelete={(event) => handleChipDelete(item, event)} // Delete handler
+                deleteIcon={&lt;CancelIcon />} // Delete icon component
+                /**
+                 * Custom chip styles
+                 * @styles
+                 * - maxWidth: 100% - Prevents overflow
+                 * - .MuiChip-label: Styles for chip label
+                 * - .MuiChip-deleteIcon: Styles for delete icon
+                 * - ...chipProps?.sx: Additional chip styles from props
+                 */
+                sx={{
+                  maxWidth: "100%", // Prevents chip from exceeding container
+                  "&amp; .MuiChip-label": {
+                    // Targets the chip label
+                    overflow: "hidden", // Hides overflow
+                    textOverflow: "ellipsis", // Ellipsis for overflow text
+                    whiteSpace: "nowrap", // Prevents text wrapping
+                    pr: 0.5, // Right padding for delete icon space
+                  },
+                  "&amp; .MuiChip-deleteIcon": {
+                    // Targets the delete icon
+                    color: "inherit", // Inherits chip color
+                    opacity: 0.7, // Slightly transparent
+                    fontSize: "16px", // Icon size
+                    margin: 0, // No margin
+                    "&amp;:hover": {
+                      // Hover state
+                      opacity: 1, // Full opacity
+                      color: "error.main", // Error color on hover
+                    },
+                  },
+                  ...chipProps?.sx, // Spreads additional chip styles
+                }}
+                {...chipProps} // Spreads additional chip props
+              />
+            ))}
+          &lt;/Stack>
+        &lt;/Box>
+      )}
+    &lt;/Box>
+  );
+};
+
+/**
+ * Default export of MultiSearchableSelect component
+ *
+ * @exports MultiSearchableSelect
+ * @default
+ * @description The main component export for use in other modules
+ */
+export default MultiSearchableSelect;
+</code></pre>
+        </article>
+    </section>
+
+
+
+
+    
+    
+</div>
+
+<br class="clear">
+
+<footer>
+    Documentation generated by <a href="https://github.com/jsdoc3/jsdoc">JSDoc 4.0.4</a> on Wed Jan 28 2026 15:00:40 GMT+0530 (India Standard Time) using the <a href="https://github.com/clenemt/docdash">docdash</a> theme.
+</footer>
+
+<script>prettyPrint();</script>
+<script src="scripts/polyfill.js"></script>
+<script src="scripts/linenumber.js"></script>
+
+
+
+</body>
+</html>

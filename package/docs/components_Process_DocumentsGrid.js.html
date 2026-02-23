@@ -1,0 +1,4242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="utf-8">
+    <title>components/Process/DocumentsGrid.js - Documentation</title>
+    
+    
+    <script src="scripts/prettify/prettify.js"></script>
+    <script src="scripts/prettify/lang-css.js"></script>
+    <!--[if lt IE 9]>
+      <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+    <link type="text/css" rel="stylesheet" href="styles/prettify.css">
+    <link type="text/css" rel="stylesheet" href="styles/jsdoc.css">
+    <script src="scripts/nav.js" defer></script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<input type="checkbox" id="nav-trigger" class="nav-trigger" />
+<label for="nav-trigger" class="navicon-button x">
+  <div class="navicon"></div>
+</label>
+
+<label for="nav-trigger" class="overlay"></label>
+
+<nav >
+    
+    
+    <h2><a href="index.html">Home</a></h2><h3>Modules</h3><ul><li><a href="module-AdditionalDetails.html">AdditionalDetails</a><ul class='methods'><li data-type='method'><a href="module-AdditionalDetails.html#~AdditionalDetails">AdditionalDetails</a></li><li data-type='method'><a href="module-AdditionalDetails.html#~GenericFileViewerModal">GenericFileViewerModal</a></li></ul></li><li><a href="module-ApprovalForm.html">ApprovalForm</a><ul class='methods'><li data-type='method'><a href="module-ApprovalForm.html#~ApprovalForm">ApprovalForm</a></li><li data-type='method'><a href="module-ApprovalForm.html#~GenericFileViewerModal">GenericFileViewerModal</a></li></ul></li><li><a href="module-ApproverSection.html">ApproverSection</a><ul class='methods'><li data-type='method'><a href="module-ApproverSection.html#~ApproverSection">ApproverSection</a></li><li data-type='method'><a href="module-ApproverSection.html#~ApproverSection">ApproverSection</a></li></ul></li><li></li><li><a href="module-AuthLogin.html">AuthLogin</a><ul class='methods'><li data-type='method'><a href="module-AuthLogin.html#~AuthLogin">AuthLogin</a></li><li data-type='method'><a href="module-AuthLogin.html#~cleanupSession">cleanupSession</a></li><li data-type='method'><a href="module-AuthLogin.html#~performAggressiveCleanup">performAggressiveCleanup</a></li></ul></li><li><a href="module-BlankLayout.html">BlankLayout</a><ul class='methods'><li data-type='method'><a href="module-BlankLayout.html#~BlankLayout">BlankLayout</a></li></ul></li><li><a href="module-CertificateDetails.html">CertificateDetails</a></li><li></li><li><a href="module-CityMaster.html">CityMaster</a></li><li><a href="module-CommentsHistory.html">CommentsHistory</a><ul class='methods'><li data-type='method'><a href="module-CommentsHistory.html#~CommentsHistory">CommentsHistory</a></li></ul></li><li><a href="module-CountryMaster.html">CountryMaster</a></li><li><a href="module-CustomTextField.html">CustomTextField</a></li><li><a href="module-Dashboard.html">Dashboard</a><ul class='methods'><li data-type='method'><a href="module-Dashboard.html#~Dashboard">Dashboard</a></li></ul></li><li><a href="module-DateWithNextDayConstraint.html">DateWithNextDayConstraint</a></li><li><a href="module-DependentSectionCard.html">DependentSectionCard</a><ul class='methods'><li data-type='method'><a href="module-DependentSectionCard.html#~DependentSectionCard">DependentSectionCard</a></li><li data-type='method'><a href="module-DependentSectionCard.html#~DependentSectionCard">DependentSectionCard</a></li></ul></li><li></li><li><a href="module-DocumentGrid.html">DocumentGrid</a><ul class='methods'><li data-type='method'><a href="module-DocumentGrid.html#~DocumentGrid">DocumentGrid</a></li><li data-type='method'><a href="module-DocumentGrid.html#~UploadAction">UploadAction</a></li><li data-type='method'><a href="module-DocumentGrid.html#~getEmpIdFromCookies">getEmpIdFromCookies</a></li><li data-type='method'><a href="module-DocumentGrid.html#~getFiles">getFiles</a></li><li data-type='method'><a href="module-DocumentGrid.html#~sortDocuments">sortDocuments</a></li><li data-type='method'><a href="module-DocumentGrid.html#~validate">validate</a></li><li data-type='method'><a href="module-DocumentGrid.html#~validateFile">validateFile</a></li></ul></li><li></li><li><a href="module-DocumentsDetails.html">DocumentsDetails</a><ul class='methods'><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li></ul></li><li></li><li></li><li><a href="module-EmployeeEfileDataHandlers.html">EmployeeEfileDataHandlers</a><ul class='methods'><li data-type='method'><a href="module-EmployeeEfileDataHandlers.html#~EmployeeEfile">EmployeeEfile</a></li><li data-type='method'><a href="module-EmployeeEfileDataHandlers.html#~EmployeeEfile">EmployeeEfile</a></li></ul></li><li></li><li><a href="module-EmployeeEfilePopup.html">EmployeeEfilePopup</a><ul class='methods'><li data-type='method'><a href="module-EmployeeEfilePopup.html#~EmployeeEfilePopup">EmployeeEfilePopup</a></li></ul></li><li><a href="module-EmployeeVisitForm.html">EmployeeVisitForm</a><ul class='methods'><li data-type='method'><a href="module-EmployeeVisitForm.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~GenericFileViewerModal">GenericFileViewerModal</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~calculateDuration">calculateDuration</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~formatTimestamp">formatTimestamp</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~getToColumnHtml">getToColumnHtml</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~stripNonEnglish">stripNonEnglish</a></li></ul></li><li><a href="module-Error.html">Error</a><ul class='methods'><li data-type='method'><a href="module-Error.html#~Error">Error</a></li></ul></li><li><a href="module-Footer.html">Footer</a><ul class='methods'><li data-type='method'><a href="module-Footer.html#~Footer">Footer</a></li></ul></li><li><a href="module-FullLayout.html">FullLayout</a><ul class='methods'><li data-type='method'><a href="module-FullLayout.html#~FullLayout">FullLayout</a></li></ul></li><li><a href="module-GenericTableGrid.html">GenericTableGrid</a><ul class='methods'><li data-type='method'><a href="module-GenericTableGrid.html#~GenericTableGrid">GenericTableGrid</a></li></ul></li><li><a href="module-Header.html">Header</a><ul class='methods'><li data-type='method'><a href="module-Header.html#~Header">Header</a></li></ul></li><li><a href="module-HeaderData.html">HeaderData</a></li><li><a href="module-HeaderSection.html">HeaderSection</a></li><li></li><li><a href="module-Icons.html">Icons</a><ul class='methods'><li data-type='method'><a href="module-Icons.html#~Icons">Icons</a></li></ul></li><li><a href="module-LivePreviewDropdown.html">LivePreviewDropdown</a></li><li><a href="module-Logo.html">Logo</a><ul class='methods'><li data-type='method'><a href="module-Logo.html#~Logo">Logo</a></li></ul></li><li><a href="module-ModuleRights.html">ModuleRights</a><ul class='methods'><li data-type='method'><a href="module-ModuleRights.html#~callSaveAndUpdateAPI">callSaveAndUpdateAPI</a></li><li data-type='method'><a href="module-ModuleRights.html#~fetchMenus">fetchMenus</a></li><li data-type='method'><a href="module-ModuleRights.html#~fetchRoles">fetchRoles</a></li><li data-type='method'><a href="module-ModuleRights.html#~funSetTableByRole">funSetTableByRole</a></li><li data-type='method'><a href="module-ModuleRights.html#~funSetTableByRole">funSetTableByRole</a></li></ul></li><li><a href="module-MultiSearchableSelect.html">MultiSearchableSelect</a></li><li></li><li><a href="module-NOC.html">NOC</a><ul class='methods'><li data-type='method'><a href="module-NOC.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-NOC.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-NOC.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-NOC.html#~getCookie">getCookie</a></li></ul></li><li></li><li></li><li></li><li><a href="module-OfficeOrderCard.html">OfficeOrderCard</a><ul class='methods'><li data-type='method'><a href="module-OfficeOrderCard.html#~OfficeOrderCard">OfficeOrderCard</a></li><li data-type='method'><a href="module-OfficeOrderCard.html#~OfficeOrderPage">OfficeOrderPage</a></li></ul></li><li><a href="module-OfficeOrderPreview.html">OfficeOrderPreview</a><ul class='methods'><li data-type='method'><a href="module-OfficeOrderPreview.html#~OfficeOrderPreview">OfficeOrderPreview</a></li><li data-type='method'><a href="module-OfficeOrderPreview.html#~base64ToBlob">base64ToBlob</a></li></ul></li><li><a href="module-OtpVerification.html">OtpVerification</a><ul class='methods'><li data-type='method'><a href="module-OtpVerification.html#~OtpVerification">OtpVerification</a></li><li data-type='method'><a href="module-OtpVerification.html#~addTrustedDevice">addTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~checkTrustedDevice">checkTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~clearOtpInputs">clearOtpInputs</a></li><li data-type='method'><a href="module-OtpVerification.html#~focusInput">focusInput</a></li><li data-type='method'><a href="module-OtpVerification.html#~forcePageRefresh">forcePageRefresh</a></li><li data-type='method'><a href="module-OtpVerification.html#~formatDate">formatDate</a></li><li data-type='method'><a href="module-OtpVerification.html#~formatTime">formatTime</a></li><li data-type='method'><a href="module-OtpVerification.html#~generateDeviceFingerprint">generateDeviceFingerprint</a></li><li data-type='method'><a href="module-OtpVerification.html#~getAuthHeaders">getAuthHeaders</a></li><li data-type='method'><a href="module-OtpVerification.html#~getDeviceInfo">getDeviceInfo</a></li><li data-type='method'><a href="module-OtpVerification.html#~getUsername">getUsername</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleKeyDown">handleKeyDown</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleOtpChange">handleOtpChange</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleOtpSubmit">handleOtpSubmit</a></li><li data-type='method'><a href="module-OtpVerification.html#~handlePaste">handlePaste</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleResendOtp">handleResendOtp</a></li><li data-type='method'><a href="module-OtpVerification.html#~registerCurrentTab">registerCurrentTab</a></li><li data-type='method'><a href="module-OtpVerification.html#~removeTrustedDevice">removeTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~skipOtpForTrustedDevice">skipOtpForTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~startOtpTimer">startOtpTimer</a></li></ul></li><li><a href="module-PageContainer.html">PageContainer</a><ul class='methods'><li data-type='method'><a href="module-PageContainer.html#~PageContainer">PageContainer</a></li></ul></li><li><a href="module-PurposeofVisit.html">PurposeofVisit</a></li><li><a href="module-QmsEsateApproval.html">QmsEsateApproval</a></li><li><a href="module-RemarksAndActions.html">RemarksAndActions</a><ul class='methods'><li data-type='method'><a href="module-RemarksAndActions.html#~RemarksAndActions">RemarksAndActions</a></li><li data-type='method'><a href="module-RemarksAndActions.html#~RemarksAndActions">RemarksAndActions</a></li></ul></li><li></li><li></li><li><a href="module-Router.html">Router</a><ul class='methods'><li data-type='method'><a href="module-Router.html#~DynamicComponent">DynamicComponent</a></li><li data-type='method'><a href="module-Router.html#~DynamicRouterProvider">DynamicRouterProvider</a></li><li data-type='method'><a href="module-Router.html#~RouteLoader">RouteLoader</a></li><li data-type='method'><a href="module-Router.html#~requireAuth">requireAuth</a></li></ul></li><li><a href="module-SaveandHold.html">SaveandHold</a><ul class='methods'><li data-type='method'><a href="module-SaveandHold.html#~GenericFileViewerModal">GenericFileViewerModal</a></li><li data-type='method'><a href="module-SaveandHold.html#~SaveandHold">SaveandHold</a></li><li data-type='method'><a href="module-SaveandHold.html#~calculateDuration">calculateDuration</a></li><li data-type='method'><a href="module-SaveandHold.html#~formatTimestamp">formatTimestamp</a></li><li data-type='method'><a href="module-SaveandHold.html#~getToColumnHtml">getToColumnHtml</a></li></ul></li><li><a href="module-Scrollbar.html">Scrollbar</a><ul class='methods'><li data-type='method'><a href="module-Scrollbar.html#~Scrollbar">Scrollbar</a></li></ul></li><li><a href="module-SearchableSelect.html">SearchableSelect</a></li><li><a href="module-Settings.html">Settings</a><ul class='methods'><li data-type='method'><a href="module-Settings.html#~Settings">Settings</a></li><li data-type='method'><a href="module-Settings.html#~decodeUserData">decodeUserData</a></li><li data-type='method'><a href="module-Settings.html#~getCookie">getCookie</a></li></ul></li><li><a href="module-Sidebar.html">Sidebar</a><ul class='methods'><li data-type='method'><a href="module-Sidebar.html#~Sidebar">Sidebar</a></li></ul></li><li><a href="module-SidebarItems.html">SidebarItems</a></li><li><a href="module-StateMaster.html">StateMaster</a></li><li><a href="module-TextEdit.html">TextEdit</a><ul class='methods'><li data-type='method'><a href="module-TextEdit.html#~TextEdit">TextEdit</a></li></ul></li><li><a href="module-Topbar;.html">Topbar;</a><ul class='methods'><li data-type='method'><a href="module-Topbar;.html#~Topbar">Topbar</a></li><li data-type='method'><a href="module-Topbar;.html#~getCookie">getCookie</a></li></ul></li><li><a href="module-UIComponents.html">UIComponents</a><ul class='methods'><li data-type='method'><a href="module-UIComponents.html#~DaysCell">DaysCell</a></li><li data-type='method'><a href="module-UIComponents.html#~OverdueBadge">OverdueBadge</a></li><li data-type='method'><a href="module-UIComponents.html#~PriorityIcon">PriorityIcon</a></li><li data-type='method'><a href="module-UIComponents.html#~ProfileAvatar">ProfileAvatar</a></li><li data-type='method'><a href="module-UIComponents.html#~ProgressBar">ProgressBar</a></li><li data-type='method'><a href="module-UIComponents.html#~SmartTooltip">SmartTooltip</a></li><li data-type='method'><a href="module-UIComponents.html#~getDaysAgo">getDaysAgo</a></li><li data-type='method'><a href="module-UIComponents.html#~getNumericDaysAgo">getNumericDaysAgo</a></li><li data-type='method'><a href="module-UIComponents.html#~getStatusColor">getStatusColor</a></li></ul></li><li><a href="module-components_Roadmap.html">components/Roadmap</a><ul class='methods'><li data-type='method'><a href="module-components_Roadmap.html#~Roadmap">Roadmap</a></li></ul></li><li><a href="module-src_components_UIShowcase.html">src/components/UIShowcase</a><ul class='methods'><li data-type='method'><a href="module-src_components_UIShowcase.html#~UIShowcase">UIShowcase</a></li></ul></li><li><a href="module-src_components_employeeEfile_employeeEfileData.html">src/components/employeeEfile/employeeEfileData</a></li><li></li><li><a href="module-src_components_ui.html">src/components/ui</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui.html#~AnimatedSlide">AnimatedSlide</a></li></ul></li><li></li><li></li><li><a href="module-src_components_ui_Alerts.html">src/components/ui/Alerts</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Alerts.html#~Alerts">Alerts</a></li></ul></li><li><a href="module-src_components_ui_Avatar.html">src/components/ui/Avatar</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Avatar.html#~Avatar">Avatar</a></li></ul></li><li><a href="module-src_components_ui_Badge.html">src/components/ui/Badge</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Badge.html#~Badge">Badge</a></li></ul></li><li><a href="module-src_components_ui_Button.html">src/components/ui/Button</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Button.html#~Button">Button</a></li><li data-type='method'><a href="module-src_components_ui_Button.html#~ButtonGroup">ButtonGroup</a></li><li data-type='method'><a href="module-src_components_ui_Button.html#~NavigationContainer">NavigationContainer</a></li></ul></li><li></li><li><a href="module-src_components_ui_Card.html">src/components/ui/Card</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Card.html#~Card">Card</a></li></ul></li><li><a href="module-src_components_ui_Checkbox.html">src/components/ui/Checkbox</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Checkbox.html#~Checkbox">Checkbox</a></li></ul></li><li><a href="module-src_components_ui_Checkboxes.html">src/components/ui/Checkboxes</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Checkboxes.html#~CommonCheckbox">CommonCheckbox</a></li></ul></li><li><a href="module-src_components_ui_DialogBox.html">src/components/ui/DialogBox</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_DialogBox.html#~DialogBox">DialogBox</a></li></ul></li><li><a href="module-src_components_ui_Input.html">src/components/ui/Input</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Input.html#~Input">Input</a></li></ul></li><li><a href="module-src_components_ui_Pagination.html">src/components/ui/Pagination</a></li><li><a href="module-src_components_ui_PriorityIcon.html">src/components/ui/PriorityIcon</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_PriorityIcon.html#~PriorityIcon">PriorityIcon</a></li></ul></li><li><a href="module-src_components_ui_TextArea.html">src/components/ui/TextArea</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_TextArea.html#~TextArea">TextArea</a></li></ul></li><li><a href="module-src_hooks_useUserMonitor.html">src/hooks/useUserMonitor</a></li><li><a href="module-src_pages_Inbox_Inbox.html">src/pages/Inbox/Inbox</a></li><li><a href="module-src_services_EnhancedDynamicDecryption.html">src/services/EnhancedDynamicDecryption</a><ul class='methods'><li data-type='method'><a href="module-src_services_EnhancedDynamicDecryption.html#~base64ToArrayBuffer">base64ToArrayBuffer</a></li><li data-type='method'><a href="module-src_services_EnhancedDynamicDecryption.html#~getAuthHeaders">getAuthHeaders</a></li></ul></li><li><a href="module-src_utils_decrypt.html">src/utils/decrypt</a><ul class='methods'><li data-type='method'><a href="module-src_utils_decrypt.html#~base64ToArrayBuffer">base64ToArrayBuffer</a></li></ul></li><li><a href="module-src_views_Menus_EFile.html">src/views/Menus/EFile</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DetailItem">DetailItem</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DetailItem">DetailItem</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DocumentStatus">DocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DocumentStatus">DocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~FileChip">FileChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~FileChip">FileChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~StatusChip">StatusChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~StatusChip">StatusChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~TableField">TableField</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~TableField">TableField</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getDocumentStatus">getDocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getDocumentStatus">getDocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInitials">getInitials</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInitials">getInitials</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInsuranceDisplay">getInsuranceDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInsuranceDisplay">getInsuranceDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getLTCDisplay">getLTCDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getLTCDisplay">getLTCDisplay</a></li></ul></li><li></li><li><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html">src/views/Menus/StaffAdditionalDetails/DependentDetails</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html#~DependentDetails">DependentDetails</a></li><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html#~useResponsive">useResponsive</a></li></ul></li><li><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html">src/views/Menus/StaffAdditionalDetails/ExperienceDetails</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html#~ExperienceDetails">ExperienceDetails</a></li><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html#~useResponsive">useResponsive</a></li></ul></li><li><a href="module-src_views_OfficeOrder_OfficeOrderTable.html">src/views/OfficeOrder/OfficeOrderTable</a><ul class='methods'><li data-type='method'><a href="module-src_views_OfficeOrder_OfficeOrderTable.html#~OfficeOrderTable">OfficeOrderTable</a></li></ul></li><li><a href="module-src_views_authentication_auth_encryption.html">src/views/authentication/auth/encryption</a><ul class='methods'><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.authenticateUser">authenticateUser</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.decryptGCM">decryptGCM</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.encryptECB">encryptECB</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getDecryptKeyFromCookies">getDecryptKeyFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getSessionIdFromCookies">getSessionIdFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getUserFromCookies">getUserFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.isUserAuthenticated">isUserAuthenticated</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.logoutUser">logoutUser</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~deleteCookie">deleteCookie</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~generate256BitKey">generate256BitKey</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~getAuthHeaders">getAuthHeaders</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~insertSessionData">insertSessionData</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~saveUserToCookies">saveUserToCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~setCookie">setCookie</a></li></ul></li><li><a href="module-useTracker.html">useTracker</a></li></ul><h3>Global</h3><ul><li><a href="global.html#API_STATIC_TOKEN">API_STATIC_TOKEN</a></li><li><a href="global.html#ActivityTab">ActivityTab</a></li><li><a href="global.html#CommonDataTable">CommonDataTable</a></li><li><a href="global.html#DateInput">DateInput</a></li><li><a href="global.html#DatePicker">DatePicker</a></li><li><a href="global.html#DatePickerField">DatePickerField</a></li><li><a href="global.html#DateRangePicker">DateRangePicker</a></li><li><a href="global.html#DocumentUpload">DocumentUpload</a></li><li><a href="global.html#DocumentsMain">DocumentsMain</a></li><li><a href="global.html#DocumentsTab">DocumentsTab</a></li><li><a href="global.html#DropZone">DropZone</a></li><li><a href="global.html#EmojiRating">EmojiRating</a></li><li><a href="global.html#FancyCircularLoader">FancyCircularLoader</a></li><li><a href="global.html#FeedbackTab">FeedbackTab</a></li><li><a href="global.html#FileUpload">FileUpload</a></li><li><a href="global.html#ImageUpload">ImageUpload</a></li><li><a href="global.html#InlineDateRangePicker">InlineDateRangePicker</a></li><li><a href="global.html#LoaderWrapper">LoaderWrapper</a></li><li><a href="global.html#Login2">Login2</a></li><li><a href="global.html#MenuListProps">MenuListProps</a></li><li><a href="global.html#MultiFileUpload">MultiFileUpload</a></li><li><a href="global.html#MultiSearchableSelect">MultiSearchableSelect</a></li><li><a href="global.html#MultiSelect">MultiSelect</a></li><li><a href="global.html#OverviewTab">OverviewTab</a></li><li><a href="global.html#PDF_ENDPOINT">PDF_ENDPOINT</a></li><li><a href="global.html#PRIORITY_TO_API_ID">PRIORITY_TO_API_ID</a></li><li><a href="global.html#Preview">Preview</a></li><li><a href="global.html#Profile">Profile</a></li><li><a href="global.html#Ring">Ring</a></li><li><a href="global.html#RingA">RingA</a></li><li><a href="global.html#RingB">RingB</a></li><li><a href="global.html#RingC">RingC</a></li><li><a href="global.html#RingD">RingD</a></li><li><a href="global.html#STATUS_TO_API_ID">STATUS_TO_API_ID</a></li><li><a href="global.html#Svg">Svg</a></li><li><a href="global.html#TASK_DETAIL_ENDPOINT">TASK_DETAIL_ENDPOINT</a></li><li><a href="global.html#TASK_SUMMARY_ENDPOINT">TASK_SUMMARY_ENDPOINT</a></li><li><a href="global.html#TaskCards">TaskCards</a></li><li><a href="global.html#Tooltip">Tooltip</a></li><li><a href="global.html#anchorOrigin">anchorOrigin</a></li><li><a href="global.html#base64ToBlob">base64ToBlob</a></li><li><a href="global.html#baseCardStyles">baseCardStyles</a></li><li><a href="global.html#customRoleColors">customRoleColors</a></li><li><a href="global.html#documents">documents</a></li><li><a href="global.html#emojiMap">emojiMap</a></li><li><a href="global.html#executeEncryptedApiCall">executeEncryptedApiCall</a></li><li><a href="global.html#fetchPDFDocument">fetchPDFDocument</a></li><li><a href="global.html#fetchTaskDetails">fetchTaskDetails</a></li><li><a href="global.html#fetchTaskSummary">fetchTaskSummary</a></li><li><a href="global.html#getAuthHeaders">getAuthHeaders</a></li><li><a href="global.html#getContentAnchorEl">getContentAnchorEl</a></li><li><a href="global.html#getEmployeeId">getEmployeeId</a></li><li><a href="global.html#getInitials">getInitials</a></li><li><a href="global.html#getSessionId">getSessionId</a></li><li><a href="global.html#handleChipDelete">handleChipDelete</a></li><li><a href="global.html#handleClearAll">handleClearAll</a></li><li><a href="global.html#mapApiTaskToTaskCard">mapApiTaskToTaskCard</a></li><li><a href="global.html#renderContent">renderContent</a></li><li><a href="global.html#renderSelectedCount">renderSelectedCount</a></li><li><a href="global.html#ringA">ringA</a></li><li><a href="global.html#ringB">ringB</a></li><li><a href="global.html#ringC">ringC</a></li><li><a href="global.html#ringD">ringD</a></li><li><a href="global.html#scrollbarStyles">scrollbarStyles</a></li><li><a href="global.html#selectedCount">selectedCount</a></li><li><a href="global.html#transformOrigin">transformOrigin</a></li><li><a href="global.html#useResponsive">useResponsive</a></li></ul>
+    
+</nav>
+
+<div id="main">
+    
+    <h1 class="page-title">components/Process/DocumentsGrid.js</h1>
+    
+
+    
+
+
+
+    
+    <section>
+        <article>
+            <pre class="prettyprint source linenums"><code>
+
+// // /**
+// //  * @file DocumentGrid.js
+// //  * @description
+// //  * React component for displaying and managing document uploads in a table format with upload, preview, add/remove functionality.
+// //  * Supports batch uploads, file validation, encryption/decryption, read-only documents, and mandatory requirements.
+// //  * Updated: Added disabled prop support to UploadAction for read-only states and submitting.
+// //  * @module DocumentGrid
+// //  * @author Rakshana
+// //  * @date 06/12/2025
+// //  * @since 1.0.0
+// //  */
+
+// // import React, { useState, useRef, useEffect, useCallback } from "react";
+// // import {
+// //   Stack,
+// //   Typography,
+// //   IconButton,
+// //   Tooltip,
+// //   Box,
+// //   Chip,
+// //   Table,
+// //   TableBody,
+// //   TableCell,
+// //   TableContainer,
+// //   TableHead,
+// //   TableRow,
+// //   Paper,
+// //   LinearProgress,
+// //   Button,
+// //   Skeleton,
+// //   useMediaQuery,
+// //   TextField,
+// //   FormControl,
+// //   InputLabel,
+// //   Select,
+// //   MenuItem,
+// //   CircularProgress,
+// //   Dialog,
+// //   DialogTitle,
+// //   DialogContent,
+// //   Alert,
+// // } from "@mui/material";
+// // import {
+// //   Close as CloseIcon,
+// //   CloudUploadOutlined,
+// //   Add as AddIcon,
+// //   DescriptionOutlined,
+// //   InsertDriveFileOutlined,
+// //   Save as SaveIcon,
+// //   Cancel as CancelIcon,
+// //   DeleteForeverOutlined,
+// //   Send as SendIcon,
+// //   WarningAmberRounded,
+// // } from "@mui/icons-material";
+// // import TextSnippetOutlinedIcon from "@mui/icons-material/TextSnippetOutlined";
+// // import { useTheme, alpha, styled, keyframes } from "@mui/material/styles";
+// // import FeedbackAlert from "src/components/ui/Alert2";
+// // import {
+// //   decryptData,
+// //   validateJsonData,
+// //   isWebCryptoSupported,
+// //   encryptPayloadForGo,
+// // } from "src/components/Encryption/EncryptionKey";
+// // // import {SaveButton} from "src/components/ui/Button.js"; // REMOVED: Button is now in the parent component
+
+// // const API_URL = "https://wftest1.iitm.ac.in:5555/FetchDocdetails";
+// // const FILE_DOWNLOAD_API = "https://wftest1.iitm.ac.in:5555/FileDownload";
+// // const FILE_UPLOAD_API = "https://wftest1.iitm.ac.in:5555/FileUpload";
+
+// // /**
+// //  * Retrieves the employee ID from browser cookies.
+// //  * @returns {string|null} The employee ID if found, otherwise null.
+// //  */
+// // const getEmpIdFromCookies = () => {
+// //   if (typeof document === 'undefined') return null;
+// //   const cookies = document.cookie.split(';');
+// //   for (let cookie of cookies) {
+// //     const [name, value] = cookie.trim().split('=');
+// //     if (name === 'EmpId') {
+// //       return decodeURIComponent(value);
+// //     }
+// //   }
+// //   return null;
+// // };
+
+// // /**
+// //  * Sorts documents by mandatory status first, then by document type alphabetically.
+// //  * @param {Array&lt;Object>} docs - Array of document objects.
+// //  * @returns {Array&lt;Object>} Sorted array of documents.
+// //  */
+// // const sortDocuments = (docs) => {
+// //   return [...docs].sort((a, b) => {
+// //     if (a.isMandatory &amp;&amp; !b.isMandatory) return -1;
+// //     if (!a.isMandatory &amp;&amp; b.isMandatory) return 1;
+// //     return a.documentType.localeCompare(b.documentType);
+// //   });
+// // };
+
+// // /**
+// //  * Validates a file against size and type constraints.
+// //  * @param {File|null} file - The file to validate.
+// //  * @param {string} allowedTypesStr - Comma-separated string of allowed file types (e.g., "pdf,image").
+// //  * @param {number} maxSizeMB - Maximum file size in MB.
+// //  * @returns {Object} Validation result with `valid` boolean and `msg` string.
+// //  */
+// // const validateFile = (file, allowedTypesStr, maxSizeMB) => {
+// //   if (!file) return { valid: false, msg: "No file selected" };
+// //   const fileSizeMB = file.size / (1024 * 1024);
+// //   if (fileSizeMB > maxSizeMB) {
+// //     return { valid: false, msg: `File exceeds maximum size of ${maxSizeMB} MB` };
+// //   }
+// //   if (allowedTypesStr &amp;&amp; allowedTypesStr !== "*") {
+// //     const fileExt = file.name.split(".").pop().toLowerCase();
+// //     const allowed = allowedTypesStr.toLowerCase().split(",").map(t => t.trim().replace('.', ''));
+// //     const isImage = file.type.startsWith("image/");
+// //     if (allowed.includes("image") &amp;&amp; isImage) return { valid: true };
+
+// //     if (!allowed.includes(fileExt)) {
+// //       return { valid: false, msg: `Invalid file type. Allowed: ${allowedTypesStr}` };
+// //     }
+// //   }
+
+// //   return { valid: true };
+// // };
+
+// // const fadeInUp = keyframes`
+// //   from { opacity: 0; transform: translateY(20px); }
+// //   to { opacity: 1; transform: translateY(0); }
+// // `;
+
+// // const GlassCard = styled(Paper)(({ theme }) => ({
+// //   borderRadius: 16,
+// //   background: `linear-gradient(145deg, ${alpha(
+// //     theme.palette.background.paper,
+// //     0.9
+// //   )}, ${alpha(theme.palette.background.paper, 0.95)})`,
+// //   backdropFilter: "blur(10px)",
+// //   border: `1px solid ${alpha(theme.palette.divider, 0.1)}`,
+// //   boxShadow: `0 8px 32px 0 ${alpha(theme.palette.common.black, 0.08)}`,
+// //   overflow: "hidden",
+// //   transition: "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+// //   animation: `${fadeInUp} 0.6s ease-out`,
+// // }));
+
+// // const StyledTableHead = styled(TableHead)(({ theme }) => ({
+// //   background: `linear-gradient(135deg, ${alpha(
+// //     theme.palette.primary.main,
+// //     0.03
+// //   )}, ${alpha(theme.palette.primary.main, 0.08)})`,
+// //   "&amp; .MuiTableCell-root": {
+// //     color: theme.palette.text.primary,
+// //     fontWeight: 700,
+// //     fontSize: "0.75rem",
+// //     textTransform: "uppercase",
+// //     paddingTop: theme.spacing(2),
+// //     paddingBottom: theme.spacing(2),
+// //     borderBottom: "none",
+// //   },
+// // }));
+
+// // const StyledTableRow = styled(TableRow)(({ theme }) => ({
+// //   "&amp; .MuiTableCell-root": {
+// //     paddingTop: theme.spacing(2),
+// //     paddingBottom: theme.spacing(2),
+// //     fontSize: "0.875rem",
+// //     borderBottom: `1px solid ${alpha(theme.palette.divider, 0.05)}`,
+// //     verticalAlign: "middle",
+// //   },
+// //   "&amp;:hover": {
+// //     backgroundColor: alpha(theme.palette.primary.main, 0.02),
+// //   },
+// // }));
+
+// // const FileIconBox = styled(Box)(({ theme, color, uploaded }) => ({
+// //   width: 48,
+// //   height: 48,
+// //   borderRadius: 12,
+// //   display: "flex",
+// //   alignItems: "center",
+// //   justifyContent: "center",
+// //   background: uploaded
+// //     ? `linear-gradient(135deg, ${alpha(color, 0.1)}, ${alpha(color, 0.2)})`
+// //     : `linear-gradient(135deg, ${alpha(
+// //         theme.palette.action.active,
+// //         0.05
+// //       )}, ${alpha(theme.palette.action.active, 0.1)})`,
+// //   color: uploaded ? color : theme.palette.action.active,
+// //   position: "relative",
+// // }));
+
+// // const UploadZone = styled(Box, {
+// //   shouldForwardProp: (prop) =>
+// //     prop !== "isDragging" &amp;&amp; prop !== "hasFile" &amp;&amp; prop !== "compact",
+// // })(({ theme, isDragging, hasFile, color, compact }) => ({
+// //   border: `2px dashed ${
+// //     isDragging
+// //       ? color
+// //       : hasFile
+// //       ? alpha(color, 0.5)
+// //       : alpha(theme.palette.divider, 0.3)
+// //   }`,
+// //   borderRadius: 12,
+// //   background: isDragging
+// //     ? `linear-gradient(135deg, ${alpha(color, 0.1)}, ${alpha(color, 0.2)})`
+// //     : hasFile
+// //     ? alpha(theme.palette.success.main, 0.02)
+// //     : "transparent",
+// //   padding: compact ? theme.spacing(0.5) : theme.spacing(3),
+// //   textAlign: "center",
+// //   cursor: hasFile ? "default" : "pointer",
+// //   transition: "all 0.2s ease",
+// //   position: "relative",
+// //   overflow: "hidden",
+// //   display: "flex",
+// //   alignItems: "center",
+// //   justifyContent: "center",
+// //   minHeight: compact ? 45 : "auto",
+// //   width: "100%",
+// //   transform: isDragging ? "scale(1.02)" : "scale(1)",
+// //   "&amp;:hover": !hasFile &amp;&amp; {
+// //     borderColor: color,
+// //     background: alpha(color, 0.02),
+// //   },
+// // }));
+
+// // const ActionButton = styled(IconButton)(({ theme }) => ({
+// //   transition: "all 0.2s ease",
+// //   "&amp;:hover": { transform: "scale(1.1)" },
+// // }));
+
+// // /**
+// //  * UploadAction component for handling file selection, drag-and-drop, and validation.
+// //  * @component
+// //  * @param {Function} onFileSelect - Callback when a file is selected or removed.
+// //  * @param {File|null} selectedFile - Currently selected file.
+// //  * @param {string} [color="#1976d2"] - Color for styling.
+// //  * @param {Function} [onError] - Callback for validation errors.
+// //  * @param {boolean} [compact=false] - Compact mode for smaller UI.
+// //  * @param {string} [allowedTypes="pdf"] - Allowed file types.
+// //  * @param {number} [maxSizeMB=5] - Maximum file size in MB.
+// //  * @param {boolean} [disabled=false] - Disable interactions.
+// //  * @returns {JSX.Element} Upload zone with file handling UI.
+// //  */
+// // const UploadAction = ({
+// //   onFileSelect,
+// //   selectedFile,
+// //   color,
+// //   onError,
+// //   compact = false,
+// //   allowedTypes = "pdf",
+// //   maxSizeMB = 5,
+// //   disabled = false, // &lt;&lt;&lt; ADDED disabled PROP
+// // }) => {
+// //   const [uploading, setUploading] = useState(false);
+// //   const [isDragging, setIsDragging] = useState(false);
+// //   const inputRef = useRef(null);
+
+// //   const hasFile = !!selectedFile;
+// //   const fileName = selectedFile ? selectedFile.name : "";
+// //   const acceptString = allowedTypes 
+// //     ? allowedTypes.split(',').map(t => t.trim().startsWith('.') ? t : `.${t}`).join(',')
+// //     : "*";
+
+// //   /**
+// //    * Handles file selection and validation with a simulated upload delay.
+// //    * @param {File|null} file - Selected file.
+// //    */
+// //   const handleFileSelect = (file) => {
+// //     if (disabled || !file) return; // &lt;&lt;&lt; CHECK disabled
+// //     setUploading(true);
+// //     const validation = validateFile(file, allowedTypes, maxSizeMB);
+// //     if (!validation.valid) {
+// //         if (onError) onError(validation.msg);
+// //         setUploading(false);
+// //         return;
+// //     }
+
+// //     setTimeout(() => {
+// //       onFileSelect(file);
+// //       setUploading(false);
+// //     }, 600);
+// //   };
+
+// //   /**
+// //    * Removes the selected file.
+// //    * @param {React.SyntheticEvent} e - Event object.
+// //    */
+// //   const handleRemove = (e) => {
+// //     e.stopPropagation();
+// //     if (disabled) return; // &lt;&lt;&lt; CHECK disabled
+// //     onFileSelect(null);
+// //     if (inputRef.current) inputRef.current.value = "";
+// //   };
+
+// //   /**
+// //    * Handles drag over event.
+// //    * @param {React.DragEvent} e - Drag event.
+// //    */
+// //   const handleDragOver = (e) => {
+// //     if (disabled) return; // &lt;&lt;&lt; CHECK disabled
+// //     e.preventDefault();
+// //     e.stopPropagation();
+// //     setIsDragging(true);
+// //   };
+
+// //   /**
+// //    * Handles drag leave event.
+// //    * @param {React.DragEvent} e - Drag event.
+// //    */
+// //   const handleDragLeave = (e) => {
+// //     if (disabled) return; // &lt;&lt;&lt; CHECK disabled
+// //     e.preventDefault();
+// //     e.stopPropagation();
+// //     setIsDragging(false);
+// //   };
+
+// //   /**
+// //    * Handles drop event and processes dropped file.
+// //    * @param {React.DragEvent} e - Drop event.
+// //    */
+// //   const handleDrop = (e) => {
+// //     if (disabled) return; // &lt;&lt;&lt; CHECK disabled
+// //     e.preventDefault();
+// //     e.stopPropagation();
+// //     setIsDragging(false);
+// //     if (e.dataTransfer.files &amp;&amp; e.dataTransfer.files.length > 0) {
+// //       const droppedFile = e.dataTransfer.files[0];
+// //       handleFileSelect(droppedFile);
+// //       e.dataTransfer.clearData();
+// //     }
+// //   };
+
+// //   /**
+// //    * Handles click to trigger file input.
+// //    */
+// //   const handleClick = () => {
+// //     if (disabled) return; // &lt;&lt;&lt; CHECK disabled
+// //     if (!hasFile &amp;&amp; inputRef.current) {
+// //       inputRef.current.click();
+// //     }
+// //   };
+
+// //   return (
+// //     &lt;UploadZone
+// //       onClick={handleClick}
+// //       onDragOver={handleDragOver}
+// //       onDragLeave={handleDragLeave}
+// //       onDrop={handleDrop}
+// //       hasFile={hasFile}
+// //       isDragging={isDragging}
+// //       color={color}
+// //       compact={compact}
+// //       // Added visual styling for disabled state
+// //       sx={{ 
+// //           opacity: disabled ? 0.6 : 1, 
+// //           cursor: disabled ? 'not-allowed' : (hasFile ? 'default' : 'pointer'),
+// //           "&amp;:hover": !disabled &amp;&amp; !hasFile &amp;&amp; {
+// //               borderColor: color,
+// //               background: alpha(color, 0.02),
+// //           },
+// //       }}
+// //     >
+// //       &lt;input
+// //         ref={inputRef}
+// //         type="file"
+// //         hidden
+// //         accept={acceptString}
+// //         onChange={(e) => handleFileSelect(e.target.files[0])}
+// //         disabled={disabled} // &lt;&lt;&lt; Disabled the actual input
+// //       />
+// //       {uploading &amp;&amp; (
+// //         &lt;LinearProgress
+// //           sx={{ position: "absolute", top: 0, left: 0, right: 0, height: 3 }}
+// //         />
+// //       )}
+
+// //       {hasFile ? (
+// //         &lt;Stack
+// //           direction="row"
+// //           alignItems="center"
+// //           justifyContent="space-between"
+// //           spacing={1}
+// //           sx={{ width: "100%", px: 1 }}
+// //         >
+// //           &lt;Stack
+// //             direction="row"
+// //             alignItems="center"
+// //             spacing={1}
+// //             sx={{ overflow: "hidden" }}
+// //           >
+// //             &lt;InsertDriveFileOutlined sx={{ color: color, fontSize: 20 }} />
+// //             &lt;Box
+// //               textAlign="left"
+// //               sx={{ minWidth: 0, maxWidth: compact ? 100 : 200 }}
+// //             >
+// //               &lt;Typography
+// //                 variant="caption"
+// //                 fontWeight={700}
+// //                 noWrap
+// //                 display="block"
+// //               >
+// //                 {fileName}
+// //               &lt;/Typography>
+// //             &lt;/Box>
+// //           &lt;/Stack>
+// //           &lt;ActionButton
+// //             size="small"
+// //             onClick={handleRemove}
+// //             color="error"
+// //             sx={{ p: 0.5 }}
+// //             disabled={disabled} // &lt;&lt;&lt; Disabled the remove button
+// //           >
+// //             &lt;CloseIcon fontSize="small" />
+// //           &lt;/ActionButton>
+// //         &lt;/Stack>
+// //       ) : (
+// //         &lt;Stack spacing={1} alignItems="center" direction="row">
+// //           &lt;CloudUploadOutlined
+// //             sx={{ fontSize: 24, color: isDragging ? color : alpha(color, 0.7) }}
+// //           />
+// //           &lt;Typography variant="caption" fontWeight={700} color="text.secondary">
+// //             {isDragging ? "Drop" : disabled ? "Read Only" : "Upload"} 
+// //           &lt;/Typography>
+// //         &lt;/Stack>
+// //       )}
+// //     &lt;/UploadZone>
+// //   );
+// // };
+
+// // /**
+// //  * DocumentGrid main component for managing document table with uploads.
+// //  * @component
+// //  * @param {string} [color="#1976d2"] - Primary color for styling.
+// //  * @param {Object} apiPayload - Payload for API calls (e.g., { P_id, employee_id }).
+// //  * @param {Function} [onSubmitStateChange] - Callback for submit button state updates.
+// //  * @returns {JSX.Element} Document management table UI.
+// //  */
+// // const DocumentGrid = ({ 
+// //   color = "#1976d2", 
+// //   apiPayload, 
+// //   onSubmitStateChange 
+// // }) => {
+// //   const theme = useTheme();
+// //   const isMobile = useMediaQuery(theme.breakpoints.down("sm"));
+// //   const [loading, setLoading] = useState(true);
+// //   const [documents, setDocuments] = useState([]);
+// //   const [availableDocTypes, setAvailableDocTypes] = useState([]);
+
+// //   const [isSubmitting, setIsSubmitting] = useState(false);
+// //   const [submitProgress, setSubmitProgress] = useState(0);
+
+// //   const [previewLoading, setPreviewLoading] = useState(false);
+// //   const [previewOpen, setPreviewOpen] = useState(false);
+// //   const [previewData, setPreviewData] = useState({
+// //     url: null,
+// //     type: null,
+// //     name: "",
+// //   });
+
+// //   const [isAdding, setIsAdding] = useState(false);
+// //   const [newDocName, setNewDocName] = useState(""); 
+// //   const [newDocFile, setNewDocFile] = useState(null);
+// //   const [selectedAvailableDoc, setSelectedAvailableDoc] = useState(null);
+
+// //   const [toast, setToast] = useState({
+// //     open: false,
+// //     message: "",
+// //     severity: "info",
+// //   });
+
+// //   /**
+// //    * Shows a toast notification.
+// //    * @param {string} message - Notification message.
+// //    * @param {string} [severity="info"] - Severity level.
+// //    */
+// //   const showToast = useCallback((message, severity = "info") =>
+// //     setToast({ open: true, message, severity }),
+// //   []);
+
+// //   /**
+// //    * Closes the toast notification.
+// //    */
+// //   const handleCloseToast = useCallback(() => 
+// //     setToast((prev) => ({ ...prev, open: false })), 
+// //   []);
+  
+// //   const pendingCount = documents.filter((d) => d.status === "pending").length;
+// //   const hasPending = pendingCount > 0;
+// //   const missingMandatoryDocs = documents.filter(d => d.isMandatory &amp;&amp; (d.status === "missing" || !d.file));
+// //   const isMissingMandatory = missingMandatoryDocs.length > 0;
+// //   const isSubmitDisabled = isSubmitting || !hasPending || isMissingMandatory;
+
+// //   /**
+// //    * Handles batch upload of pending documents with encryption and validation.
+// //    */
+// //   const handleBatchUpload = useCallback(async () => {
+// //     if (!apiPayload) {
+// //       showToast("Missing API Payload", "error");
+// //       return;
+// //     }
+
+// //     const pendingDocs = documents.filter(
+// //       (doc) => doc.rawFile instanceof File &amp;&amp; doc.status === "pending"
+// //     );
+// //     if (pendingDocs.length === 0) {
+// //       showToast("No pending documents to upload", "info");
+// //       return;
+// //     }
+
+// //     setIsSubmitting(true);
+// //     setSubmitProgress(0);
+
+// //     const employeeId = getEmpIdFromCookies() || apiPayload.employee_id || apiPayload.empid || apiPayload.P_id || "unknown";
+
+// //     try {
+// //       const uploadPromises = pendingDocs.map(async (doc, index) => {
+// //         // Skip upload for read-only documents that might have been marked as pending due to an internal error or edge case
+// //         if (doc.documentReadWrite === 1) {
+// //             console.warn(`Skipping upload for read-only document: ${doc.documentType}`);
+// //             return { ...doc, status: "uploaded" }; // Treat as already uploaded if read-only
+// //         }
+          
+// //         const { CurrentActivity, ...restPayload } = apiPayload;
+
+// //         const uploadPayload = {
+// //           ...restPayload,
+// //           token: "HRFGVJISOVp1fncC",
+// //           //Category: "ongoing",
+// //         };
+
+// //         const formData = new FormData();
+// //         let finalFileName = doc.file.name; 
+        
+// //         if (doc.fileNameFormat) {
+// //             const originalExt = doc.file.name.split('.').pop();
+// //             const nameBase = doc.fileNameFormat.replace(/&lt;[^>]*>/, employeeId);
+// //             finalFileName = `${nameBase}.${originalExt}`;
+// //         }
+
+// //         formData.append("file", doc.rawFile, finalFileName);
+        
+// //         const encryptedPayload = await encryptPayloadForGo(uploadPayload);
+// //         formData.append("Data", encryptedPayload);
+
+// //         const response = await fetch(FILE_UPLOAD_API, {
+// //           method: "POST",
+// //           body: formData,
+// //         });
+
+// //         if (!response.ok) {
+// //           throw new Error(
+// //             `Upload failed for ${doc.documentType}: ${response.statusText}`
+// //           );
+// //         }
+
+// //         const encryptedResponse = await response.json();
+// //         const decryptedData = await decryptData(encryptedResponse?.Data);
+// //         const parsedData = validateJsonData(decryptedData)
+// //           ? decryptedData
+// //           : JSON.parse(decryptedData);
+
+// //         return {
+// //           ...doc,
+// //           filePath: parsedData.Data.file_path,
+// //           file: { name: parsedData.Data.file_name || finalFileName }, 
+// //           status: "uploaded",
+// //           uploadDate: new Date().toLocaleDateString("en-GB"),
+// //         };
+// //       });
+
+// //       const results = await Promise.allSettled(uploadPromises);
+
+// //       let successCount = 0;
+// //       const updatedDocs = documents.map((doc) => {
+// //         const pendingIndex = pendingDocs.findIndex((p) => p.id === doc.id);
+// //         if (pendingIndex !== -1) {
+// //           const result = results[pendingIndex];
+// //           if (result.status === "fulfilled") {
+// //             successCount++;
+// //             return result.value;
+// //           } else {
+// //             console.error(
+// //               `Failed to upload ${doc.documentType}:`,
+// //               result.reason
+// //             );
+// //             return { ...doc, status: "failed" };
+// //           }
+// //         }
+// //         return doc;
+// //       });
+
+// //       setDocuments(updatedDocs);
+// //       setSubmitProgress(100);
+
+// //       if (successCount === pendingDocs.length) {
+// //         showToast(`Successfully uploaded ${successCount} documents`, "success");
+// //       } else {
+// //         showToast(
+// //           `Uploaded ${successCount}/${pendingDocs.length} documents. Check console for errors.`,
+// //           "warning"
+// //         );
+// //       }
+// //     } catch (err) {
+// //       showToast("Batch upload failed", "error");
+// //       console.error("Batch Upload Error:", err);
+// //     } finally {
+// //       setIsSubmitting(false);
+// //       setTimeout(() => setSubmitProgress(0), 1000);
+// //     }
+// //   }, [apiPayload, documents, showToast, setDocuments, setSubmitProgress, setIsSubmitting]);
+
+// //   // Expose submit state changes
+// //   useEffect(() => {
+// //     if (onSubmitStateChange) {
+// //       onSubmitStateChange({
+// //         onClick: handleBatchUpload,
+// //         disabled: isSubmitDisabled,
+// //         isSubmitting,
+// //         pendingCount,
+// //       });
+// //     }
+// //     // eslint-disable-next-line react-hooks/exhaustive-deps
+// //   }, [isSubmitDisabled, isSubmitting, pendingCount]);
+
+  
+// //   /**
+// //    * Fetches documents from API with encryption and populates table/dropdown data.
+// //    */
+// //   useEffect(() => {
+// //     const controller = new AbortController();
+// //     const signal = controller.signal;
+
+// //     const fetchDocuments = async () => {
+// //       if (!apiPayload) {
+// //         setLoading(false);
+// //         return;
+// //       }
+
+// //       try {
+// //         setLoading(true);
+// //         if (!isWebCryptoSupported())
+// //           throw new Error("Encryption not supported in this browser");
+
+// //         const encryptedPayload = await encryptPayloadForGo(apiPayload);
+
+// //         const response = await fetch(API_URL, {
+// //           method: "POST",
+// //           headers: { "Content-Type": "application/json" },
+// //           body: JSON.stringify({ Data: encryptedPayload }),
+// //           signal: signal,
+// //         });
+
+// //         if (!response.ok) {
+// //           throw new Error(`API Error: ${response.statusText}`);
+// //         }
+
+// //         const encryptedResponse = await response.json();
+// //         const decryptedData = await decryptData(encryptedResponse?.Data);
+// //         const parsedData = validateJsonData(decryptedData)
+// //           ? decryptedData
+// //           : JSON.parse(decryptedData);
+
+// //         const records = parsedData.Data.Records || [];
+
+// //         if (!signal.aborted) {
+// //           const tableDocs = [];
+// //           const dropdownDocs = [];
+
+// //           records.forEach((r, index) => {
+// //             const hasFile = r.document_name &amp;&amp; r.document_path;
+// //             const isMandatory = r.is_mandatory === 1;
+// //             const documentReadWrite = r.document_read_write; // &lt;&lt;&lt; GET READ/WRITE VALUE
+
+// //             if (hasFile || isMandatory) {
+// //                 tableDocs.push({
+// //                     id: `doc-${index}-${Date.now()}`,
+// //                     documentType: r.doc_type,
+// //                     file: hasFile ? { name: r.document_name } : null,
+// //                     rawFile: null, 
+// //                     filePath: hasFile ? r.document_path : null,
+// //                     uploadDate: hasFile ? new Date().toLocaleDateString("en-GB") : null,
+// //                     status: hasFile ? "uploaded" : "missing",
+// //                     isMandatory: isMandatory,
+// //                     documentReadWrite: documentReadWrite, // &lt;&lt;&lt; STORE READ/WRITE
+// //                     fileNameFormat: r.file_name_format,
+// //                     isPhoto: r.allowed_file_types?.includes("image") || false,
+// //                     allowedFileTypes: r.allowed_file_types,
+// //                     maxSizeMB: r.doc_size_mb || 5
+// //                 });
+// //             } 
+// //             // Only add to dropdown if it's a writable document (document_read_write === 2)
+// //             else if (documentReadWrite === 2) { 
+// //                 dropdownDocs.push({
+// //                     doc_type: r.doc_type,
+// //                     is_mandatory: r.is_mandatory,
+// //                     file_name_format: r.file_name_format,
+// //                     isPhoto: r.allowed_file_types?.includes("image") || false,
+// //                     allowed_file_types: r.allowed_file_types,
+// //                     doc_size_mb: r.doc_size_mb || 5
+// //                 });
+// //             }
+// //           });
+// //           const sortedTableDocs = sortDocuments(tableDocs);
+
+// //           setDocuments(sortedTableDocs);
+// //           setAvailableDocTypes(dropdownDocs);
+// //         }
+// //       } catch (err) {
+// //         if (err.name === "AbortError") return;
+// //         console.error("Fetch Documents Error:", err);
+// //         if (!signal.aborted) {
+// //           showToast(err.message || "Failed to load documents", "error");
+// //         }
+// //       } finally {
+// //         if (!signal.aborted) {
+// //           setLoading(false);
+// //         }
+// //       }
+// //     };
+
+// //     fetchDocuments();
+// //     return () => {
+// //       controller.abort();
+// //     };
+// //   }, [JSON.stringify(apiPayload), showToast]);
+  
+// //   /**
+// //    * Handles previewing a document file via download or local URL.
+// //    * @param {Object} doc - Document object.
+// //    */
+// //   const handlePreview = async (doc) => {
+// //     if (doc.rawFile instanceof File) {
+// //       const objectUrl = URL.createObjectURL(doc.rawFile);
+// //       setPreviewData({
+// //         url: objectUrl,
+// //         type: doc.documentType,
+// //         name: doc.rawFile.name,
+// //       });
+// //       setPreviewOpen(true);
+// //       return;
+// //     }
+
+// //     if (!apiPayload || !doc.filePath) {
+// //       showToast("Unable to preview file", "error");
+// //       return;
+// //     }
+
+// //     setPreviewLoading(true);
+// //     try {
+// //       const directoryPath = doc.filePath.replace(`/${doc.file.name}`, '');
+// //       const downloadPayload = {
+// //         "token": "HRFGVJISOVp1fncC",
+// //         "P_id": apiPayload.P_id,
+// //         "file_name": doc.file.name,
+// //         "file_path": directoryPath,
+// //       };
+
+// //       const encryptedPayload = await encryptPayloadForGo(downloadPayload);
+
+// //       const response = await fetch(FILE_DOWNLOAD_API, {
+// //         method: "POST",
+// //         headers: { "Content-Type": "application/json" },
+// //         body: JSON.stringify({ Data: encryptedPayload }),
+// //       });
+
+// //       if (!response.ok) throw new Error("Download failed");
+
+// //       const blob = await response.blob();
+// //       const objectUrl = URL.createObjectURL(blob);
+
+// //       setPreviewData({
+// //         url: objectUrl,
+// //         type: doc.documentType,
+// //         name: doc.file.name,
+// //       });
+// //       setPreviewOpen(true);
+// //     } catch (err) {
+// //       showToast(err.message, "error");
+// //     } finally {
+// //       setPreviewLoading(false);
+// //     }
+// //   };
+
+// //   /**
+// //    * Closes the preview dialog and revokes object URL.
+// //    */
+// //   const handleClosePreview = () => {
+// //     setPreviewOpen(false);
+// //     if (previewData.url) URL.revokeObjectURL(previewData.url);
+// //     setPreviewData({ url: null, type: null, name: "" });
+// //   };
+  
+// //   /**
+// //    * Initiates adding a new document row.
+// //    */
+// //   const handleAddRow = () => {
+// //     setIsAdding(true);
+// //     setNewDocName("");
+// //     setNewDocFile(null);
+// //     setSelectedAvailableDoc(null);
+// //   };
+
+// //   /**
+// //    * Cancels adding a new document.
+// //    */
+// //   const handleCancelAdd = () => {
+// //     setIsAdding(false);
+// //     setNewDocName("");
+// //     setNewDocFile(null);
+// //     setSelectedAvailableDoc(null);
+// //   };
+
+// //   /**
+// //    * Handles document type selection for new document.
+// //    * @param {React.ChangeEvent} event - Select change event.
+// //    */
+// //   const handleCategoryChange = (event) => {
+// //     const value = event.target.value;
+    
+// //     if (value === "Other") {
+// //       setNewDocName("Other");
+// //       setSelectedAvailableDoc({
+// //           doc_type: "Other",
+// //           file_name_format: "others_&lt;employee_id>",
+// //           is_mandatory: 0,
+// //           document_read_write: 2, // New documents are always writable for the user
+// //           isPhoto: false,
+// //           allowed_file_types: "pdf",
+// //           doc_size_mb: 5
+// //       });
+// //     } else {
+// //       const selectedObj = availableDocTypes.find(d => d.doc_type === value);
+// //       setNewDocName(value);
+// //       setSelectedAvailableDoc(selectedObj);
+// //       setNewDocFile(null); // Reset file if config changes
+// //     }
+// //   };
+
+// //   /**
+// //    * Saves the new document to the table.
+// //    */
+// //   const handleSaveNewDoc = () => {
+// //     if (!newDocName.trim()) {
+// //       showToast("Please specify a document name", "error");
+// //       return;
+// //     }
+
+// //     if (!newDocFile) {
+// //       showToast("Please upload the document file", "error");
+// //       return;
+// //     }
+
+// //     const newDoc = {
+// //       id: Date.now(),
+// //       documentType: newDocName === "Other" ? "Others" : newDocName,
+// //       file: newDocFile,
+// //       rawFile: newDocFile,
+// //       uploadDate: new Date().toLocaleDateString("en-GB"),
+// //       status: "pending",
+// //       filePath: null,
+// //       isMandatory: selectedAvailableDoc?.is_mandatory === 1,
+// //       documentReadWrite: 2, // New documents added by user should be writable
+// //       fileNameFormat: selectedAvailableDoc?.file_name_format,
+// //       isPhoto: selectedAvailableDoc?.isPhoto,
+// //       allowedFileTypes: selectedAvailableDoc?.allowed_file_types,
+// //       maxSizeMB: selectedAvailableDoc?.doc_size_mb
+// //     };
+// //     const updatedDocs = sortDocuments([...documents, newDoc]);
+// //     setDocuments(updatedDocs);
+
+// //     if (newDocName !== "Other") {
+// //         setAvailableDocTypes(prev => prev.filter(d => d.doc_type !== newDocName));
+// //     }
+
+// //     handleCancelAdd();
+// //     showToast("Document added (Pending Submit)", "success");
+// //   };
+
+// //   /**
+// //    * Removes a document row after confirmation, restoring to available types if applicable.
+// //    * @param {string|number} rowId - ID of the document to remove.
+// //    */
+// //   const handleRemoveRow = (rowId) => {
+// //     const docToRemove = documents.find(d => d.id === rowId);
+    
+// //     // Check if the document is read-only before confirming removal
+// //     if (docToRemove &amp;&amp; docToRemove.documentReadWrite === 1) {
+// //         showToast("Cannot remove a read-only document.", "error");
+// //         return;
+// //     }
+
+// //     if (window.confirm("Are you sure you want to remove this document?")) {
+      
+// //       setDocuments(documents.filter((d) => d.id !== rowId));
+
+// //       if (docToRemove &amp;&amp; docToRemove.documentType !== "Others") {
+// //           const restoredAvailable = {
+// //               doc_type: docToRemove.documentType,
+// //               is_mandatory: docToRemove.isMandatory ? 1 : 0,
+// //               file_name_format: docToRemove.fileNameFormat,
+// //               isPhoto: docToRemove.isPhoto,
+// //               allowed_file_types: docToRemove.allowedFileTypes,
+// //               doc_size_mb: docToRemove.maxSizeMB
+// //           };
+          
+// //           const exists = availableDocTypes.some(d => d.doc_type === restoredAvailable.doc_type);
+// //           if (!exists) {
+// //               setAvailableDocTypes(prev => [...prev, restoredAvailable].sort((a,b) => a.doc_type.localeCompare(b.doc_type)));
+// //           }
+// //       }
+      
+// //       showToast("Document removed", "success");
+// //     }
+// //   };
+
+// //   /**
+// //    * Handles direct file upload/replacement for a specific document row.
+// //    * @param {File|null} file - Selected file.
+// //    * @param {Object} rowData - Document row data.
+// //    */
+// //   const handleDirectUpload = useCallback((file, rowData) => {
+// //     // Prevent upload/replace if read-only
+// //     if (rowData.documentReadWrite === 1) {
+// //         showToast("This document is read-only and cannot be modified.", "error");
+// //         return;
+// //     }
+      
+// //     if (file === null) {
+// //       setTimeout(() => {
+// //         const updatedDocs = documents.map(doc => {
+// //           if (doc.id === rowData.id) {
+// //             return {
+// //               ...doc,
+// //               file: null,
+// //               rawFile: null,
+// //               status: "missing", // Reset to missing 
+// //               uploadDate: null,
+// //             };
+// //           }
+// //           return doc;
+// //         });
+// //         setDocuments(sortDocuments(updatedDocs)); // Re-sort after update
+// //         showToast(`Removed file for ${rowData.documentType}`, "info");
+// //       }, 800);
+// //       return;
+// //     }
+
+// //     if (!file) return;
+// //     setTimeout(() => {
+// //       const updatedDocs = documents.map(doc => {
+// //         if (doc.id === rowData.id) {
+// //           return {
+// //             ...doc,
+// //             file: { name: file.name },
+// //             rawFile: file,
+// //             status: "pending", // Changes status from 'missing'/'uploaded' to 'pending'
+// //             uploadDate: new Date().toLocaleDateString("en-GB"),
+// //           };
+// //         }
+// //         return doc;
+// //       });
+// //       setDocuments(sortDocuments(updatedDocs)); // Re-sort after update
+// //       showToast(`Added ${rowData.documentType} for upload`, "success");
+// //     }, 800);
+// //   }, [documents, showToast]);
+
+// //   if (loading)
+// //     return (
+// //       &lt;Box sx={{ width: "100%", p: isMobile ? 2 : 4 }}>
+// //         &lt;Paper sx={{ p: 2, borderRadius: 4 }}>
+// //           &lt;Skeleton variant="rectangular" height={400} />
+// //         &lt;/Paper>
+// //       &lt;/Box>
+// //     );
+    
+// //   // Added check for isReadOnly
+// //   const isAddButtonDisabled = isAdding || isSubmitting || availableDocTypes.length === 0;
+
+// //   return (
+// //     &lt;Box sx={{ width: "100%", p: isMobile ? 2 : 4, minHeight: "100vh" }}>
+// //       &lt;FeedbackAlert
+// //         open={toast.open}
+// //         message={toast.message}
+// //         severity={toast.severity}
+// //         onClose={handleCloseToast}
+// //       />
+
+// //       &lt;Stack
+// //         direction="row"
+// //         justifyContent="space-between"
+// //         alignItems="center"
+// //         sx={{ mb: 2, maxWidth: 1000, mx: "auto" }}
+// //       >
+// //         &lt;Typography variant="h6" fontWeight={700} color="text.secondary">
+// //           Documents
+// //         &lt;/Typography>
+// //         &lt;Stack direction="row" spacing={1}>
+// //           &lt;Button
+// //             variant="contained"
+// //             startIcon={&lt;AddIcon />}
+// //             onClick={handleAddRow}
+// //             disabled={isAddButtonDisabled}
+// //             sx={{
+// //               borderRadius: 2,
+// //               textTransform: "none",
+// //               background: `linear-gradient(135deg, ${color}, ${alpha(
+// //                 color,
+// //                 0.8
+// //               )})`,
+// //             }}
+// //           >
+// //             Add Document
+// //           &lt;/Button>
+// //           {/* Submit button was moved from here to the parent component */}
+// //         &lt;/Stack>
+// //       &lt;/Stack>
+      
+// //       {/* Alert for Missing Mandatory */}
+// //       {isMissingMandatory &amp;&amp; !loading &amp;&amp; (
+// //            &lt;Box sx={{ maxWidth: 1000, mx: "auto", mb: 2 }}>
+// //                 &lt;Alert 
+// //                     severity="error" 
+// //                     icon={&lt;WarningAmberRounded />}
+// //                     sx={{ borderRadius: 2 }}
+// //                 >
+// //                     Please upload the following mandatory documents to submit: 
+// //                     &lt;b> {missingMandatoryDocs.map(d => d.documentType).join(", ")}&lt;/b>
+// //                 &lt;/Alert>
+// //            &lt;/Box>
+// //       )}
+
+// //       {hasPending &amp;&amp; !isMissingMandatory &amp;&amp; (
+// //         &lt;Box sx={{ maxWidth: 1100, mx: "auto", mb: 2 }}>
+// //          &lt;Chip
+// //           label={`${pendingCount} document(s) pending upload`}
+// //           color="warning"
+// //           variant="outlined"
+// //           sx={{
+// //             ml: "auto",
+// //             display: "block",
+// //             maxWidth: "fit-content",
+// //             "&amp; .MuiChip-label": {
+// //               textAlign: "center",
+// //               width: "100%",
+// //               display: "flex",
+// //               justifyContent: "center",
+// //             },
+// //           }}
+// //         />
+
+// //         &lt;/Box>
+// //       )}
+
+// //       {isSubmitting &amp;&amp; (
+// //         &lt;Box sx={{ maxWidth: 1100, mx: "auto", mb: 2 }}>
+// //           &lt;LinearProgress
+// //             variant="determinate"
+// //             value={submitProgress}
+// //             sx={{ borderRadius: 2 }}
+// //           />
+// //           &lt;Typography
+// //             variant="caption"
+// //             color="text.secondary"
+// //             sx={{ display: "block", mt: 0.5, textAlign: "center" }}
+// //           >
+// //             Uploading {pendingCount} documents...
+// //           &lt;/Typography>
+// //         &lt;/Box>
+// //       )}
+
+// //       &lt;GlassCard sx={{ maxWidth: 1100, mx: "auto" }}>
+// //         {previewLoading &amp;&amp; &lt;LinearProgress color="info" />}
+// //         &lt;TableContainer>
+// //           &lt;Table>
+// //             &lt;StyledTableHead>
+// //               &lt;TableRow>
+// //                 &lt;TableCell width="30%" align="center">
+// //                   Document Name
+// //                 &lt;/TableCell>
+// //                 &lt;TableCell width="15%" align="center">
+// //                   Status
+// //                 &lt;/TableCell>
+// //                 &lt;TableCell width="25%" align="center">
+// //                   File Info
+// //                 &lt;/TableCell>
+// //                 &lt;TableCell width="30%" align="center">
+// //                   Actions
+// //                 &lt;/TableCell>
+// //               &lt;/TableRow>
+// //             &lt;/StyledTableHead>
+// //             &lt;TableBody>
+// //               {documents.length === 0 &amp;&amp; !isAdding ? (
+// //                  &lt;StyledTableRow>
+// //                      &lt;TableCell colSpan={4} align="center">
+// //                          &lt;Typography color="text.secondary" sx={{ py: 4 }}>
+// //                              No documents uploaded yet. Click "Add Document" to start.
+// //                          &lt;/Typography>
+// //                      &lt;/TableCell>
+// //                  &lt;/StyledTableRow>
+// //               ) : (
+// //                 documents.map((row) => {
+// //                     const isReadOnly = row.documentReadWrite === 1; // Check for read-only status
+                    
+// //                     return (
+// //                         &lt;StyledTableRow key={row.id}>
+// //                         &lt;TableCell>
+// //                             &lt;Stack direction="row" spacing={2} alignItems="center">
+// //                             &lt;FileIconBox color={color} uploaded={row.status !== "missing"}>
+// //                                 &lt;DescriptionOutlined />
+// //                             &lt;/FileIconBox>
+// //                             &lt;Box>
+// //                                 &lt;Typography variant="body2" fontWeight={700}>
+// //                                 {row.documentType}
+// //                                 {/* Required Red Asterisk */}
+// //                                 {row.isMandatory &amp;&amp; (
+// //                                     &lt;Typography
+// //                                     component="span"
+// //                                     color="error"
+// //                                     sx={{ ml: 0.5, fontSize: "1.2rem", lineHeight: 0.8, verticalAlign: "middle" }}
+// //                                     >
+// //                                     *
+// //                                     &lt;/Typography>
+// //                                 )}
+// //                                 &lt;/Typography>
+                                
+// //                                 &lt;Typography variant="caption" color="text.secondary" display="block" sx={{ mt: 0.5 }}>
+// //                                     Max: &lt;b>{row.maxSizeMB || 5}MB&lt;/b> | Type: &lt;b>{Array.isArray(row.allowedFileTypes) ? row.allowedFileTypes.join(", ") : row.allowedFileTypes || "*"}&lt;/b>
+// //                                     {isReadOnly &amp;&amp; (
+// //                                         &lt;Chip 
+// //                                             label="Read Only" 
+// //                                             size="small" 
+// //                                             color="info" 
+// //                                             variant="outlined" 
+// //                                             sx={{ ml: 1, height: 18, fontSize: '0.65rem' }} 
+// //                                         />
+// //                                     )}
+// //                                 &lt;/Typography>
+// //                             &lt;/Box>
+// //                             &lt;/Stack>
+// //                         &lt;/TableCell>
+
+// //                         &lt;TableCell>
+// //                             {row.status === "missing" ? (
+// //                                 &lt;Chip
+// //                                     label="Required"
+// //                                     size="small"
+// //                                     color="error"
+// //                                     variant="outlined"
+// //                                 />
+// //                             ) : (
+// //                                 &lt;Chip
+// //                                     label={
+// //                                         row.status === "uploaded"
+// //                                         ? "Uploaded"
+// //                                         : row.status === "pending"
+// //                                         ? "Pending Submit"
+// //                                         : "Failed"
+// //                                     }
+// //                                     size="small"
+// //                                     color={
+// //                                         row.status === "uploaded"
+// //                                         ? "success"
+// //                                         : row.status === "pending"
+// //                                         ? "info"
+// //                                         : "error"
+// //                                     }
+// //                                     variant="outlined"
+// //                                 />
+// //                             )}
+// //                         &lt;/TableCell>
+
+// //                         &lt;TableCell>
+// //                             {row.status === "missing" ? (
+// //                                  &lt;Typography variant="caption" color="text.secondary" fontStyle="italic">
+// //                                      -- No file uploaded --
+// //                                  &lt;/Typography>
+// //                             ) : (
+// //                                 &lt;Box>
+// //                                 &lt;Typography
+// //                                     variant="body2"
+// //                                     fontWeight={600}
+// //                                     color="text.primary"
+// //                                     noWrap
+// //                                 >
+// //                                     {row.file?.name || "Unknown File"}
+// //                                 &lt;/Typography>
+// //                                 &lt;Typography variant="caption" color="text.secondary">
+// //                                     {row.status === "pending"
+// //                                     ? "Pending Submit"
+// //                                     : row.uploadDate}
+// //                                 &lt;/Typography>
+// //                                 &lt;/Box>
+// //                             )}
+// //                         &lt;/TableCell>
+
+// //                         &lt;TableCell align="left">
+// //                             &lt;Stack
+// //                             direction="row"
+// //                             spacing={1}
+// //                             justifyContent="flex-start"
+// //                             alignItems="center"
+// //                             >
+// //                             {/* Upload Button */}
+// //                             &lt;Box sx={{ width: 180 }}>
+// //                                 &lt;UploadAction
+// //                                 docType={row.documentType}
+// //                                 isPhoto={row.isPhoto}
+// //                                 allowedTypes={row.allowedFileTypes}
+// //                                 maxSizeMB={row.maxSizeMB}
+// //                                 color={color}
+// //                                 compact={true}
+// //                                 selectedFile={row.file} 
+// //                                 onError={(msg) => showToast(msg, "error")}
+// //                                 onFileSelect={(file) => handleDirectUpload(file, row)}
+// //                                 disabled={isReadOnly || isSubmitting} // &lt;&lt;&lt; DISABLED IF READ ONLY OR SUBMITTING
+// //                                 />
+// //                             &lt;/Box>
+
+// //                             {/* Preview Button - Only if file exists */}
+// //                             {row.status !== "missing" &amp;&amp; row.status !== "failed" &amp;&amp; (
+// //                                 &lt;Tooltip title="View">
+// //                                     &lt;IconButton
+// //                                     size="small"
+// //                                     color="info"
+// //                                     onClick={() => handlePreview(row)}
+// //                                     disabled={previewLoading}
+// //                                     >
+// //                                     {previewLoading ? (
+// //                                         &lt;CircularProgress size={20} />
+// //                                     ) : (
+// //                                         &lt;TextSnippetOutlinedIcon fontSize="small" />
+// //                                     )}
+// //                                     &lt;/IconButton>
+// //                                 &lt;/Tooltip>
+// //                             )}
+
+// //                             {/* Delete Button - Disabled for Mandatory rows AND Read Only rows */}
+// //                             {!row.isMandatory &amp;&amp; !isReadOnly &amp;&amp; (
+// //                                 &lt;Tooltip title="Delete">
+// //                                     &lt;IconButton
+// //                                     size="small"
+// //                                     onClick={() => handleRemoveRow(row.id)}
+// //                                     disabled={isSubmitting}
+// //                                     sx={{
+// //                                         color: theme.palette.text.disabled,
+// //                                         "&amp;:hover": {
+// //                                         color: theme.palette.error.main,
+// //                                         bgcolor: alpha(theme.palette.error.main, 0.1),
+// //                                         },
+// //                                     }}
+// //                                     >
+// //                                     &lt;DeleteForeverOutlined fontSize="small" />
+// //                                     &lt;/IconButton>
+// //                                 &lt;/Tooltip>
+// //                             )}
+// //                             &lt;/Stack>
+// //                         &lt;/TableCell>
+// //                         &lt;/StyledTableRow>
+// //                     )}
+// //                 )
+// //               )}
+
+// //               {isAdding &amp;&amp; (
+// //                 &lt;StyledTableRow
+// //                   sx={{
+// //                     bgcolor: alpha(color, 0.04),
+// //                     animation: `${fadeInUp} 0.3s`,
+// //                   }}
+// //                 >
+// //                   &lt;TableCell sx={{ verticalAlign: "middle" }}>
+// //                     &lt;Stack spacing={1.5}>
+// //                       &lt;FormControl fullWidth size="small">
+// //                         &lt;InputLabel id="doc-type-label">
+// //                           Select Document
+// //                         &lt;/InputLabel>
+// //                         &lt;Select
+// //                           labelId="doc-type-label"
+// //                           value={newDocName}
+// //                           label="Select Document"
+// //                           onChange={handleCategoryChange}
+// //                           autoFocus
+// //                           disabled={isSubmitting}
+// //                           sx={{ bgcolor: "background.paper", borderRadius: 1 }}
+// //                         >
+// //                           &lt;MenuItem value="" disabled>
+// //                             &lt;em>Select from available (Read/Write)&lt;/em>
+// //                           &lt;/MenuItem>
+// //                           {availableDocTypes.map((item) => (
+// //                             &lt;MenuItem key={item.doc_type} value={item.doc_type}>
+// //                               {item.doc_type}
+// //                             &lt;/MenuItem>
+// //                           ))}
+// //                           &lt;MenuItem
+// //                             value="Other"
+// //                             sx={{ fontWeight: "bold", color: "primary.main" }}
+// //                           >
+// //                             Other
+// //                           &lt;/MenuItem>
+// //                         &lt;/Select>
+// //                       &lt;/FormControl>
+// //                     &lt;/Stack>
+// //                   &lt;/TableCell>
+
+// //                   &lt;TableCell sx={{ verticalAlign: "middle" }}>
+// //                     &lt;Chip label="New" size="small" color="primary" />
+// //                   &lt;/TableCell>
+
+// //                   &lt;TableCell sx={{ verticalAlign: "middle" }}>
+// //                     {newDocFile ? (
+// //                       &lt;Box>
+// //                         &lt;Typography
+// //                           variant="body2"
+// //                           fontWeight={600}
+// //                           color="text.primary"
+// //                           noWrap
+// //                         >
+// //                           {newDocFile.name}
+// //                         &lt;/Typography>
+// //                         &lt;Typography variant="caption" color="text.secondary">
+// //                           Ready to add
+// //                         &lt;/Typography>
+// //                       &lt;/Box>
+// //                     ) : (
+// //                       &lt;Typography
+// //                         variant="caption"
+// //                         color="text.secondary"
+// //                         fontStyle="italic"
+// //                       >
+// //                         -- Select File --
+// //                       &lt;/Typography>
+// //                     )}
+// //                   &lt;/TableCell>
+
+// //                   &lt;TableCell align="left" sx={{ verticalAlign: "middle" }}>
+// //                     &lt;Stack
+// //                       direction="row"
+// //                       spacing={1}
+// //                       justifyContent="flex-start"
+// //                       alignItems="center"
+// //                     >
+// //                       &lt;Box sx={{ width: 180 }}>
+// //                         &lt;UploadAction
+// //                           docType="New Doc"
+// //                           isPhoto={selectedAvailableDoc?.isPhoto || false}
+// //                           allowedTypes={selectedAvailableDoc?.allowed_file_types}
+// //                           maxSizeMB={selectedAvailableDoc?.doc_size_mb}
+// //                           color={color}
+// //                           compact={true}
+// //                           selectedFile={newDocFile}
+// //                           onError={(msg) => showToast(msg, "error")}
+// //                           onFileSelect={(file) => setNewDocFile(file)}
+// //                           disabled={isSubmitting}
+// //                         />
+// //                       &lt;/Box>
+// //                       &lt;Tooltip title="Save &amp; Add to Table">
+// //                         &lt;IconButton
+// //                           color="success"
+// //                           onClick={handleSaveNewDoc}
+// //                           disabled={!newDocName || !newDocFile || isSubmitting}
+// //                         >
+// //                           &lt;SaveIcon />
+// //                         &lt;/IconButton>
+// //                       &lt;/Tooltip>
+// //                       &lt;Tooltip title="Cancel">
+// //                         &lt;IconButton
+// //                           color="error"
+// //                           onClick={handleCancelAdd}
+// //                           disabled={isSubmitting}
+// //                         >
+// //                           &lt;CancelIcon />
+// //                         &lt;/IconButton>
+// //                       &lt;/Tooltip>
+// //                     &lt;/Stack>
+// //                   &lt;/TableCell>
+// //                 &lt;/StyledTableRow>
+// //               )}
+// //             &lt;/TableBody>
+// //           &lt;/Table>
+// //         &lt;/TableContainer>
+// //       &lt;/GlassCard>
+
+// //       {/* --- PREVIEW MODAL --- */}
+// //       &lt;Dialog
+// //         open={previewOpen}
+// //         onClose={handleClosePreview}
+// //         maxWidth="md"
+// //         fullWidth
+// //         PaperProps={{
+// //           sx: {
+// //             borderRadius: 3,
+// //             background: `linear-gradient(145deg, ${alpha(
+// //               theme.palette.background.paper,
+// //               0.95
+// //             )}, ${alpha(theme.palette.background.paper, 0.98)})`,
+// //             maxHeight: "90vh",
+// //           },
+// //         }}
+// //       >
+// //         &lt;DialogTitle>
+// //           &lt;Stack
+// //             direction="row"
+// //             alignItems="center"
+// //             justifyContent="space-between"
+// //           >
+// //             &lt;Stack direction="row" spacing={1.5} alignItems="center">
+// //               &lt;Box
+// //                 sx={{
+// //                   width: 70,
+// //                   height: 40,
+// //                   borderRadius: 2,
+// //                   display: "flex",
+// //                   alignItems: "center",
+// //                   justifyContent: "center",
+// //                   background: `linear-gradient(135deg, ${alpha(
+// //                     color,
+// //                     0.1
+// //                   )}, ${alpha(color, 0.2)})`,
+// //                 }}
+// //               >
+// //                 &lt;TextSnippetOutlinedIcon sx={{ color: color }} />
+// //               &lt;/Box>
+// //               &lt;Box>
+// //                 &lt;Typography variant="h6" fontWeight={700}>
+// //                   Document Preview
+// //                 &lt;/Typography>
+// //                 &lt;Typography variant="caption" color="text.secondary">
+// //                   {previewData.name || previewData.type}
+// //                 &lt;/Typography>
+// //               &lt;/Box>
+// //             &lt;/Stack>
+// //             &lt;IconButton onClick={handleClosePreview} size="small">
+// //               &lt;CloseIcon />
+// //             &lt;/IconButton>
+// //           &lt;/Stack>
+// //         &lt;/DialogTitle>
+
+// //         &lt;DialogContent sx={{ p: 0, overflow: "hidden" }}>
+// //           {previewData.url ? (
+// //             &lt;Box
+// //               component="iframe"
+// //               src={previewData.url}
+// //               title="PDF Preview"
+// //               sx={{
+// //                 width: "100%",
+// //                 height: "80vh",
+// //                 border: "none",
+// //                 bgcolor: alpha(theme.palette.common.black, 0.02),
+// //               }}
+// //             />
+// //           ) : (
+// //             &lt;Box
+// //               display="flex"
+// //               justifyContent="center"
+// //               alignItems="center"
+// //               height="400px"
+// //             >
+// //               &lt;CircularProgress />
+// //             &lt;/Box>
+// //           )}
+// //         &lt;/DialogContent>
+// //       &lt;/Dialog>
+// //     &lt;/Box>
+// //   );
+// // };
+
+// // export default DocumentGrid;
+
+
+
+// import React, { useState, useRef, useEffect } from "react";
+// import {
+//   Stack,
+//   Typography,
+//   IconButton,
+//   Tooltip,
+//   Box,
+//   Chip,
+//   Table,
+//   TableBody,
+//   TableCell,
+//   TableContainer,
+//   TableHead,
+//   TableRow,
+//   Paper,
+//   LinearProgress,
+//   Button,
+//   Skeleton,
+//   useMediaQuery,
+//   TextField,
+//   FormControl,
+//   InputLabel,
+//   Select,
+//   MenuItem,
+//   CircularProgress,
+//   Dialog,
+//   DialogTitle,
+//   DialogContent,
+//   Alert,
+// } from "@mui/material";
+// import {
+//   Close as CloseIcon,
+//   CloudUploadOutlined,
+//   Add as AddIcon,
+//   DescriptionOutlined,
+//   InsertDriveFileOutlined,
+//   Save as SaveIcon,
+//   Cancel as CancelIcon,
+//   DeleteForeverOutlined,
+//   Send as SendIcon,
+//   WarningAmberRounded,
+// } from "@mui/icons-material";
+// import TextSnippetOutlinedIcon from "@mui/icons-material/TextSnippetOutlined";
+// import { useTheme, alpha, styled, keyframes } from "@mui/material/styles";
+// import FeedbackAlert from "src/components/ui/Alert2";
+// import {
+//   decryptData,
+//   validateJsonData,
+//   isWebCryptoSupported,
+//   encryptPayloadForGo,
+// } from "src/components/Encryption/EncryptionKey";
+// import {SaveButton} from "src/components/ui/Button.js";
+
+// const API_URL = "https://wftest1.iitm.ac.in:5555/FetchDocdetails";
+// const FILE_DOWNLOAD_API = "https://wftest1.iitm.ac.in:5555/FileDownload";
+// const FILE_UPLOAD_API = "https://wftest1.iitm.ac.in:5555/FileUpload";
+
+// const getEmpIdFromCookies = () => {
+//   if (typeof document === 'undefined') return null;
+//   const cookies = document.cookie.split(';');
+//   for (let cookie of cookies) {
+//     const [name, value] = cookie.trim().split('=');
+//     if (name === 'EmpId') {
+//       return decodeURIComponent(value);
+//     }
+//   }
+//   return null;
+// };
+
+// const sortDocuments = (docs) => {
+//   return [...docs].sort((a, b) => {
+//     if (a.isMandatory &amp;&amp; !b.isMandatory) return -1;
+//     if (!a.isMandatory &amp;&amp; b.isMandatory) return 1;
+//     return a.documentType.localeCompare(b.documentType);
+//   });
+// };
+
+// const validateFile = (file, allowedTypesStr, maxSizeMB) => {
+//   if (!file) return { valid: false, msg: "No file selected" };
+//   const fileSizeMB = file.size / (1024 * 1024);
+//   if (fileSizeMB > maxSizeMB) {
+//     return { valid: false, msg: `File exceeds maximum size of ${maxSizeMB} MB` };
+//   }
+//   if (allowedTypesStr &amp;&amp; allowedTypesStr !== "*") {
+//     const fileExt = file.name.split(".").pop().toLowerCase();
+//     const allowed = allowedTypesStr.toLowerCase().split(",").map(t => t.trim().replace('.', ''));
+//     const isValidExt = allowed.includes(fileExt);
+//     const isImage = file.type.startsWith("image/");
+//     if (allowed.includes("image") &amp;&amp; isImage) return { valid: true };
+
+//     if (!isValidExt) {
+//       return { valid: false, msg: `Invalid file type. Allowed: ${allowedTypesStr}` };
+//     }
+//   }
+
+//   return { valid: true };
+// };
+
+// const fadeInUp = keyframes`
+//   from { opacity: 0; transform: translateY(20px); }
+//   to { opacity: 1; transform: translateY(0); }
+// `;
+
+// const GlassCard = styled(Paper)(({ theme }) => ({
+//   borderRadius: 16,
+//   background: `linear-gradient(145deg, ${alpha(
+//     theme.palette.background.paper,
+//     0.9
+//   )}, ${alpha(theme.palette.background.paper, 0.95)})`,
+//   backdropFilter: "blur(10px)",
+//   border: `1px solid ${alpha(theme.palette.divider, 0.1)}`,
+//   boxShadow: `0 8px 32px 0 ${alpha(theme.palette.common.black, 0.08)}`,
+//   overflow: "hidden",
+//   transition: "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+//   animation: `${fadeInUp} 0.6s ease-out`,
+// }));
+
+// const StyledTableHead = styled(TableHead)(({ theme }) => ({
+//   background: `linear-gradient(135deg, ${alpha(
+//     theme.palette.primary.main,
+//     0.03
+//   )}, ${alpha(theme.palette.primary.main, 0.08)})`,
+//   "&amp; .MuiTableCell-root": {
+//     color: theme.palette.text.primary,
+//     fontWeight: 700,
+//     fontSize: "0.75rem",
+//     textTransform: "uppercase",
+//     paddingTop: theme.spacing(2),
+//     paddingBottom: theme.spacing(2),
+//     borderBottom: "none",
+//   },
+// }));
+
+// const StyledTableRow = styled(TableRow)(({ theme }) => ({
+//   "&amp; .MuiTableCell-root": {
+//     paddingTop: theme.spacing(2),
+//     paddingBottom: theme.spacing(2),
+//     fontSize: "0.875rem",
+//     borderBottom: `1px solid ${alpha(theme.palette.divider, 0.05)}`,
+//     verticalAlign: "middle",
+//   },
+//   "&amp;:hover": {
+//     backgroundColor: alpha(theme.palette.primary.main, 0.02),
+//   },
+// }));
+
+// const FileIconBox = styled(Box)(({ theme, color, uploaded }) => ({
+//   width: 48,
+//   height: 48,
+//   borderRadius: 12,
+//   display: "flex",
+//   alignItems: "center",
+//   justifyContent: "center",
+//   background: uploaded
+//     ? `linear-gradient(135deg, ${alpha(color, 0.1)}, ${alpha(color, 0.2)})`
+//     : `linear-gradient(135deg, ${alpha(
+//         theme.palette.action.active,
+//         0.05
+//       )}, ${alpha(theme.palette.action.active, 0.1)})`,
+//   color: uploaded ? color : theme.palette.action.active,
+//   position: "relative",
+// }));
+
+// const UploadZone = styled(Box, {
+//   shouldForwardProp: (prop) =>
+//     prop !== "isDragging" &amp;&amp; prop !== "hasFile" &amp;&amp; prop !== "compact",
+// })(({ theme, isDragging, hasFile, color, compact }) => ({
+//   border: `2px dashed ${
+//     isDragging
+//       ? color
+//       : hasFile
+//       ? alpha(color, 0.5)
+//       : alpha(theme.palette.divider, 0.3)
+//   }`,
+//   borderRadius: 12,
+//   background: isDragging
+//     ? `linear-gradient(135deg, ${alpha(color, 0.1)}, ${alpha(color, 0.2)})`
+//     : hasFile
+//     ? alpha(theme.palette.success.main, 0.02)
+//     : "transparent",
+//   padding: compact ? theme.spacing(0.5) : theme.spacing(3),
+//   textAlign: "center",
+//   cursor: hasFile ? "default" : "pointer",
+//   transition: "all 0.2s ease",
+//   position: "relative",
+//   overflow: "hidden",
+//   display: "flex",
+//   alignItems: "center",
+//   justifyContent: "center",
+//   minHeight: compact ? 45 : "auto",
+//   width: "100%",
+//   transform: isDragging ? "scale(1.02)" : "scale(1)",
+//   "&amp;:hover": !hasFile &amp;&amp; {
+//     borderColor: color,
+//     background: alpha(color, 0.02),
+//   },
+// }));
+
+// const ActionButton = styled(IconButton)(({ theme }) => ({
+//   transition: "all 0.2s ease",
+//   "&amp;:hover": { transform: "scale(1.1)" },
+// }));
+
+// const UploadAction = ({
+//   onFileSelect,
+//   selectedFile,
+//   color,
+//   onError,
+//   compact = false,
+//   allowedTypes = "pdf",
+//   maxSizeMB = 5
+// }) => {
+//   const [uploading, setUploading] = useState(false);
+//   const [isDragging, setIsDragging] = useState(false);
+//   const inputRef = useRef(null);
+
+//   const hasFile = !!selectedFile;
+//   const fileName = selectedFile ? selectedFile.name : "";
+//   const acceptString = allowedTypes 
+//     ? allowedTypes.split(',').map(t => t.trim().startsWith('.') ? t : `.${t}`).join(',')
+//     : "*";
+
+//   const handleFileSelect = (file) => {
+//     if (!file) return;
+//     setUploading(true);
+//     const validation = validateFile(file, allowedTypes, maxSizeMB);
+//     if (!validation.valid) {
+//         if (onError) onError(validation.msg);
+//         setUploading(false);
+//         return;
+//     }
+
+//     setTimeout(() => {
+//       onFileSelect(file);
+//       setUploading(false);
+//     }, 600);
+//   };
+
+//   const handleRemove = (e) => {
+//     e.stopPropagation();
+//     onFileSelect(null);
+//     if (inputRef.current) inputRef.current.value = "";
+//   };
+
+//   const handleDragOver = (e) => {
+//     e.preventDefault();
+//     e.stopPropagation();
+//     setIsDragging(true);
+//   };
+
+//   const handleDragLeave = (e) => {
+//     e.preventDefault();
+//     e.stopPropagation();
+//     setIsDragging(false);
+//   };
+
+//   const handleDrop = (e) => {
+//     e.preventDefault();
+//     e.stopPropagation();
+//     setIsDragging(false);
+//     if (e.dataTransfer.files &amp;&amp; e.dataTransfer.files.length > 0) {
+//       const droppedFile = e.dataTransfer.files[0];
+//       handleFileSelect(droppedFile);
+//       e.dataTransfer.clearData();
+//     }
+//   };
+
+//   const handleClick = () => {
+//     if (!hasFile &amp;&amp; inputRef.current) {
+//       inputRef.current.click();
+//     }
+//   };
+
+//   return (
+//     &lt;UploadZone
+//       onClick={handleClick}
+//       onDragOver={handleDragOver}
+//       onDragLeave={handleDragLeave}
+//       onDrop={handleDrop}
+//       hasFile={hasFile}
+//       isDragging={isDragging}
+//       color={color}
+//       compact={compact}
+//     >
+//       &lt;input
+//         ref={inputRef}
+//         type="file"
+//         hidden
+//         accept={acceptString}
+//         onChange={(e) => handleFileSelect(e.target.files[0])}
+//       />
+//       {uploading &amp;&amp; (
+//         &lt;LinearProgress
+//           sx={{ position: "absolute", top: 0, left: 0, right: 0, height: 3 }}
+//         />
+//       )}
+
+//       {hasFile ? (
+//         &lt;Stack
+//           direction="row"
+//           alignItems="center"
+//           justifyContent="space-between"
+//           spacing={1}
+//           sx={{ width: "100%", px: 1 }}
+//         >
+//           &lt;Stack
+//             direction="row"
+//             alignItems="center"
+//             spacing={1}
+//             sx={{ overflow: "hidden" }}
+//           >
+//             &lt;InsertDriveFileOutlined sx={{ color: color, fontSize: 20 }} />
+//             &lt;Box
+//               textAlign="left"
+//               sx={{ minWidth: 0, maxWidth: compact ? 100 : 200 }}
+//             >
+//               &lt;Typography
+//                 variant="caption"
+//                 fontWeight={700}
+//                 noWrap
+//                 display="block"
+//               >
+//                 {fileName}
+//               &lt;/Typography>
+//             &lt;/Box>
+//           &lt;/Stack>
+//           &lt;ActionButton
+//             size="small"
+//             onClick={handleRemove}
+//             color="error"
+//             sx={{ p: 0.5 }}
+//           >
+//             &lt;CloseIcon fontSize="small" />
+//           &lt;/ActionButton>
+//         &lt;/Stack>
+//       ) : (
+//         &lt;Stack spacing={1} alignItems="center" direction="row">
+//           &lt;CloudUploadOutlined
+//             sx={{ fontSize: 24, color: isDragging ? color : alpha(color, 0.7) }}
+//           />
+//           &lt;Typography variant="caption" fontWeight={700} color="text.secondary">
+//             {isDragging ? "Drop" : "Upload"}
+//           &lt;/Typography>
+//         &lt;/Stack>
+//       )}
+//     &lt;/UploadZone>
+//   );
+// };
+
+// const DocumentGrid = ({ color = "#1976d2", apiPayload }) => {
+//   const theme = useTheme();
+//   const isMobile = useMediaQuery(theme.breakpoints.down("sm"));
+//   const [loading, setLoading] = useState(true);
+//   const [documents, setDocuments] = useState([]);
+//   const [availableDocTypes, setAvailableDocTypes] = useState([]);
+
+//   const [isSubmitting, setIsSubmitting] = useState(false);
+//   const [submitProgress, setSubmitProgress] = useState(0);
+
+//   const [previewLoading, setPreviewLoading] = useState(false);
+//   const [previewOpen, setPreviewOpen] = useState(false);
+//   const [previewData, setPreviewData] = useState({
+//     url: null,
+//     type: null,
+//     name: "",
+//   });
+
+//   const [isAdding, setIsAdding] = useState(false);
+//   const [newDocName, setNewDocName] = useState(""); 
+//   const [newDocFile, setNewDocFile] = useState(null);
+//   const [selectedAvailableDoc, setSelectedAvailableDoc] = useState(null);
+
+//   const [toast, setToast] = useState({
+//     open: false,
+//     message: "",
+//     severity: "info",
+//   });
+
+//   const showToast = (message, severity = "info") =>
+//     setToast({ open: true, message, severity });
+//   const handleCloseToast = () => setToast((prev) => ({ ...prev, open: false }));
+//   useEffect(() => {
+//     const controller = new AbortController();
+//     const signal = controller.signal;
+
+//     const fetchDocuments = async () => {
+//       if (!apiPayload) {
+//         setLoading(false);
+//         return;
+//       }
+
+//       try {
+//         setLoading(true);
+//         if (!isWebCryptoSupported())
+//           throw new Error("Encryption not supported in this browser");
+
+//         const encryptedPayload = await encryptPayloadForGo(apiPayload);
+
+//         const response = await fetch(API_URL, {
+//           method: "POST",
+//           headers: { "Content-Type": "application/json" },
+//           body: JSON.stringify({ Data: encryptedPayload }),
+//           signal: signal,
+//         });
+
+//         if (!response.ok) {
+//           throw new Error(`API Error: ${response.statusText}`);
+//         }
+
+//         const encryptedResponse = await response.json();
+//         const decryptedData = await decryptData(encryptedResponse?.Data);
+//         const parsedData = validateJsonData(decryptedData)
+//           ? decryptedData
+//           : JSON.parse(decryptedData);
+
+//         const records = parsedData.Data.Records || [];
+
+//         if (!signal.aborted) {
+//           const tableDocs = [];
+//           const dropdownDocs = [];
+
+//           records.forEach((r, index) => {
+//             const hasFile = r.document_name &amp;&amp; r.document_path;
+//             const isMandatory = r.is_mandatory === 1;
+//             if (hasFile || isMandatory) {
+//                 tableDocs.push({
+//                     id: `doc-${index}-${Date.now()}`,
+//                     documentType: r.doc_type,
+//                     file: hasFile ? { name: r.document_name } : null,
+//                     rawFile: null, 
+//                     filePath: hasFile ? r.document_path : null,
+//                     uploadDate: hasFile ? new Date().toLocaleDateString("en-GB") : null,
+//                     status: hasFile ? "uploaded" : "missing",
+//                     isMandatory: isMandatory,
+//                     fileNameFormat: r.file_name_format,
+//                     isPhoto: r.allowed_file_types?.includes("image") || false,
+//                     allowedFileTypes: r.allowed_file_types,
+//                     maxSizeMB: r.doc_size_mb || 5
+//                 });
+//             } 
+//             else {
+//                 dropdownDocs.push({
+//                     doc_type: r.doc_type,
+//                     is_mandatory: r.is_mandatory,
+//                     file_name_format: r.file_name_format,
+//                     isPhoto: r.allowed_file_types?.includes("image") || false,
+//                     allowed_file_types: r.allowed_file_types,
+//                     doc_size_mb: r.doc_size_mb || 5
+//                 });
+//             }
+//           });
+//           const sortedTableDocs = sortDocuments(tableDocs);
+
+//           setDocuments(sortedTableDocs);
+//           setAvailableDocTypes(dropdownDocs);
+//         }
+//       } catch (err) {
+//         if (err.name === "AbortError") return;
+//         console.error("Fetch Documents Error:", err);
+//         if (!signal.aborted) {
+//           showToast(err.message || "Failed to load documents", "error");
+//         }
+//       } finally {
+//         if (!signal.aborted) {
+//           setLoading(false);
+//         }
+//       }
+//     };
+
+//     fetchDocuments();
+//     return () => {
+//       controller.abort();
+//     };
+//   }, [JSON.stringify(apiPayload)]);
+//   const handleBatchUpload = async () => {
+//     if (!apiPayload) {
+//       showToast("Missing API Payload", "error");
+//       return;
+//     }
+
+//     const pendingDocs = documents.filter(
+//       (doc) => doc.rawFile instanceof File &amp;&amp; doc.status === "pending"
+//     );
+//     if (pendingDocs.length === 0) {
+//       showToast("No pending documents to upload", "info");
+//       return;
+//     }
+
+//     setIsSubmitting(true);
+//     setSubmitProgress(0);
+
+//     const employeeId = getEmpIdFromCookies() || apiPayload.employee_id || apiPayload.empid || apiPayload.P_id || "unknown";
+
+//     try {
+//       const uploadPromises = pendingDocs.map(async (doc, index) => {
+//         const { CurrentActivity, ...restPayload } = apiPayload;
+
+//         const uploadPayload = {
+//           ...restPayload,
+//           token: "HRFGVJISOVp1fncC",
+//           //Category: "ongoing",
+//         };
+
+//         const formData = new FormData();
+//         let finalFileName = doc.file.name; 
+        
+//         if (doc.fileNameFormat) {
+//             const originalExt = doc.file.name.split('.').pop();
+//             const nameBase = doc.fileNameFormat.replace(/&lt;[^>]*>/, employeeId);
+//             finalFileName = `${nameBase}.${originalExt}`;
+//         }
+
+//         formData.append("file", doc.rawFile, finalFileName);
+        
+//         const encryptedPayload = await encryptPayloadForGo(uploadPayload);
+//         formData.append("Data", encryptedPayload);
+
+//         const response = await fetch(FILE_UPLOAD_API, {
+//           method: "POST",
+//           body: formData,
+//         });
+
+//         if (!response.ok) {
+//           throw new Error(
+//             `Upload failed for ${doc.documentType}: ${response.statusText}`
+//           );
+//         }
+
+//         const encryptedResponse = await response.json();
+//         const decryptedData = await decryptData(encryptedResponse?.Data);
+//         const parsedData = validateJsonData(decryptedData)
+//           ? decryptedData
+//           : JSON.parse(decryptedData);
+
+//         return {
+//           ...doc,
+//           filePath: parsedData.Data.file_path,
+//           file: { name: parsedData.Data.file_name || finalFileName }, 
+//           status: "uploaded",
+//           uploadDate: new Date().toLocaleDateString("en-GB"),
+//         };
+//       });
+
+//       const results = await Promise.allSettled(uploadPromises);
+
+//       let successCount = 0;
+//       const updatedDocs = documents.map((doc) => {
+//         const pendingIndex = pendingDocs.findIndex((p) => p.id === doc.id);
+//         if (pendingIndex !== -1) {
+//           const result = results[pendingIndex];
+//           if (result.status === "fulfilled") {
+//             successCount++;
+//             return result.value;
+//           } else {
+//             console.error(
+//               `Failed to upload ${doc.documentType}:`,
+//               result.reason
+//             );
+//             return { ...doc, status: "failed" };
+//           }
+//         }
+//         return doc;
+//       });
+
+//       setDocuments(updatedDocs);
+//       setSubmitProgress(100);
+
+//       if (successCount === pendingDocs.length) {
+//         showToast(`Successfully uploaded ${successCount} documents`, "success");
+//       } else {
+//         showToast(
+//           `Uploaded ${successCount}/${pendingDocs.length} documents. Check console for errors.`,
+//           "warning"
+//         );
+//       }
+//     } catch (err) {
+//       showToast("Batch upload failed", "error");
+//       console.error("Batch Upload Error:", err);
+//     } finally {
+//       setIsSubmitting(false);
+//       setTimeout(() => setSubmitProgress(0), 1000);
+//     }
+//   };
+//   const handlePreview = async (doc) => {
+//     if (doc.rawFile instanceof File) {
+//       const objectUrl = URL.createObjectURL(doc.rawFile);
+//       setPreviewData({
+//         url: objectUrl,
+//         type: doc.documentType,
+//         name: doc.rawFile.name,
+//       });
+//       setPreviewOpen(true);
+//       return;
+//     }
+
+//     if (!apiPayload || !doc.filePath) {
+//       showToast("Unable to preview file", "error");
+//       return;
+//     }
+
+//     setPreviewLoading(true);
+//     try {
+//       const directoryPath = doc.filePath.replace(`/${doc.file.name}`, '');
+//       const downloadPayload = {
+//         "token": "HRFGVJISOVp1fncC",
+//         "P_id": apiPayload.P_id,
+//         "file_name": doc.file.name,
+//         "file_path": directoryPath,
+//       };
+
+//       const encryptedPayload = await encryptPayloadForGo(downloadPayload);
+
+//       const response = await fetch(FILE_DOWNLOAD_API, {
+//         method: "POST",
+//         headers: { "Content-Type": "application/json" },
+//         body: JSON.stringify({ Data: encryptedPayload }),
+//       });
+
+//       if (!response.ok) throw new Error("Download failed");
+
+//       const blob = await response.blob();
+//       const objectUrl = URL.createObjectURL(blob);
+
+//       setPreviewData({
+//         url: objectUrl,
+//         type: doc.documentType,
+//         name: doc.file.name,
+//       });
+//       setPreviewOpen(true);
+//     } catch (err) {
+//       showToast(err.message, "error");
+//     } finally {
+//       setPreviewLoading(false);
+//     }
+//   };
+
+//   const handleClosePreview = () => {
+//     setPreviewOpen(false);
+//     if (previewData.url) URL.revokeObjectURL(previewData.url);
+//     setPreviewData({ url: null, type: null, name: "" });
+//   };
+//   const handleAddRow = () => {
+//     setIsAdding(true);
+//     setNewDocName("");
+//     setNewDocFile(null);
+//     setSelectedAvailableDoc(null);
+//   };
+
+//   const handleCancelAdd = () => {
+//     setIsAdding(false);
+//     setNewDocName("");
+//     setNewDocFile(null);
+//     setSelectedAvailableDoc(null);
+//   };
+
+//   const handleCategoryChange = (event) => {
+//     const value = event.target.value;
+    
+//     if (value === "Other") {
+//       setNewDocName("Other");
+//       setSelectedAvailableDoc({
+//           doc_type: "Other",
+//           file_name_format: "others_&lt;employee_id>",
+//           is_mandatory: 0,
+//           isPhoto: false,
+//           allowed_file_types: "pdf",
+//           doc_size_mb: 5
+//       });
+//     } else {
+//       const selectedObj = availableDocTypes.find(d => d.doc_type === value);
+//       setNewDocName(value);
+//       setSelectedAvailableDoc(selectedObj);
+//       setNewDocFile(null); // Reset file if config changes
+//     }
+//   };
+
+//   const handleSaveNewDoc = () => {
+//     if (!newDocName.trim()) {
+//       showToast("Please specify a document name", "error");
+//       return;
+//     }
+
+//     if (!newDocFile) {
+//       showToast("Please upload the document file", "error");
+//       return;
+//     }
+
+//     const newDoc = {
+//       id: Date.now(),
+//       documentType: newDocName === "Other" ? "Others" : newDocName,
+//       file: newDocFile,
+//       rawFile: newDocFile,
+//       uploadDate: new Date().toLocaleDateString("en-GB"),
+//       status: "pending",
+//       filePath: null,
+//       isMandatory: selectedAvailableDoc?.is_mandatory === 1,
+//       fileNameFormat: selectedAvailableDoc?.file_name_format,
+//       isPhoto: selectedAvailableDoc?.isPhoto,
+//       allowedFileTypes: selectedAvailableDoc?.allowed_file_types,
+//       maxSizeMB: selectedAvailableDoc?.doc_size_mb
+//     };
+//     const updatedDocs = sortDocuments([...documents, newDoc]);
+//     setDocuments(updatedDocs);
+
+//     if (newDocName !== "Other") {
+//         setAvailableDocTypes(prev => prev.filter(d => d.doc_type !== newDocName));
+//     }
+
+//     handleCancelAdd();
+//     showToast("Document added (Pending Submit)", "success");
+//   };
+
+//   const handleRemoveRow = (rowId) => {
+//     if (window.confirm("Are you sure you want to remove this document?")) {
+//       const docToRemove = documents.find(d => d.id === rowId);
+      
+//       setDocuments(documents.filter((d) => d.id !== rowId));
+
+//       if (docToRemove &amp;&amp; docToRemove.documentType !== "Others") {
+//           const restoredAvailable = {
+//               doc_type: docToRemove.documentType,
+//               is_mandatory: docToRemove.isMandatory ? 1 : 0,
+//               file_name_format: docToRemove.fileNameFormat,
+//               isPhoto: docToRemove.isPhoto,
+//               allowed_file_types: docToRemove.allowedFileTypes,
+//               doc_size_mb: docToRemove.maxSizeMB
+//           };
+          
+//           const exists = availableDocTypes.some(d => d.doc_type === restoredAvailable.doc_type);
+//           if (!exists) {
+//               setAvailableDocTypes(prev => [...prev, restoredAvailable].sort((a,b) => a.doc_type.localeCompare(b.doc_type)));
+//           }
+//       }
+      
+//       showToast("Document removed", "success");
+//     }
+//   };
+
+//   const handleDirectUpload = (file, rowData) => {
+//     if (file === null) {
+//       setTimeout(() => {
+//         const updatedDocs = documents.map(doc => {
+//           if (doc.id === rowData.id) {
+//             return {
+//               ...doc,
+//               file: null,
+//               rawFile: null,
+//               status: "missing", // Reset to missing (even for previously uploaded; server-side cleanup not handled here)
+//               uploadDate: null,
+//             };
+//           }
+//           return doc;
+//         });
+//         setDocuments(sortDocuments(updatedDocs)); // Re-sort after update
+//         showToast(`Removed file for ${rowData.documentType}`, "info");
+//       }, 800);
+//       return;
+//     }
+
+//     if (!file) return;
+//     setTimeout(() => {
+//       const updatedDocs = documents.map(doc => {
+//         if (doc.id === rowData.id) {
+//           return {
+//             ...doc,
+//             file: { name: file.name },
+//             rawFile: file,
+//             status: "pending", // Changes status from 'missing' to 'pending'
+//             uploadDate: new Date().toLocaleDateString("en-GB"),
+//           };
+//         }
+//         return doc;
+//       });
+//       setDocuments(sortDocuments(updatedDocs)); // Re-sort after update
+//       showToast(`Added ${rowData.documentType} for upload`, "success");
+//     }, 800);
+//   };
+
+//   const pendingCount = documents.filter((d) => d.status === "pending").length;
+//   const hasPending = pendingCount > 0;
+//   const missingMandatoryDocs = documents.filter(d => d.isMandatory &amp;&amp; (d.status === "missing" || !d.file));
+//   const isMissingMandatory = missingMandatoryDocs.length > 0;
+//   const isSubmitDisabled = isSubmitting || !hasPending || isMissingMandatory;
+
+//   if (loading)
+//     return (
+//       &lt;Box sx={{ width: "100%", p: isMobile ? 2 : 4 }}>
+//         &lt;Paper sx={{ p: 2, borderRadius: 4 }}>
+//           &lt;Skeleton variant="rectangular" height={400} />
+//         &lt;/Paper>
+//       &lt;/Box>
+//     );
+
+//   return (
+//     &lt;Box sx={{ width: "100%", p: isMobile ? 2 : 4, minHeight: "100vh" }}>
+//       &lt;FeedbackAlert
+//         open={toast.open}
+//         message={toast.message}
+//         severity={toast.severity}
+//         onClose={handleCloseToast}
+//       />
+
+//       &lt;Stack
+//         direction="row"
+//         justifyContent="space-between"
+//         alignItems="center"
+//         sx={{ mb: 2, maxWidth: 1000, mx: "auto" }}
+//       >
+//         &lt;Typography variant="h6" fontWeight={700} color="text.secondary">
+//           Documents
+//         &lt;/Typography>
+//         &lt;Stack direction="row" spacing={1}>
+//           &lt;Button
+//             variant="contained"
+//             startIcon={&lt;AddIcon />}
+//             onClick={handleAddRow}
+//             disabled={isAdding || isSubmitting || availableDocTypes.length === 0}
+//             sx={{
+//               borderRadius: 2,
+//               textTransform: "none",
+//               background: `linear-gradient(135deg, ${color}, ${alpha(
+//                 color,
+//                 0.8
+//               )})`,
+//             }}
+//           >
+//             Add Document
+//           &lt;/Button>
+//           {/* Submit button moved from here */}
+//         &lt;/Stack>
+//       &lt;/Stack>
+      
+//       {/* Alert for Missing Mandatory */}
+//       {isMissingMandatory &amp;&amp; !loading &amp;&amp; (
+//            &lt;Box sx={{ maxWidth: 1000, mx: "auto", mb: 2 }}>
+//                 &lt;Alert 
+//                     severity="error" 
+//                     icon={&lt;WarningAmberRounded />}
+//                     sx={{ borderRadius: 2 }}
+//                 >
+//                     Please upload the following mandatory documents to submit: 
+//                     &lt;b> {missingMandatoryDocs.map(d => d.documentType).join(", ")}&lt;/b>
+//                 &lt;/Alert>
+//            &lt;/Box>
+//       )}
+
+//       {hasPending &amp;&amp; !isMissingMandatory &amp;&amp; (
+//         &lt;Box sx={{ maxWidth: 1100, mx: "auto", mb: 2 }}>
+//          &lt;Chip
+//           label={`${pendingCount} document(s) pending upload`}
+//           color="warning"
+//           variant="outlined"
+//           sx={{
+//             ml: "auto",
+//             display: "block",
+//             maxWidth: "fit-content",
+//             "&amp; .MuiChip-label": {
+//               textAlign: "center",     // Center text
+//               width: "100%",            // Ensure label fills chip
+//               display: "flex",
+//               justifyContent: "center",
+//             },
+//           }}
+//         />
+
+//         &lt;/Box>
+//       )}
+
+//       {isSubmitting &amp;&amp; (
+//         &lt;Box sx={{ maxWidth: 1100, mx: "auto", mb: 2 }}>
+//           &lt;LinearProgress
+//             variant="determinate"
+//             value={submitProgress}
+//             sx={{ borderRadius: 2 }}
+//           />
+//           &lt;Typography
+//             variant="caption"
+//             color="text.secondary"
+//             sx={{ display: "block", mt: 0.5, textAlign: "center" }}
+//           >
+//             Uploading {pendingCount} documents...
+//           &lt;/Typography>
+//         &lt;/Box>
+//       )}
+
+//       &lt;GlassCard sx={{ maxWidth: 1100, mx: "auto" }}>
+//         {previewLoading &amp;&amp; &lt;LinearProgress color="info" />}
+//         &lt;TableContainer>
+//           &lt;Table>
+//             &lt;StyledTableHead>
+//               &lt;TableRow>
+//                 &lt;TableCell width="30%" align="center">
+//                   Document Name
+//                 &lt;/TableCell>
+//                 &lt;TableCell width="15%" align="center">
+//                   Status
+//                 &lt;/TableCell>
+//                 &lt;TableCell width="25%" align="center">
+//                   File Info
+//                 &lt;/TableCell>
+//                 &lt;TableCell width="30%" align="center">
+//                   Actions
+//                 &lt;/TableCell>
+//               &lt;/TableRow>
+//             &lt;/StyledTableHead>
+//             &lt;TableBody>
+//               {documents.length === 0 &amp;&amp; !isAdding ? (
+//                  &lt;StyledTableRow>
+//                      &lt;TableCell colSpan={4} align="center">
+//                          &lt;Typography color="text.secondary" sx={{ py: 4 }}>
+//                              No documents uploaded yet. Click "Add Document" to start.
+//                          &lt;/Typography>
+//                      &lt;/TableCell>
+//                  &lt;/StyledTableRow>
+//               ) : (
+//                 documents.map((row) => (
+//                     &lt;StyledTableRow key={row.id}>
+//                     &lt;TableCell>
+//                         &lt;Stack direction="row" spacing={2} alignItems="center">
+//                         &lt;FileIconBox color={color} uploaded={row.status !== "missing"}>
+//                             &lt;DescriptionOutlined />
+//                         &lt;/FileIconBox>
+//                         &lt;Box>
+//                             &lt;Typography variant="body2" fontWeight={700}>
+//                             {row.documentType}
+//                             {/* Required Red Asterisk */}
+//                             {row.isMandatory &amp;&amp; (
+//                                 &lt;Typography
+//                                 component="span"
+//                                 color="error"
+//                                 sx={{ ml: 0.5, fontSize: "1.2rem", lineHeight: 0.8, verticalAlign: "middle" }}
+//                                 >
+//                                 *
+//                                 &lt;/Typography>
+//                             )}
+//                             &lt;/Typography>
+                            
+//                             {/* Changed: Added Max Size and File Type below Document Name */}
+//                             &lt;Typography variant="caption" color="text.secondary" display="block" sx={{ mt: 0.5 }}>
+//                                 Max: &lt;b>{row.maxSizeMB || 5}MB&lt;/b> | Type: &lt;b>{Array.isArray(row.allowedFileTypes) ? row.allowedFileTypes.join(", ") : row.allowedFileTypes || "*"}&lt;/b>
+//                             &lt;/Typography>
+//                         &lt;/Box>
+//                         &lt;/Stack>
+//                     &lt;/TableCell>
+
+//                     &lt;TableCell>
+//                         {/* Changed: Reverted to just showing Status Chips */}
+//                         {row.status === "missing" ? (
+//                             &lt;Chip
+//                                 label="Required"
+//                                 size="small"
+//                                 color="error"
+//                                 variant="outlined"
+//                             />
+//                         ) : (
+//                             &lt;Chip
+//                                 label={
+//                                     row.status === "uploaded"
+//                                     ? "Uploaded"
+//                                     : row.status === "pending"
+//                                     ? "Pending Submit"
+//                                     : "Failed"
+//                                 }
+//                                 size="small"
+//                                 color={
+//                                     row.status === "uploaded"
+//                                     ? "success"
+//                                     : row.status === "pending"
+//                                     ? "info"
+//                                     : "error"
+//                                 }
+//                                 variant="outlined"
+//                             />
+//                         )}
+//                     &lt;/TableCell>
+
+//                     &lt;TableCell>
+//                         {row.status === "missing" ? (
+//                              &lt;Typography variant="caption" color="text.secondary" fontStyle="italic">
+//                                  -- No file uploaded --
+//                              &lt;/Typography>
+//                         ) : (
+//                             &lt;Box>
+//                             &lt;Typography
+//                                 variant="body2"
+//                                 fontWeight={600}
+//                                 color="text.primary"
+//                                 noWrap
+//                             >
+//                                 {row.file?.name || "Unknown File"}
+//                             &lt;/Typography>
+//                             &lt;Typography variant="caption" color="text.secondary">
+//                                 {row.status === "pending"
+//                                 ? "Pending Submit"
+//                                 : row.uploadDate}
+//                             &lt;/Typography>
+//                             &lt;/Box>
+//                         )}
+//                     &lt;/TableCell>
+
+//                     &lt;TableCell align="left">
+//                         &lt;Stack
+//                         direction="row"
+//                         spacing={1}
+//                         justifyContent="flex-start"
+//                         alignItems="center"
+//                         >
+//                         {/* Upload Button */}
+//                         &lt;Box sx={{ width: 180 }}>
+//                             &lt;UploadAction
+//                             docType={row.documentType}
+//                             isPhoto={row.isPhoto}
+//                             allowedTypes={row.allowedFileTypes}
+//                             maxSizeMB={row.maxSizeMB}
+//                             color={color}
+//                             compact={true}
+//                             selectedFile={row.file} 
+//                             onError={(msg) => showToast(msg, "error")}
+//                             onFileSelect={(file) => handleDirectUpload(file, row)}
+//                             />
+//                         &lt;/Box>
+
+//                         {/* Preview Button - Only if file exists */}
+//                         {row.status !== "missing" &amp;&amp; row.status !== "failed" &amp;&amp; (
+//                             &lt;Tooltip title="View">
+//                                 &lt;IconButton
+//                                 size="small"
+//                                 color="info"
+//                                 onClick={() => handlePreview(row)}
+//                                 disabled={previewLoading}
+//                                 >
+//                                 {previewLoading ? (
+//                                     &lt;CircularProgress size={20} />
+//                                 ) : (
+//                                     &lt;TextSnippetOutlinedIcon fontSize="small" />
+//                                 )}
+//                                 &lt;/IconButton>
+//                             &lt;/Tooltip>
+//                         )}
+
+//                         {/* Delete Button - Disabled for Mandatory rows */}
+//                         {!row.isMandatory &amp;&amp; (
+//                             &lt;Tooltip title="Delete">
+//                                 &lt;IconButton
+//                                 size="small"
+//                                 onClick={() => handleRemoveRow(row.id)}
+//                                 disabled={isSubmitting}
+//                                 sx={{
+//                                     color: theme.palette.text.disabled,
+//                                     "&amp;:hover": {
+//                                     color: theme.palette.error.main,
+//                                     bgcolor: alpha(theme.palette.error.main, 0.1),
+//                                     },
+//                                 }}
+//                                 >
+//                                 &lt;DeleteForeverOutlined fontSize="small" />
+//                                 &lt;/IconButton>
+//                             &lt;/Tooltip>
+//                         )}
+//                         &lt;/Stack>
+//                     &lt;/TableCell>
+//                     &lt;/StyledTableRow>
+//                 ))
+//               )}
+
+//               {isAdding &amp;&amp; (
+//                 &lt;StyledTableRow
+//                   sx={{
+//                     bgcolor: alpha(color, 0.04),
+//                     animation: `${fadeInUp} 0.3s`,
+//                   }}
+//                 >
+//                   &lt;TableCell sx={{ verticalAlign: "middle" }}>
+//                     &lt;Stack spacing={1.5}>
+//                       &lt;FormControl fullWidth size="small">
+//                         &lt;InputLabel id="doc-type-label">
+//                           Select Document
+//                         &lt;/InputLabel>
+//                         &lt;Select
+//                           labelId="doc-type-label"
+//                           value={newDocName}
+//                           label="Select Document"
+//                           onChange={handleCategoryChange}
+//                           autoFocus
+//                           disabled={isSubmitting}
+//                           sx={{ bgcolor: "background.paper", borderRadius: 1 }}
+//                         >
+//                           &lt;MenuItem value="" disabled>
+//                             &lt;em>Select from available&lt;/em>
+//                           &lt;/MenuItem>
+//                           {availableDocTypes.map((item) => (
+//                             &lt;MenuItem key={item.doc_type} value={item.doc_type}>
+//                               {item.doc_type}
+//                             &lt;/MenuItem>
+//                           ))}
+//                           &lt;MenuItem
+//                             value="Other"
+//                             sx={{ fontWeight: "bold", color: "primary.main" }}
+//                           >
+//                             Other
+//                           &lt;/MenuItem>
+//                         &lt;/Select>
+//                       &lt;/FormControl>
+//                     &lt;/Stack>
+//                   &lt;/TableCell>
+
+//                   &lt;TableCell sx={{ verticalAlign: "middle" }}>
+//                     &lt;Chip label="New" size="small" color="primary" />
+//                   &lt;/TableCell>
+
+//                   &lt;TableCell sx={{ verticalAlign: "middle" }}>
+//                     {newDocFile ? (
+//                       &lt;Box>
+//                         &lt;Typography
+//                           variant="body2"
+//                           fontWeight={600}
+//                           color="text.primary"
+//                           noWrap
+//                         >
+//                           {newDocFile.name}
+//                         &lt;/Typography>
+//                         &lt;Typography variant="caption" color="text.secondary">
+//                           Ready to add
+//                         &lt;/Typography>
+//                       &lt;/Box>
+//                     ) : (
+//                       &lt;Typography
+//                         variant="caption"
+//                         color="text.secondary"
+//                         fontStyle="italic"
+//                       >
+//                         -- Select File --
+//                       &lt;/Typography>
+//                     )}
+//                   &lt;/TableCell>
+
+//                   &lt;TableCell align="left" sx={{ verticalAlign: "middle" }}>
+//                     &lt;Stack
+//                       direction="row"
+//                       spacing={1}
+//                       justifyContent="flex-start"
+//                       alignItems="center"
+//                     >
+//                       &lt;Box sx={{ width: 180 }}>
+//                         &lt;UploadAction
+//                           docType="New Doc"
+//                           isPhoto={selectedAvailableDoc?.isPhoto || false}
+//                           allowedTypes={selectedAvailableDoc?.allowed_file_types}
+//                           maxSizeMB={selectedAvailableDoc?.doc_size_mb}
+//                           color={color}
+//                           compact={true}
+//                           selectedFile={newDocFile}
+//                           onError={(msg) => showToast(msg, "error")}
+//                           onFileSelect={(file) => setNewDocFile(file)}
+//                         />
+//                       &lt;/Box>
+//                       &lt;Tooltip title="Save &amp; Add to Table">
+//                         &lt;IconButton
+//                           color="success"
+//                           onClick={handleSaveNewDoc}
+//                           disabled={!newDocName || !newDocFile || isSubmitting}
+//                         >
+//                           &lt;SaveIcon />
+//                         &lt;/IconButton>
+//                       &lt;/Tooltip>
+//                       &lt;Tooltip title="Cancel">
+//                         &lt;IconButton
+//                           color="error"
+//                           onClick={handleCancelAdd}
+//                           disabled={isSubmitting}
+//                         >
+//                           &lt;CancelIcon />
+//                         &lt;/IconButton>
+//                       &lt;/Tooltip>
+//                     &lt;/Stack>
+//                   &lt;/TableCell>
+//                 &lt;/StyledTableRow>
+//               )}
+//             &lt;/TableBody>
+//           &lt;/Table>
+//         &lt;/TableContainer>
+//       &lt;/GlassCard>
+
+//       {/* Changed: Submit button alignment moved to the right */}
+//       &lt;Box sx={{ maxWidth: 1100, mx: "auto", mt: 3, display: "flex", justifyContent: "flex-end" }}>
+//         &lt;SaveButton
+//             onClick={handleBatchUpload}
+//             disabled={isSubmitDisabled}
+//         >
+//             {isSubmitting ? "Uploading..." : `Submit`}
+//         &lt;/SaveButton>
+//       &lt;/Box>
+
+//       {/* --- PREVIEW MODAL --- */}
+//       &lt;Dialog
+//         open={previewOpen}
+//         onClose={handleClosePreview}
+//         maxWidth="md"
+//         fullWidth
+//         PaperProps={{
+//           sx: {
+//             borderRadius: 3,
+//             background: `linear-gradient(145deg, ${alpha(
+//               theme.palette.background.paper,
+//               0.95
+//             )}, ${alpha(theme.palette.background.paper, 0.98)})`,
+//             maxHeight: "90vh",
+//           },
+//         }}
+//       >
+//         &lt;DialogTitle>
+//           &lt;Stack
+//             direction="row"
+//             alignItems="center"
+//             justifyContent="space-between"
+//           >
+//             &lt;Stack direction="row" spacing={1.5} alignItems="center">
+//               &lt;Box
+//                 sx={{
+//                   width: 70,
+//                   height: 40,
+//                   borderRadius: 2,
+//                   display: "flex",
+//                   alignItems: "center",
+//                   justifyContent: "center",
+//                   background: `linear-gradient(135deg, ${alpha(
+//                     color,
+//                     0.1
+//                   )}, ${alpha(color, 0.2)})`,
+//                 }}
+//               >
+//                 &lt;TextSnippetOutlinedIcon sx={{ color: color }} />
+//               &lt;/Box>
+//               &lt;Box>
+//                 &lt;Typography variant="h6" fontWeight={700}>
+//                   Document Preview
+//                 &lt;/Typography>
+//                 &lt;Typography variant="caption" color="text.secondary">
+//                   {previewData.name || previewData.type}
+//                 &lt;/Typography>
+//               &lt;/Box>
+//             &lt;/Stack>
+//             &lt;IconButton onClick={handleClosePreview} size="small">
+//               &lt;CloseIcon />
+//             &lt;/IconButton>
+//           &lt;/Stack>
+//         &lt;/DialogTitle>
+
+//         &lt;DialogContent sx={{ p: 0, overflow: "hidden" }}>
+//           {previewData.url ? (
+//             &lt;Box
+//               component="iframe"
+//               src={previewData.url}
+//               title="PDF Preview"
+//               sx={{
+//                 width: "100%",
+//                 height: "80vh",
+//                 border: "none",
+//                 bgcolor: alpha(theme.palette.common.black, 0.02),
+//               }}
+//             />
+//           ) : (
+//             &lt;Box
+//               display="flex"
+//               justifyContent="center"
+//               alignItems="center"
+//               height="400px"
+//             >
+//               &lt;CircularProgress />
+//             &lt;/Box>
+//           )}
+//         &lt;/DialogContent>
+//       &lt;/Dialog>
+//     &lt;/Box>
+//   );
+// };
+
+// export default DocumentGrid;
+
+
+
+/**
+ * @file DocumentGrid.js
+ * @description
+ * React component for displaying and managing document uploads in a table format.
+ * UI redesigned to match the clean, minimal table design from the reference image.
+ * @module DocumentGrid
+ * @author Rakshana
+ * @date 06/12/2025
+ * @since 2.0.0
+ */
+
+import React, { useState, useRef, useEffect, useCallback } from "react";
+import {
+  Stack,
+  Typography,
+  IconButton,
+  Tooltip,
+  Box,
+  Table,
+  TableBody,
+  TableCell,
+  TableContainer,
+  TableHead,
+  TableRow,
+  Paper,
+  LinearProgress,
+  Button,
+  Skeleton,
+  useMediaQuery,
+  TextField,
+  FormControl,
+  InputLabel,
+  Select,
+  MenuItem,
+  CircularProgress,
+  Dialog,
+  DialogTitle,
+  DialogContent,
+  Alert,
+  InputAdornment,
+  TablePagination,
+} from "@mui/material";
+import {
+  Close as CloseIcon,
+  CloudUploadOutlined,
+  Add as AddIcon,
+  DescriptionOutlined,
+  InsertDriveFileOutlined,
+  Save as SaveIcon,
+  Cancel as CancelIcon,
+  DeleteForeverOutlined,
+  CheckCircle,
+  ErrorOutline,
+  PendingActions,
+} from "@mui/icons-material";
+import TextSnippetOutlinedIcon from "@mui/icons-material/TextSnippetOutlined";
+import { useTheme, alpha, styled } from "@mui/material/styles";
+import FeedbackAlert from "src/components/ui/Alert2";
+import {
+  decryptData,
+  validateJsonData,
+  isWebCryptoSupported,
+  encryptPayloadForGo,
+} from "src/components/Encryption/EncryptionKey";
+
+const API_URL = "https://wftest1.iitm.ac.in:5555/FetchDocdetails";
+const FILE_DOWNLOAD_API = "https://wftest1.iitm.ac.in:5555/FileDownload";
+const FILE_UPLOAD_API = "https://wftest1.iitm.ac.in:5555/FileUpload";
+
+/**
+ * Retrieves the employee ID from browser cookies.
+ * @returns {string|null} The employee ID if found, otherwise null.
+ */
+const getEmpIdFromCookies = () => {
+  if (typeof document === "undefined") return null;
+  const cookies = document.cookie.split(";");
+  for (let cookie of cookies) {
+    const [name, value] = cookie.trim().split("=");
+    if (name === "EmpId") {
+      return decodeURIComponent(value);
+    }
+  }
+  return null;
+};
+
+/**
+ * Sorts documents by mandatory status first, then by document type alphabetically.
+ * @param {Array&lt;Object>} docs - Array of document objects.
+ * @returns {Array&lt;Object>} Sorted array of documents.
+ */
+const sortDocuments = (docs) => {
+  return [...docs].sort((a, b) => {
+    if (a.isMandatory &amp;&amp; !b.isMandatory) return -1;
+    if (!a.isMandatory &amp;&amp; b.isMandatory) return 1;
+    return a.documentType.localeCompare(b.documentType);
+  });
+};
+
+/**
+ * Validates a file against size and type constraints.
+ * @param {File|null} file - The file to validate.
+ * @param {string} allowedTypesStr - Comma-separated string of allowed file types (e.g., "pdf,image").
+ * @param {number} maxSizeMB - Maximum file size in MB.
+ * @returns {Object} Validation result with `valid` boolean and `msg` string.
+ */
+const validateFile = (file, allowedTypesStr, maxSizeMB) => {
+  if (!file) return { valid: false, msg: "No file selected" };
+  const fileSizeMB = file.size / (1024 * 1024);
+  if (fileSizeMB > maxSizeMB) {
+    return {
+      valid: false,
+      msg: `File exceeds maximum size of ${maxSizeMB} MB`,
+    };
+  }
+  if (allowedTypesStr &amp;&amp; allowedTypesStr !== "*") {
+    const fileExt = file.name.split(".").pop().toLowerCase();
+    const allowed = allowedTypesStr
+      .toLowerCase()
+      .split(",")
+      .map((t) => t.trim().replace(".", ""));
+    const isImage = file.type.startsWith("image/");
+    if (allowed.includes("image") &amp;&amp; isImage) return { valid: true };
+
+    if (!allowed.includes(fileExt)) {
+      return {
+        valid: false,
+        msg: `Invalid file type. Allowed: ${allowedTypesStr}`,
+      };
+    }
+  }
+
+  return { valid: true };
+};
+
+/**
+ * Styled components matching the reference image
+ */
+const MinimalTableContainer = styled(TableContainer)(({ theme }) => ({
+  borderRadius: 8,
+  border: `1px solid ${theme.palette.divider}`,
+  overflow: "hidden",
+  boxShadow: "none",
+  backgroundColor: theme.palette.background.paper,
+}));
+
+const MinimalTableHead = styled(TableHead, {
+  shouldForwardProp: (prop) => prop !== "headerBgColor",
+})(({ theme, headerBgColor }) => ({
+  backgroundColor: headerBgColor || alpha(theme.palette.grey[50], 0.8),
+  "&amp; .MuiTableCell-root": {
+    padding: theme.spacing(1.5, 2),
+    fontSize: "0.8125rem",
+    fontWeight: 600,
+    color: "#fff",
+    borderBottom: `1px solid ${theme.palette.divider}`,
+    textTransform: "uppercase",
+    letterSpacing: "0.5px",
+    "&amp;:first-of-type": {
+      paddingLeft: theme.spacing(3),
+    },
+    "&amp;:last-of-type": {
+      paddingRight: theme.spacing(3),
+    },
+  },
+}));
+
+const MinimalTableRow = styled(TableRow)(({ theme }) => ({
+  "&amp; .MuiTableCell-root": {
+    padding: theme.spacing(2),
+    fontSize: "0.875rem",
+    color: theme.palette.text.primary,
+    borderBottom: `1px solid ${theme.palette.divider}`,
+    "&amp;:first-of-type": {
+      paddingLeft: theme.spacing(3),
+    },
+    "&amp;:last-of-type": {
+      paddingRight: theme.spacing(3),
+    },
+  },
+  "&amp;:hover": {
+    backgroundColor: alpha(theme.palette.grey[50], 0.5),
+  },
+  "&amp;:last-child .MuiTableCell-root": {
+    borderBottom: "none",
+  },
+}));
+
+const StatusBadge = styled(Box, {
+  shouldForwardProp: (prop) => prop !== "status",
+})(({ theme, status }) => ({
+  display: "inline-flex",
+  alignItems: "center",
+  justifyContent: "center",
+  padding: theme.spacing(0.25, 1),
+  borderRadius: 12,
+  fontSize: "0.75rem",
+  fontWeight: 500,
+  height: 24,
+  minWidth: 80,
+  ...(status === "uploaded" &amp;&amp; {
+    backgroundColor: alpha(theme.palette.success.main, 0.1),
+    color: theme.palette.success.dark,
+    border: `1px solid ${alpha(theme.palette.success.main, 0.2)}`,
+  }),
+  ...(status === "pending" &amp;&amp; {
+    backgroundColor: alpha(theme.palette.warning.main, 0.1),
+    color: theme.palette.warning.dark,
+    border: `1px solid ${alpha(theme.palette.warning.main, 0.2)}`,
+  }),
+  ...(status === "missing" &amp;&amp; {
+    backgroundColor: alpha(theme.palette.error.main, 0.1),
+    color: theme.palette.error.dark,
+    border: `1px solid ${alpha(theme.palette.error.main, 0.2)}`,
+  }),
+  ...(status === "failed" &amp;&amp; {
+    backgroundColor: alpha(theme.palette.error.main, 0.1),
+    color: theme.palette.error.dark,
+    border: `1px solid ${alpha(theme.palette.error.main, 0.2)}`,
+  }),
+}));
+
+const CompactUploadZone = styled(Box)(
+  ({ theme, hasFile, isDragging, disabled }) => ({
+    border: `1px dashed ${
+      disabled
+        ? theme.palette.action.disabled
+        : isDragging
+        ? theme.palette.primary.main
+        : hasFile
+        ? theme.palette.success.main
+        : theme.palette.divider
+    }`,
+    borderRadius: 6,
+    padding: theme.spacing(1),
+    backgroundColor: hasFile
+      ? alpha(theme.palette.success.main, 0.02)
+      : alpha(theme.palette.background.paper, 0.5),
+    cursor: disabled ? "not-allowed" : hasFile ? "default" : "pointer",
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+    minHeight: 40,
+    width: "100%",
+    transition: "all 0.2s ease",
+    opacity: disabled ? 0.5 : 1,
+    "&amp;:hover": !disabled &amp;&amp;
+      !hasFile &amp;&amp; {
+        borderColor: theme.palette.primary.main,
+        backgroundColor: alpha(theme.palette.primary.main, 0.02),
+      },
+  })
+);
+
+/**
+ * UploadAction component for handling file selection, drag-and-drop, and validation.
+ * @component
+ */
+const UploadAction = ({
+  onFileSelect,
+  selectedFile,
+  onError,
+  compact = false,
+  allowedTypes = "pdf",
+  maxSizeMB = 5,
+  disabled = false,
+}) => {
+  const [uploading, setUploading] = useState(false);
+  const [isDragging, setIsDragging] = useState(false);
+  const inputRef = useRef(null);
+
+  const hasFile = !!selectedFile;
+  const fileName = selectedFile ? selectedFile.name : "";
+  const acceptString = allowedTypes
+    ? allowedTypes
+        .split(",")
+        .map((t) => (t.trim().startsWith(".") ? t : `.${t}`))
+        .join(",")
+    : "*";
+
+  const handleFileSelect = (file) => {
+    if (disabled || !file) return;
+    setUploading(true);
+    const validation = validateFile(file, allowedTypes, maxSizeMB);
+    if (!validation.valid) {
+      if (onError) onError(validation.msg);
+      setUploading(false);
+      return;
+    }
+
+    setTimeout(() => {
+      onFileSelect(file);
+      setUploading(false);
+    }, 600);
+  };
+
+  const handleRemove = (e) => {
+    e.stopPropagation();
+    if (disabled) return;
+    onFileSelect(null);
+    if (inputRef.current) inputRef.current.value = "";
+  };
+
+  const handleDragOver = (e) => {
+    if (disabled) return;
+    e.preventDefault();
+    e.stopPropagation();
+    setIsDragging(true);
+  };
+
+  const handleDragLeave = (e) => {
+    if (disabled) return;
+    e.preventDefault();
+    e.stopPropagation();
+    setIsDragging(false);
+  };
+
+  const handleDrop = (e) => {
+    if (disabled) return;
+    e.preventDefault();
+    e.stopPropagation();
+    setIsDragging(false);
+    if (e.dataTransfer.files &amp;&amp; e.dataTransfer.files.length > 0) {
+      const droppedFile = e.dataTransfer.files[0];
+      handleFileSelect(droppedFile);
+      e.dataTransfer.clearData();
+    }
+  };
+
+  const handleClick = () => {
+    if (disabled) return;
+    if (!hasFile &amp;&amp; inputRef.current) {
+      inputRef.current.click();
+    }
+  };
+
+  return (
+    &lt;CompactUploadZone
+      onClick={handleClick}
+      onDragOver={handleDragOver}
+      onDragLeave={handleDragLeave}
+      onDrop={handleDrop}
+      hasFile={hasFile}
+      isDragging={isDragging}
+      disabled={disabled}
+    >
+      &lt;input
+        ref={inputRef}
+        type="file"
+        hidden
+        accept={acceptString}
+        onChange={(e) => handleFileSelect(e.target.files[0])}
+        disabled={disabled}
+      />
+      {uploading &amp;&amp; (
+        &lt;LinearProgress
+          sx={{ position: "absolute", top: 0, left: 0, right: 0, height: 2 }}
+        />
+      )}
+
+      {hasFile ? (
+        &lt;Stack
+          direction="row"
+          alignItems="center"
+          justifyContent="space-between"
+          spacing={1}
+          sx={{ width: "100%" }}
+        >
+          &lt;Stack
+            direction="row"
+            alignItems="center"
+            spacing={1}
+            sx={{ overflow: "hidden", flex: 1 }}
+          >
+            &lt;InsertDriveFileOutlined sx={{ fontSize: 16, opacity: 0.7 }} />
+            &lt;Typography
+              variant="caption"
+              noWrap
+              sx={{ fontSize: "0.75rem", flex: 1 }}
+            >
+              {fileName}
+            &lt;/Typography>
+          &lt;/Stack>
+          &lt;IconButton
+            size="small"
+            onClick={handleRemove}
+            sx={{ p: 0.25, ml: 0.5 }}
+            disabled={disabled}
+          >
+            &lt;CloseIcon sx={{ fontSize: 16 }} />
+          &lt;/IconButton>
+        &lt;/Stack>
+      ) : (
+        &lt;Stack direction="row" spacing={0.5} alignItems="center">
+          &lt;CloudUploadOutlined sx={{ fontSize: 16, opacity: 0.6 }} />
+          &lt;Typography variant="caption" sx={{ fontSize: "0.75rem" }}>
+            {disabled ? "Read Only" : "Upload"}
+          &lt;/Typography>
+        &lt;/Stack>
+      )}
+    &lt;/CompactUploadZone>
+  );
+};
+
+/**
+ * DocumentGrid main component with UI matching the reference image.
+ * @component
+ */
+const DocumentGrid = ({
+  color = "#1976d2",
+  apiPayload,
+  onSubmitStateChange,
+  compact = false,
+  showHeader = true,
+}) => {
+  const theme = useTheme();
+  const isMobile = useMediaQuery(theme.breakpoints.down("sm"));
+  const [loading, setLoading] = useState(true);
+  const [documents, setDocuments] = useState([]);
+  const [availableDocTypes, setAvailableDocTypes] = useState([]);
+  const [searchQuery, setSearchQuery] = useState("");
+  const [page, setPage] = useState(0);
+  const [rowsPerPage, setRowsPerPage] = useState(10);
+
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitProgress, setSubmitProgress] = useState(0);
+
+  const [previewLoading, setPreviewLoading] = useState(false);
+  const [previewOpen, setPreviewOpen] = useState(false);
+  const [previewData, setPreviewData] = useState({
+    url: null,
+    type: null,
+    name: "",
+  });
+
+  const [isAdding, setIsAdding] = useState(false);
+  const [newDocName, setNewDocName] = useState("");
+  const [newDocFile, setNewDocFile] = useState(null);
+  const [selectedAvailableDoc, setSelectedAvailableDoc] = useState(null);
+
+  const [toast, setToast] = useState({
+    open: false,
+    message: "",
+    severity: "info",
+  });
+
+  const showToast = useCallback(
+    (message, severity = "info") => setToast({ open: true, message, severity }),
+    []
+  );
+
+  const handleCloseToast = useCallback(
+    () => setToast((prev) => ({ ...prev, open: false })),
+    []
+  );
+
+  const pendingCount = documents.filter((d) => d.status === "pending").length;
+  const hasPending = pendingCount > 0;
+  const missingMandatoryDocs = documents.filter(
+    (d) => d.isMandatory &amp;&amp; (d.status === "missing" || !d.file)
+  );
+  const isMissingMandatory = missingMandatoryDocs.length > 0;
+  const isSubmitDisabled = isSubmitting || !hasPending || isMissingMandatory;
+
+  // Filter documents based on search query
+  const filteredDocuments = documents.filter((doc) =>
+    doc.documentType.toLowerCase().includes(searchQuery.toLowerCase())
+  );
+
+  // Pagination
+  const paginatedDocuments = filteredDocuments.slice(
+    page * rowsPerPage,
+    page * rowsPerPage + rowsPerPage
+  );
+
+  const handleChangePage = (event, newPage) => {
+    setPage(newPage);
+  };
+
+  const handleChangeRowsPerPage = (event) => {
+    setRowsPerPage(parseInt(event.target.value, 10));
+    setPage(0);
+  };
+
+  /**
+   * Handles batch upload of pending documents.
+   */
+  const handleBatchUpload = useCallback(async () => {
+    if (!apiPayload) {
+      showToast("Missing API Payload", "error");
+      return;
+    }
+
+    const pendingDocs = documents.filter(
+      (doc) => doc.rawFile instanceof File &amp;&amp; doc.status === "pending"
+    );
+    if (pendingDocs.length === 0) {
+      showToast("No pending documents to upload", "info");
+      return;
+    }
+
+    setIsSubmitting(true);
+    setSubmitProgress(0);
+
+    const employeeId =
+      getEmpIdFromCookies() ||
+      apiPayload.employee_id ||
+      apiPayload.empid ||
+      apiPayload.P_id ||
+      "unknown";
+
+    try {
+      const uploadPromises = pendingDocs.map(async (doc, index) => {
+        if (doc.documentReadWrite === 1) {
+          return { ...doc, status: "uploaded" };
+        }
+
+        const { CurrentActivity, ...restPayload } = apiPayload;
+
+        const uploadPayload = {
+          ...restPayload,
+          token: "HRFGVJISOVp1fncC",
+          category: "ongoing",
+        };
+
+        const formData = new FormData();
+        let finalFileName = doc.file.name;
+
+        if (doc.isOtherDocument || doc.fileNameFormat) {
+          const originalExt = doc.file.name.split(".").pop();
+          let nameBase;
+
+          if (doc.isOtherDocument) {
+            const docName = doc.documentType
+              .toLowerCase()
+              .replace(/\s+/g, "_")
+              .replace(/_+/g, "_")
+              .replace(/[^a-z0-9_]/g, "");
+            nameBase = `${docName}_${employeeId}`;
+          } else {
+            nameBase = doc.fileNameFormat.replace(/&lt;[^>]*>/, employeeId);
+          }
+
+          finalFileName = `${nameBase}.${originalExt}`;
+        }
+
+        formData.append("file", doc.rawFile, finalFileName);
+
+        const encryptedPayload = await encryptPayloadForGo(uploadPayload);
+        formData.append("Data", encryptedPayload);
+
+        const response = await fetch(FILE_UPLOAD_API, {
+          method: "POST",
+          body: formData,
+        });
+
+        if (!response.ok) {
+          throw new Error(
+            `Upload failed for ${doc.documentType}: ${response.statusText}`
+          );
+        }
+
+        const encryptedResponse = await response.json();
+        const decryptedData = await decryptData(encryptedResponse?.Data);
+        const parsedData = validateJsonData(decryptedData)
+          ? decryptedData
+          : JSON.parse(decryptedData);
+
+        let uploadedFilePath = "";
+        let uploadedFileName = finalFileName;
+
+        if (
+          parsedData.Data &amp;&amp;
+          parsedData.Data.files &amp;&amp;
+          parsedData.Data.files.length > 0
+        ) {
+          uploadedFilePath = parsedData.Data.files[0].file_path || "";
+          uploadedFileName =
+            parsedData.Data.files[0].file_name || finalFileName;
+        } else {
+          uploadedFilePath = parsedData.Data.file_path || "";
+          uploadedFileName = parsedData.Data.file_name || finalFileName;
+        }
+
+        return {
+          ...doc,
+          filePath: uploadedFilePath,
+          file: { name: uploadedFileName },
+          status: "uploaded",
+          uploadDate: new Date().toLocaleDateString("en-GB"),
+        };
+      });
+
+      const results = await Promise.allSettled(uploadPromises);
+
+      let successCount = 0;
+      const updatedDocs = documents.map((doc) => {
+        const pendingIndex = pendingDocs.findIndex((p) => p.id === doc.id);
+        if (pendingIndex !== -1) {
+          const result = results[pendingIndex];
+          if (result.status === "fulfilled") {
+            successCount++;
+            return result.value;
+          } else {
+            return { ...doc, status: "failed" };
+          }
+        }
+        return doc;
+      });
+
+      setDocuments(updatedDocs);
+      setSubmitProgress(100);
+
+      if (successCount === pendingDocs.length) {
+        showToast(`Successfully uploaded ${successCount} documents`, "success");
+      } else {
+        showToast(
+          `Uploaded ${successCount}/${pendingDocs.length} documents. Check console for errors.`,
+          "warning"
+        );
+      }
+    } catch (err) {
+      showToast("Batch upload failed", "error");
+    } finally {
+      setIsSubmitting(false);
+      setTimeout(() => setSubmitProgress(0), 1000);
+    }
+  }, [
+    apiPayload,
+    documents,
+    showToast,
+    setDocuments,
+    setSubmitProgress,
+    setIsSubmitting,
+  ]);
+
+  // Expose submit state changes
+  useEffect(() => {
+    if (onSubmitStateChange) {
+      onSubmitStateChange({
+        onClick: handleBatchUpload,
+        disabled: isSubmitDisabled,
+        isSubmitting,
+        pendingCount,
+      });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isSubmitDisabled, isSubmitting, pendingCount]);
+
+  /**
+   * Fetches documents from API.
+   */
+  useEffect(() => {
+    const controller = new AbortController();
+    const signal = controller.signal;
+
+    const fetchDocuments = async () => {
+      if (!apiPayload) {
+        setLoading(false);
+        return;
+      }
+
+      try {
+        setLoading(true);
+        if (!isWebCryptoSupported())
+          throw new Error("Encryption not supported in this browser");
+
+        const encryptedPayload = await encryptPayloadForGo(apiPayload);
+
+        const response = await fetch(API_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ Data: encryptedPayload }),
+          signal: signal,
+        });
+
+        if (!response.ok) {
+          throw new Error(`API Error: ${response.statusText}`);
+        }
+
+        const encryptedResponse = await response.json();
+        const decryptedData = await decryptData(encryptedResponse?.Data);
+        const parsedData = validateJsonData(decryptedData)
+          ? decryptedData
+          : JSON.parse(decryptedData);
+
+        const records = parsedData.Data.Records || [];
+
+        if (!signal.aborted) {
+          const tableDocs = [];
+          const dropdownDocs = [];
+
+          records.forEach((r, index) => {
+            const hasFile = r.document_name &amp;&amp; r.document_path;
+            const isMandatory = r.is_mandatory === 1;
+            const documentReadWrite = r.document_read_write;
+
+            if (hasFile || isMandatory) {
+              tableDocs.push({
+                id: `doc-${index}-${Date.now()}`,
+                documentType: r.doc_type,
+                file: hasFile ? { name: r.document_name } : null,
+                rawFile: null,
+                filePath: hasFile ? r.document_path : null,
+                uploadDate: hasFile
+                  ? new Date().toLocaleDateString("en-GB")
+                  : null,
+                status: hasFile ? "uploaded" : "missing",
+                isMandatory: isMandatory,
+                documentReadWrite: documentReadWrite,
+                fileNameFormat: r.file_name_format,
+                isPhoto: r.allowed_file_types?.includes("image") || false,
+                allowedFileTypes: r.allowed_file_types,
+                maxSizeMB: r.doc_size_mb || 5,
+              });
+            } else if (documentReadWrite === 2) {
+              dropdownDocs.push({
+                doc_type: r.doc_type,
+                is_mandatory: r.is_mandatory,
+                file_name_format: r.file_name_format,
+                isPhoto: r.allowed_file_types?.includes("image") || false,
+                allowed_file_types: r.allowed_file_types,
+                doc_size_mb: r.doc_size_mb || 5,
+              });
+            }
+          });
+          const sortedTableDocs = sortDocuments(tableDocs);
+
+          setDocuments(sortedTableDocs);
+          setAvailableDocTypes(dropdownDocs);
+        }
+      } catch (err) {
+        if (err.name === "AbortError") return;
+
+        if (!signal.aborted) {
+          showToast(err.message || "Failed to load documents", "error");
+        }
+      } finally {
+        if (!signal.aborted) {
+          setLoading(false);
+        }
+      }
+    };
+
+    fetchDocuments();
+    return () => {
+      controller.abort();
+    };
+  }, [JSON.stringify(apiPayload), showToast]);
+
+  /**
+   * Handles previewing a document file.
+   */
+  const handlePreview = async (doc) => {
+    if (doc.rawFile instanceof File) {
+      const objectUrl = URL.createObjectURL(doc.rawFile);
+      setPreviewData({
+        url: objectUrl,
+        type: doc.documentType,
+        name: doc.rawFile.name,
+      });
+      setPreviewOpen(true);
+      return;
+    }
+
+    if (!apiPayload || !doc.filePath) {
+      showToast("Unable to preview file", "error");
+      return;
+    }
+
+    setPreviewLoading(true);
+    try {
+      const directoryPath = doc.filePath.replace(`/${doc.file.name}`, "");
+      const downloadPayload = {
+        token: "HRFGVJISOVp1fncC",
+        P_id: apiPayload.P_id,
+        file_name: doc.file.name,
+        file_path: directoryPath,
+      };
+
+      const encryptedPayload = await encryptPayloadForGo(downloadPayload);
+
+      const response = await fetch(FILE_DOWNLOAD_API, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ Data: encryptedPayload }),
+      });
+
+      if (!response.ok) throw new Error("Download failed");
+
+      const blob = await response.blob();
+      const objectUrl = URL.createObjectURL(blob);
+
+      setPreviewData({
+        url: objectUrl,
+        type: doc.documentType,
+        name: doc.file.name,
+      });
+      setPreviewOpen(true);
+    } catch (err) {
+      showToast(err.message, "error");
+    } finally {
+      setPreviewLoading(false);
+    }
+  };
+
+  const handleClosePreview = () => {
+    setPreviewOpen(false);
+    if (previewData.url) URL.revokeObjectURL(previewData.url);
+    setPreviewData({ url: null, type: null, name: "" });
+  };
+
+  const handleAddRow = () => {
+    setIsAdding(true);
+    setNewDocName("");
+    setNewDocFile(null);
+    setSelectedAvailableDoc(null);
+  };
+
+  const handleCancelAdd = () => {
+    setIsAdding(false);
+    setNewDocName("");
+    setNewDocFile(null);
+    setSelectedAvailableDoc(null);
+  };
+
+  const handleCategoryChange = (event) => {
+    const value = event.target.value;
+
+    if (value === "Others") {
+      setNewDocName("");
+      setSelectedAvailableDoc({
+        doc_type: "Others",
+        file_name_format: "others_&lt;employee_id>",
+        is_mandatory: 0,
+        document_read_write: 2,
+        isPhoto: false,
+        allowed_file_types: "pdf",
+        doc_size_mb: 5,
+      });
+    } else {
+      const selectedObj = availableDocTypes.find((d) => d.doc_type === value);
+      setNewDocName(value);
+      setSelectedAvailableDoc(selectedObj);
+      setNewDocFile(null);
+    }
+  };
+
+  const handleCustomNameChange = (event) => {
+    setNewDocName(event.target.value.trim() || "");
+  };
+
+  const handleSaveNewDoc = () => {
+    // Validate custom name when "Other" was selected
+    if (selectedAvailableDoc?.doc_type === "Other") {
+      if (!newDocName.trim()) {
+        showToast("Please enter a document name", "error");
+        return;
+      }
+    } else {
+      if (!newDocName.trim()) {
+        showToast("Please specify a document name", "error");
+        return;
+      }
+    }
+
+    if (!newDocFile) {
+      showToast("Please upload the document file", "error");
+      return;
+    }
+
+    // Check if this is an "Other" document
+    const isOtherDocument = selectedAvailableDoc?.doc_type === "Other";
+
+    const newDoc = {
+      id: Date.now(),
+      documentType: newDocName,
+      file: newDocFile,
+      rawFile: newDocFile,
+      uploadDate: new Date().toLocaleDateString("en-GB"),
+      status: "pending",
+      filePath: null,
+      isMandatory: selectedAvailableDoc?.is_mandatory === 1,
+      documentReadWrite: 2,
+      fileNameFormat: isOtherDocument
+        ? "others_&lt;employee_id>"
+        : selectedAvailableDoc?.file_name_format,
+      isPhoto: selectedAvailableDoc?.isPhoto,
+      allowedFileTypes: selectedAvailableDoc?.allowed_file_types,
+      maxSizeMB: selectedAvailableDoc?.doc_size_mb,
+      isOtherDocument: isOtherDocument, // Add this flag to identify "Other" documents
+    };
+
+    const updatedDocs = sortDocuments([...documents, newDoc]);
+    setDocuments(updatedDocs);
+
+    // Only remove from available types if it's not "Other"
+    if (!isOtherDocument) {
+      setAvailableDocTypes((prev) =>
+        prev.filter((d) => d.doc_type !== newDocName)
+      );
+    }
+
+    handleCancelAdd();
+    showToast("Document added (Pending Submit)", "success");
+  };
+
+  const handleRemoveRow = (rowId) => {
+    const docToRemove = documents.find((d) => d.id === rowId);
+
+    if (docToRemove &amp;&amp; docToRemove.documentReadWrite === 1) {
+      showToast("Cannot remove a read-only document.", "error");
+      return;
+    }
+
+    if (window.confirm("Are you sure you want to remove this document?")) {
+      setDocuments(documents.filter((d) => d.id !== rowId));
+
+      if (docToRemove &amp;&amp; docToRemove.documentType !== "Others") {
+        const restoredAvailable = {
+          doc_type: docToRemove.documentType,
+          is_mandatory: docToRemove.isMandatory ? 1 : 0,
+          file_name_format: docToRemove.fileNameFormat,
+          isPhoto: docToRemove.isPhoto,
+          allowed_file_types: docToRemove.allowedFileTypes,
+          doc_size_mb: docToRemove.maxSizeMB,
+        };
+
+        const exists = availableDocTypes.some(
+          (d) => d.doc_type === restoredAvailable.doc_type
+        );
+        if (!exists) {
+          setAvailableDocTypes((prev) =>
+            [...prev, restoredAvailable].sort((a, b) =>
+              a.doc_type.localeCompare(b.doc_type)
+            )
+          );
+        }
+      }
+
+      showToast("Document removed", "success");
+    }
+  };
+
+  const handleDirectUpload = useCallback(
+    (file, rowData) => {
+      if (rowData.documentReadWrite === 1) {
+        showToast(
+          "This document is read-only and cannot be modified.",
+          "error"
+        );
+        return;
+      }
+
+      if (file === null) {
+        setTimeout(() => {
+          const updatedDocs = documents.map((doc) => {
+            if (doc.id === rowData.id) {
+              return {
+                ...doc,
+                file: null,
+                rawFile: null,
+                status: "missing",
+                uploadDate: null,
+              };
+            }
+            return doc;
+          });
+          setDocuments(sortDocuments(updatedDocs));
+          showToast(`Removed file for ${rowData.documentType}`, "info");
+        }, 800);
+        return;
+      }
+
+      if (!file) return;
+      setTimeout(() => {
+        const updatedDocs = documents.map((doc) => {
+          if (doc.id === rowData.id) {
+            return {
+              ...doc,
+              file: { name: file.name },
+              rawFile: file,
+              status: "pending",
+              uploadDate: new Date().toLocaleDateString("en-GB"),
+            };
+          }
+          return doc;
+        });
+        setDocuments(sortDocuments(updatedDocs));
+        showToast(`Added ${rowData.documentType} for upload`, "success");
+      }, 800);
+    },
+    [documents, showToast]
+  );
+
+  if (loading)
+    return (
+      &lt;Box sx={{ width: "100%", p: isMobile ? 2 : 4 }}>
+        &lt;Paper sx={{ p: 2, borderRadius: 2 }}>
+          &lt;Skeleton variant="rectangular" height={400} />
+        &lt;/Paper>
+      &lt;/Box>
+    );
+
+  const isAddButtonDisabled =
+    isAdding || isSubmitting || availableDocTypes.length === 0;
+
+  return (
+    &lt;Box sx={{ width: "100%" }}>
+      &lt;FeedbackAlert
+        open={toast.open}
+        message={toast.message}
+        severity={toast.severity}
+        onClose={handleCloseToast}
+      />
+
+      {/* Header Section - Similar to reference image */}
+      {showHeader &amp;&amp; (
+        &lt;Box sx={{ mb: 3 }}>
+          &lt;Stack
+            direction="row"
+            justifyContent="space-between"
+            alignItems="center"
+            sx={{ mb: 2 }}
+          >
+            &lt;Typography variant="h6" fontWeight={600}>
+              Documents
+            &lt;/Typography>
+            &lt;Button
+              variant="contained"
+              onClick={handleAddRow}
+              disabled={isAddButtonDisabled}
+              size="small"
+              sx={{
+                textTransform: "none",
+                fontWeight: 500,
+                borderRadius: 1,
+                px: 2,
+                background: color,
+              }}
+            >
+              Add Document
+            &lt;/Button>
+          &lt;/Stack>
+        &lt;/Box>
+      )}
+
+      {/* Main Table */}
+      &lt;MinimalTableContainer>
+        &lt;Table>
+          &lt;MinimalTableHead headerBgColor={color}>
+            &lt;TableRow>
+              &lt;TableCell width="35%" align="left">
+                Document Name
+              &lt;/TableCell>
+              &lt;TableCell width="15%" align="center">
+                Status
+              &lt;/TableCell>
+              &lt;TableCell width="25%" align="left">
+                File Information
+              &lt;/TableCell>
+              &lt;TableCell width="25%" align="center">
+                Actions
+              &lt;/TableCell>
+            &lt;/TableRow>
+          &lt;/MinimalTableHead>
+          &lt;TableBody>
+            {paginatedDocuments.length === 0 &amp;&amp; !isAdding ? (
+              &lt;MinimalTableRow>
+                &lt;TableCell colSpan={4} align="center" sx={{ py: 4 }}>
+                  &lt;Typography color="text.secondary">
+                    No documents found
+                  &lt;/Typography>
+                &lt;/TableCell>
+              &lt;/MinimalTableRow>
+            ) : (
+              paginatedDocuments.map((row) => {
+                const isReadOnly = row.documentReadWrite === 1;
+                const statusIcon = {
+                  uploaded: &lt;CheckCircle sx={{ fontSize: 14 }} />,
+                  pending: &lt;PendingActions sx={{ fontSize: 14 }} />,
+                  missing: &lt;ErrorOutline sx={{ fontSize: 14 }} />,
+                }[row.status];
+
+                return (
+                  &lt;MinimalTableRow key={row.id}>
+                    &lt;TableCell>
+                      &lt;Stack direction="row" alignItems="center" spacing={1.5}>
+                        &lt;DescriptionOutlined
+                          sx={{ fontSize: 20, opacity: 0.7 }}
+                        />
+                        &lt;Box>
+                          &lt;Typography variant="body2" fontWeight={500}>
+                            {row.documentType}
+                            {row.isMandatory &amp;&amp; (
+                              &lt;Typography
+                                component="span"
+                                color="error"
+                                sx={{ ml: 0.5 }}
+                              >
+                                *
+                              &lt;/Typography>
+                            )}
+                          &lt;/Typography>
+                          &lt;Typography variant="caption" color="text.secondary">
+                            Max: {row.maxSizeMB || 5}MB • Type:{" "}
+                            {row.allowedFileTypes || "*"}
+                            {isReadOnly &amp;&amp; (
+                              &lt;Typography
+                                component="span"
+                                sx={{
+                                  ml: 1,
+                                  color: theme.palette.info.main,
+                                  fontSize: "0.75rem",
+                                }}
+                              >
+                                • Read Only
+                              &lt;/Typography>
+                            )}
+                          &lt;/Typography>
+                        &lt;/Box>
+                      &lt;/Stack>
+                    &lt;/TableCell>
+
+                    &lt;TableCell align="center">
+                      &lt;StatusBadge status={row.status}>
+                        {row.status === "missing"
+                          ? "Required"
+                          : row.status === "uploaded"
+                          ? "Uploaded"
+                          : row.status === "pending"
+                          ? "Pending"
+                          : "Failed"}
+                      &lt;/StatusBadge>
+                    &lt;/TableCell>
+
+                    &lt;TableCell>
+                      {row.status === "missing" ? (
+                        &lt;Typography
+                          variant="body2"
+                          color="text.secondary"
+                          fontStyle="italic"
+                        >
+                          No file uploaded
+                        &lt;/Typography>
+                      ) : (
+                        &lt;Stack spacing={0.5}>
+                          &lt;Typography variant="body2" fontWeight={500}>
+                            {row.file?.name || "Unknown File"}
+                          &lt;/Typography>
+                          &lt;Typography variant="caption" color="text.secondary">
+                            {row.status === "pending"
+                              ? "Pending Submit"
+                              : row.uploadDate}
+                          &lt;/Typography>
+                        &lt;/Stack>
+                      )}
+                    &lt;/TableCell>
+
+                    &lt;TableCell align="center">
+                      &lt;Stack
+                        direction="row"
+                        spacing={1}
+                        justifyContent="center"
+                        alignItems="center"
+                      >
+                        &lt;Box sx={{ width: 140 }}>
+                          &lt;UploadAction
+                            allowedTypes={row.allowedFileTypes}
+                            maxSizeMB={row.maxSizeMB}
+                            selectedFile={row.file}
+                            onError={(msg) => showToast(msg, "error")}
+                            onFileSelect={(file) =>
+                              handleDirectUpload(file, row)
+                            }
+                            disabled={isReadOnly || isSubmitting}
+                          />
+                        &lt;/Box>
+
+                        {row.status !== "missing" &amp;&amp;
+                          row.status !== "failed" &amp;&amp; (
+                            &lt;Tooltip title="Preview">
+                              &lt;IconButton
+                                size="small"
+                                onClick={() => handlePreview(row)}
+                                disabled={previewLoading}
+                                sx={{ color: theme.palette.text.secondary }}
+                              >
+                                &lt;TextSnippetOutlinedIcon fontSize="small" />
+                              &lt;/IconButton>
+                            &lt;/Tooltip>
+                          )}
+
+                        {!row.isMandatory &amp;&amp; !isReadOnly &amp;&amp; (
+                          &lt;Tooltip title="Remove">
+                            &lt;IconButton
+                              size="small"
+                              onClick={() => handleRemoveRow(row.id)}
+                              disabled={isSubmitting}
+                              sx={{ color: theme.palette.error.main }}
+                            >
+                              &lt;DeleteForeverOutlined fontSize="small" />
+                            &lt;/IconButton>
+                          &lt;/Tooltip>
+                        )}
+                      &lt;/Stack>
+                    &lt;/TableCell>
+                  &lt;/MinimalTableRow>
+                );
+              })
+            )}
+
+            {/* Add New Document Row */}
+            {isAdding &amp;&amp; (
+              &lt;MinimalTableRow
+                sx={{ bgcolor: alpha(theme.palette.primary.main, 0.02) }}
+              >
+                &lt;TableCell>
+                  &lt;Stack direction="row" spacing={1.5} alignItems="center">
+                    &lt;FormControl size="small" sx={{ minWidth: 180 }}>
+                      &lt;Select
+                        value={
+                          selectedAvailableDoc?.doc_type === "Others"
+                            ? "Others"
+                            : newDocName
+                        }
+                        onChange={handleCategoryChange}
+                        displayEmpty
+                        disabled={isSubmitting}
+                        sx={{ fontSize: "0.875rem" }}
+                      >
+                        &lt;MenuItem value="" disabled>
+                          Select Document
+                        &lt;/MenuItem>
+                        {availableDocTypes.map((item) => (
+                          &lt;MenuItem key={item.doc_type} value={item.doc_type}>
+                            {item.doc_type}
+                          &lt;/MenuItem>
+                        ))}
+                      &lt;/Select>
+                    &lt;/FormControl>
+
+                    {selectedAvailableDoc?.doc_type === "Others" &amp;&amp; (
+                      &lt;TextField
+                        size="small"
+                        placeholder="Document Name"
+                        value={newDocName === "Others" ? "" : newDocName}
+                        onChange={handleCustomNameChange}
+                        disabled={isSubmitting}
+                        sx={{ minWidth: 150 }}
+                      />
+                    )}
+                  &lt;/Stack>
+                &lt;/TableCell>
+
+                &lt;TableCell align="center">
+                  &lt;StatusBadge status="pending">New&lt;/StatusBadge>
+                &lt;/TableCell>
+
+                &lt;TableCell>
+                  {newDocFile ? (
+                    &lt;Typography variant="body2" fontWeight={500}>
+                      {newDocFile.name}
+                    &lt;/Typography>
+                  ) : (
+                    &lt;Typography
+                      variant="body2"
+                      color="text.secondary"
+                      fontStyle="italic"
+                    >
+                      Select file
+                    &lt;/Typography>
+                  )}
+                &lt;/TableCell>
+
+                &lt;TableCell align="center">
+                  &lt;Stack
+                    direction="row"
+                    spacing={1}
+                    justifyContent="center"
+                    alignItems="center"
+                  >
+                    &lt;Box sx={{ width: 140 }}>
+                      &lt;UploadAction
+                        allowedTypes={selectedAvailableDoc?.allowed_file_types}
+                        maxSizeMB={selectedAvailableDoc?.doc_size_mb}
+                        selectedFile={newDocFile}
+                        onError={(msg) => showToast(msg, "error")}
+                        onFileSelect={(file) => setNewDocFile(file)}
+                        disabled={isSubmitting}
+                      />
+                    &lt;/Box>
+
+                    &lt;Tooltip title="Save">
+                      &lt;IconButton
+                        size="small"
+                        color="success"
+                        onClick={handleSaveNewDoc}
+                        disabled={!newDocName || !newDocFile || isSubmitting}
+                      >
+                        &lt;SaveIcon fontSize="small" />
+                      &lt;/IconButton>
+                    &lt;/Tooltip>
+
+                    &lt;Tooltip title="Cancel">
+                      &lt;IconButton
+                        size="small"
+                        color="error"
+                        onClick={handleCancelAdd}
+                        disabled={isSubmitting}
+                      >
+                        &lt;CancelIcon fontSize="small" />
+                      &lt;/IconButton>
+                    &lt;/Tooltip>
+                  &lt;/Stack>
+                &lt;/TableCell>
+              &lt;/MinimalTableRow>
+            )}
+          &lt;/TableBody>
+        &lt;/Table>
+      &lt;/MinimalTableContainer>
+
+      {/* Pagination - Exactly like reference image */}
+      &lt;TablePagination
+        component="div"
+        count={filteredDocuments.length}
+        page={page}
+        onPageChange={handleChangePage}
+        rowsPerPage={rowsPerPage}
+        onRowsPerPageChange={handleChangeRowsPerPage}
+        rowsPerPageOptions={[5, 10, 25]}
+        sx={{
+          borderTop: `1px solid ${theme.palette.divider}`,
+          "&amp; .MuiTablePagination-toolbar": {
+            minHeight: 52,
+          },
+          "&amp; .MuiTablePagination-selectLabel, &amp; .MuiTablePagination-displayedRows":
+            {
+              fontSize: "0.875rem",
+            },
+        }}
+      />
+
+      {/* Progress Indicator */}
+      {isSubmitting &amp;&amp; (
+        &lt;Box sx={{ mt: 2 }}>
+          &lt;LinearProgress
+            variant="determinate"
+            value={submitProgress}
+            sx={{ borderRadius: 1, height: 6 }}
+          />
+          &lt;Typography
+            variant="caption"
+            color="text.secondary"
+            sx={{ mt: 0.5, display: "block" }}
+          >
+            Uploading {pendingCount} documents... {submitProgress}%
+          &lt;/Typography>
+        &lt;/Box>
+      )}
+
+      {/* Preview Dialog */}
+      &lt;Dialog
+        open={previewOpen}
+        onClose={handleClosePreview}
+        maxWidth="md"
+        fullWidth
+        PaperProps={{
+          sx: {
+            borderRadius: 2,
+            maxHeight: "90vh",
+          },
+        }}
+      >
+        &lt;DialogTitle sx={{ pb: 1 }}>
+          &lt;Stack
+            direction="row"
+            alignItems="center"
+            justifyContent="space-between"
+          >
+            &lt;Typography variant="h6" fontWeight={600}>
+              Document Preview
+            &lt;/Typography>
+            &lt;IconButton onClick={handleClosePreview} size="small">
+              &lt;CloseIcon />
+            &lt;/IconButton>
+          &lt;/Stack>
+        &lt;/DialogTitle>
+
+        &lt;DialogContent sx={{ p: 0, overflow: "hidden" }}>
+          {previewData.url ? (
+            &lt;Box
+              component="iframe"
+              src={previewData.url}
+              title="PDF Preview"
+              sx={{
+                width: "100%",
+                height: "75vh",
+                border: "none",
+                bgcolor: alpha(theme.palette.common.black, 0.02),
+              }}
+            />
+          ) : (
+            &lt;Box
+              display="flex"
+              justifyContent="center"
+              alignItems="center"
+              height="400px"
+            >
+              &lt;CircularProgress />
+            &lt;/Box>
+          )}
+        &lt;/DialogContent>
+      &lt;/Dialog>
+    &lt;/Box>
+  );
+};
+
+export default DocumentGrid;
+</code></pre>
+        </article>
+    </section>
+
+
+
+
+    
+    
+</div>
+
+<br class="clear">
+
+<footer>
+    Documentation generated by <a href="https://github.com/jsdoc3/jsdoc">JSDoc 4.0.4</a> on Wed Jan 28 2026 15:00:40 GMT+0530 (India Standard Time) using the <a href="https://github.com/clenemt/docdash">docdash</a> theme.
+</footer>
+
+<script>prettyPrint();</script>
+<script src="scripts/polyfill.js"></script>
+<script src="scripts/linenumber.js"></script>
+
+
+
+</body>
+</html>

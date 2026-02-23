@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="utf-8">
+    <title>components/ui/MultiSelectDropDown.js - Documentation</title>
+    
+    
+    <script src="scripts/prettify/prettify.js"></script>
+    <script src="scripts/prettify/lang-css.js"></script>
+    <!--[if lt IE 9]>
+      <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+    <link type="text/css" rel="stylesheet" href="styles/prettify.css">
+    <link type="text/css" rel="stylesheet" href="styles/jsdoc.css">
+    <script src="scripts/nav.js" defer></script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<input type="checkbox" id="nav-trigger" class="nav-trigger" />
+<label for="nav-trigger" class="navicon-button x">
+  <div class="navicon"></div>
+</label>
+
+<label for="nav-trigger" class="overlay"></label>
+
+<nav >
+    
+    
+    <h2><a href="index.html">Home</a></h2><h3>Modules</h3><ul><li><a href="module-AdditionalDetails.html">AdditionalDetails</a><ul class='methods'><li data-type='method'><a href="module-AdditionalDetails.html#~AdditionalDetails">AdditionalDetails</a></li><li data-type='method'><a href="module-AdditionalDetails.html#~GenericFileViewerModal">GenericFileViewerModal</a></li></ul></li><li><a href="module-ApprovalForm.html">ApprovalForm</a><ul class='methods'><li data-type='method'><a href="module-ApprovalForm.html#~ApprovalForm">ApprovalForm</a></li><li data-type='method'><a href="module-ApprovalForm.html#~GenericFileViewerModal">GenericFileViewerModal</a></li></ul></li><li><a href="module-ApproverSection.html">ApproverSection</a><ul class='methods'><li data-type='method'><a href="module-ApproverSection.html#~ApproverSection">ApproverSection</a></li><li data-type='method'><a href="module-ApproverSection.html#~ApproverSection">ApproverSection</a></li></ul></li><li></li><li><a href="module-AuthLogin.html">AuthLogin</a><ul class='methods'><li data-type='method'><a href="module-AuthLogin.html#~AuthLogin">AuthLogin</a></li><li data-type='method'><a href="module-AuthLogin.html#~cleanupSession">cleanupSession</a></li><li data-type='method'><a href="module-AuthLogin.html#~performAggressiveCleanup">performAggressiveCleanup</a></li></ul></li><li><a href="module-BlankLayout.html">BlankLayout</a><ul class='methods'><li data-type='method'><a href="module-BlankLayout.html#~BlankLayout">BlankLayout</a></li></ul></li><li><a href="module-CertificateDetails.html">CertificateDetails</a></li><li></li><li><a href="module-CityMaster.html">CityMaster</a></li><li><a href="module-CommentsHistory.html">CommentsHistory</a><ul class='methods'><li data-type='method'><a href="module-CommentsHistory.html#~CommentsHistory">CommentsHistory</a></li></ul></li><li><a href="module-CountryMaster.html">CountryMaster</a></li><li><a href="module-CustomTextField.html">CustomTextField</a></li><li><a href="module-Dashboard.html">Dashboard</a><ul class='methods'><li data-type='method'><a href="module-Dashboard.html#~Dashboard">Dashboard</a></li></ul></li><li><a href="module-DateWithNextDayConstraint.html">DateWithNextDayConstraint</a></li><li><a href="module-DependentSectionCard.html">DependentSectionCard</a><ul class='methods'><li data-type='method'><a href="module-DependentSectionCard.html#~DependentSectionCard">DependentSectionCard</a></li><li data-type='method'><a href="module-DependentSectionCard.html#~DependentSectionCard">DependentSectionCard</a></li></ul></li><li></li><li><a href="module-DocumentGrid.html">DocumentGrid</a><ul class='methods'><li data-type='method'><a href="module-DocumentGrid.html#~DocumentGrid">DocumentGrid</a></li><li data-type='method'><a href="module-DocumentGrid.html#~UploadAction">UploadAction</a></li><li data-type='method'><a href="module-DocumentGrid.html#~getEmpIdFromCookies">getEmpIdFromCookies</a></li><li data-type='method'><a href="module-DocumentGrid.html#~getFiles">getFiles</a></li><li data-type='method'><a href="module-DocumentGrid.html#~sortDocuments">sortDocuments</a></li><li data-type='method'><a href="module-DocumentGrid.html#~validate">validate</a></li><li data-type='method'><a href="module-DocumentGrid.html#~validateFile">validateFile</a></li></ul></li><li></li><li><a href="module-DocumentsDetails.html">DocumentsDetails</a><ul class='methods'><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li></ul></li><li></li><li></li><li><a href="module-EmployeeEfileDataHandlers.html">EmployeeEfileDataHandlers</a><ul class='methods'><li data-type='method'><a href="module-EmployeeEfileDataHandlers.html#~EmployeeEfile">EmployeeEfile</a></li><li data-type='method'><a href="module-EmployeeEfileDataHandlers.html#~EmployeeEfile">EmployeeEfile</a></li></ul></li><li></li><li><a href="module-EmployeeEfilePopup.html">EmployeeEfilePopup</a><ul class='methods'><li data-type='method'><a href="module-EmployeeEfilePopup.html#~EmployeeEfilePopup">EmployeeEfilePopup</a></li></ul></li><li><a href="module-EmployeeVisitForm.html">EmployeeVisitForm</a><ul class='methods'><li data-type='method'><a href="module-EmployeeVisitForm.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~GenericFileViewerModal">GenericFileViewerModal</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~calculateDuration">calculateDuration</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~formatTimestamp">formatTimestamp</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~getToColumnHtml">getToColumnHtml</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~stripNonEnglish">stripNonEnglish</a></li></ul></li><li><a href="module-Error.html">Error</a><ul class='methods'><li data-type='method'><a href="module-Error.html#~Error">Error</a></li></ul></li><li><a href="module-Footer.html">Footer</a><ul class='methods'><li data-type='method'><a href="module-Footer.html#~Footer">Footer</a></li></ul></li><li><a href="module-FullLayout.html">FullLayout</a><ul class='methods'><li data-type='method'><a href="module-FullLayout.html#~FullLayout">FullLayout</a></li></ul></li><li><a href="module-GenericTableGrid.html">GenericTableGrid</a><ul class='methods'><li data-type='method'><a href="module-GenericTableGrid.html#~GenericTableGrid">GenericTableGrid</a></li></ul></li><li><a href="module-Header.html">Header</a><ul class='methods'><li data-type='method'><a href="module-Header.html#~Header">Header</a></li></ul></li><li><a href="module-HeaderData.html">HeaderData</a></li><li><a href="module-HeaderSection.html">HeaderSection</a></li><li></li><li><a href="module-Icons.html">Icons</a><ul class='methods'><li data-type='method'><a href="module-Icons.html#~Icons">Icons</a></li></ul></li><li><a href="module-LivePreviewDropdown.html">LivePreviewDropdown</a></li><li><a href="module-Logo.html">Logo</a><ul class='methods'><li data-type='method'><a href="module-Logo.html#~Logo">Logo</a></li></ul></li><li><a href="module-ModuleRights.html">ModuleRights</a><ul class='methods'><li data-type='method'><a href="module-ModuleRights.html#~callSaveAndUpdateAPI">callSaveAndUpdateAPI</a></li><li data-type='method'><a href="module-ModuleRights.html#~fetchMenus">fetchMenus</a></li><li data-type='method'><a href="module-ModuleRights.html#~fetchRoles">fetchRoles</a></li><li data-type='method'><a href="module-ModuleRights.html#~funSetTableByRole">funSetTableByRole</a></li><li data-type='method'><a href="module-ModuleRights.html#~funSetTableByRole">funSetTableByRole</a></li></ul></li><li><a href="module-MultiSearchableSelect.html">MultiSearchableSelect</a></li><li></li><li><a href="module-NOC.html">NOC</a><ul class='methods'><li data-type='method'><a href="module-NOC.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-NOC.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-NOC.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-NOC.html#~getCookie">getCookie</a></li></ul></li><li></li><li></li><li></li><li><a href="module-OfficeOrderCard.html">OfficeOrderCard</a><ul class='methods'><li data-type='method'><a href="module-OfficeOrderCard.html#~OfficeOrderCard">OfficeOrderCard</a></li><li data-type='method'><a href="module-OfficeOrderCard.html#~OfficeOrderPage">OfficeOrderPage</a></li></ul></li><li><a href="module-OfficeOrderPreview.html">OfficeOrderPreview</a><ul class='methods'><li data-type='method'><a href="module-OfficeOrderPreview.html#~OfficeOrderPreview">OfficeOrderPreview</a></li><li data-type='method'><a href="module-OfficeOrderPreview.html#~base64ToBlob">base64ToBlob</a></li></ul></li><li><a href="module-OtpVerification.html">OtpVerification</a><ul class='methods'><li data-type='method'><a href="module-OtpVerification.html#~OtpVerification">OtpVerification</a></li><li data-type='method'><a href="module-OtpVerification.html#~addTrustedDevice">addTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~checkTrustedDevice">checkTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~clearOtpInputs">clearOtpInputs</a></li><li data-type='method'><a href="module-OtpVerification.html#~focusInput">focusInput</a></li><li data-type='method'><a href="module-OtpVerification.html#~forcePageRefresh">forcePageRefresh</a></li><li data-type='method'><a href="module-OtpVerification.html#~formatDate">formatDate</a></li><li data-type='method'><a href="module-OtpVerification.html#~formatTime">formatTime</a></li><li data-type='method'><a href="module-OtpVerification.html#~generateDeviceFingerprint">generateDeviceFingerprint</a></li><li data-type='method'><a href="module-OtpVerification.html#~getAuthHeaders">getAuthHeaders</a></li><li data-type='method'><a href="module-OtpVerification.html#~getDeviceInfo">getDeviceInfo</a></li><li data-type='method'><a href="module-OtpVerification.html#~getUsername">getUsername</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleKeyDown">handleKeyDown</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleOtpChange">handleOtpChange</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleOtpSubmit">handleOtpSubmit</a></li><li data-type='method'><a href="module-OtpVerification.html#~handlePaste">handlePaste</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleResendOtp">handleResendOtp</a></li><li data-type='method'><a href="module-OtpVerification.html#~registerCurrentTab">registerCurrentTab</a></li><li data-type='method'><a href="module-OtpVerification.html#~removeTrustedDevice">removeTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~skipOtpForTrustedDevice">skipOtpForTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~startOtpTimer">startOtpTimer</a></li></ul></li><li><a href="module-PageContainer.html">PageContainer</a><ul class='methods'><li data-type='method'><a href="module-PageContainer.html#~PageContainer">PageContainer</a></li></ul></li><li><a href="module-PurposeofVisit.html">PurposeofVisit</a></li><li><a href="module-QmsEsateApproval.html">QmsEsateApproval</a></li><li><a href="module-RemarksAndActions.html">RemarksAndActions</a><ul class='methods'><li data-type='method'><a href="module-RemarksAndActions.html#~RemarksAndActions">RemarksAndActions</a></li><li data-type='method'><a href="module-RemarksAndActions.html#~RemarksAndActions">RemarksAndActions</a></li></ul></li><li></li><li></li><li><a href="module-Router.html">Router</a><ul class='methods'><li data-type='method'><a href="module-Router.html#~DynamicComponent">DynamicComponent</a></li><li data-type='method'><a href="module-Router.html#~DynamicRouterProvider">DynamicRouterProvider</a></li><li data-type='method'><a href="module-Router.html#~RouteLoader">RouteLoader</a></li><li data-type='method'><a href="module-Router.html#~requireAuth">requireAuth</a></li></ul></li><li><a href="module-SaveandHold.html">SaveandHold</a><ul class='methods'><li data-type='method'><a href="module-SaveandHold.html#~GenericFileViewerModal">GenericFileViewerModal</a></li><li data-type='method'><a href="module-SaveandHold.html#~SaveandHold">SaveandHold</a></li><li data-type='method'><a href="module-SaveandHold.html#~calculateDuration">calculateDuration</a></li><li data-type='method'><a href="module-SaveandHold.html#~formatTimestamp">formatTimestamp</a></li><li data-type='method'><a href="module-SaveandHold.html#~getToColumnHtml">getToColumnHtml</a></li></ul></li><li><a href="module-Scrollbar.html">Scrollbar</a><ul class='methods'><li data-type='method'><a href="module-Scrollbar.html#~Scrollbar">Scrollbar</a></li></ul></li><li><a href="module-SearchableSelect.html">SearchableSelect</a></li><li><a href="module-Settings.html">Settings</a><ul class='methods'><li data-type='method'><a href="module-Settings.html#~Settings">Settings</a></li><li data-type='method'><a href="module-Settings.html#~decodeUserData">decodeUserData</a></li><li data-type='method'><a href="module-Settings.html#~getCookie">getCookie</a></li></ul></li><li><a href="module-Sidebar.html">Sidebar</a><ul class='methods'><li data-type='method'><a href="module-Sidebar.html#~Sidebar">Sidebar</a></li></ul></li><li><a href="module-SidebarItems.html">SidebarItems</a></li><li><a href="module-StateMaster.html">StateMaster</a></li><li><a href="module-TextEdit.html">TextEdit</a><ul class='methods'><li data-type='method'><a href="module-TextEdit.html#~TextEdit">TextEdit</a></li></ul></li><li><a href="module-Topbar;.html">Topbar;</a><ul class='methods'><li data-type='method'><a href="module-Topbar;.html#~Topbar">Topbar</a></li><li data-type='method'><a href="module-Topbar;.html#~getCookie">getCookie</a></li></ul></li><li><a href="module-UIComponents.html">UIComponents</a><ul class='methods'><li data-type='method'><a href="module-UIComponents.html#~DaysCell">DaysCell</a></li><li data-type='method'><a href="module-UIComponents.html#~OverdueBadge">OverdueBadge</a></li><li data-type='method'><a href="module-UIComponents.html#~PriorityIcon">PriorityIcon</a></li><li data-type='method'><a href="module-UIComponents.html#~ProfileAvatar">ProfileAvatar</a></li><li data-type='method'><a href="module-UIComponents.html#~ProgressBar">ProgressBar</a></li><li data-type='method'><a href="module-UIComponents.html#~SmartTooltip">SmartTooltip</a></li><li data-type='method'><a href="module-UIComponents.html#~getDaysAgo">getDaysAgo</a></li><li data-type='method'><a href="module-UIComponents.html#~getNumericDaysAgo">getNumericDaysAgo</a></li><li data-type='method'><a href="module-UIComponents.html#~getStatusColor">getStatusColor</a></li></ul></li><li><a href="module-components_Roadmap.html">components/Roadmap</a><ul class='methods'><li data-type='method'><a href="module-components_Roadmap.html#~Roadmap">Roadmap</a></li></ul></li><li><a href="module-src_components_UIShowcase.html">src/components/UIShowcase</a><ul class='methods'><li data-type='method'><a href="module-src_components_UIShowcase.html#~UIShowcase">UIShowcase</a></li></ul></li><li><a href="module-src_components_employeeEfile_employeeEfileData.html">src/components/employeeEfile/employeeEfileData</a></li><li></li><li><a href="module-src_components_ui.html">src/components/ui</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui.html#~AnimatedSlide">AnimatedSlide</a></li></ul></li><li></li><li></li><li><a href="module-src_components_ui_Alerts.html">src/components/ui/Alerts</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Alerts.html#~Alerts">Alerts</a></li></ul></li><li><a href="module-src_components_ui_Avatar.html">src/components/ui/Avatar</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Avatar.html#~Avatar">Avatar</a></li></ul></li><li><a href="module-src_components_ui_Badge.html">src/components/ui/Badge</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Badge.html#~Badge">Badge</a></li></ul></li><li><a href="module-src_components_ui_Button.html">src/components/ui/Button</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Button.html#~Button">Button</a></li><li data-type='method'><a href="module-src_components_ui_Button.html#~ButtonGroup">ButtonGroup</a></li><li data-type='method'><a href="module-src_components_ui_Button.html#~NavigationContainer">NavigationContainer</a></li></ul></li><li></li><li><a href="module-src_components_ui_Card.html">src/components/ui/Card</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Card.html#~Card">Card</a></li></ul></li><li><a href="module-src_components_ui_Checkbox.html">src/components/ui/Checkbox</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Checkbox.html#~Checkbox">Checkbox</a></li></ul></li><li><a href="module-src_components_ui_Checkboxes.html">src/components/ui/Checkboxes</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Checkboxes.html#~CommonCheckbox">CommonCheckbox</a></li></ul></li><li><a href="module-src_components_ui_DialogBox.html">src/components/ui/DialogBox</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_DialogBox.html#~DialogBox">DialogBox</a></li></ul></li><li><a href="module-src_components_ui_Input.html">src/components/ui/Input</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Input.html#~Input">Input</a></li></ul></li><li><a href="module-src_components_ui_Pagination.html">src/components/ui/Pagination</a></li><li><a href="module-src_components_ui_PriorityIcon.html">src/components/ui/PriorityIcon</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_PriorityIcon.html#~PriorityIcon">PriorityIcon</a></li></ul></li><li><a href="module-src_components_ui_TextArea.html">src/components/ui/TextArea</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_TextArea.html#~TextArea">TextArea</a></li></ul></li><li><a href="module-src_hooks_useUserMonitor.html">src/hooks/useUserMonitor</a></li><li><a href="module-src_pages_Inbox_Inbox.html">src/pages/Inbox/Inbox</a></li><li><a href="module-src_services_EnhancedDynamicDecryption.html">src/services/EnhancedDynamicDecryption</a><ul class='methods'><li data-type='method'><a href="module-src_services_EnhancedDynamicDecryption.html#~base64ToArrayBuffer">base64ToArrayBuffer</a></li><li data-type='method'><a href="module-src_services_EnhancedDynamicDecryption.html#~getAuthHeaders">getAuthHeaders</a></li></ul></li><li><a href="module-src_utils_decrypt.html">src/utils/decrypt</a><ul class='methods'><li data-type='method'><a href="module-src_utils_decrypt.html#~base64ToArrayBuffer">base64ToArrayBuffer</a></li></ul></li><li><a href="module-src_views_Menus_EFile.html">src/views/Menus/EFile</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DetailItem">DetailItem</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DetailItem">DetailItem</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DocumentStatus">DocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DocumentStatus">DocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~FileChip">FileChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~FileChip">FileChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~StatusChip">StatusChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~StatusChip">StatusChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~TableField">TableField</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~TableField">TableField</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getDocumentStatus">getDocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getDocumentStatus">getDocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInitials">getInitials</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInitials">getInitials</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInsuranceDisplay">getInsuranceDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInsuranceDisplay">getInsuranceDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getLTCDisplay">getLTCDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getLTCDisplay">getLTCDisplay</a></li></ul></li><li></li><li><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html">src/views/Menus/StaffAdditionalDetails/DependentDetails</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html#~DependentDetails">DependentDetails</a></li><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html#~useResponsive">useResponsive</a></li></ul></li><li><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html">src/views/Menus/StaffAdditionalDetails/ExperienceDetails</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html#~ExperienceDetails">ExperienceDetails</a></li><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html#~useResponsive">useResponsive</a></li></ul></li><li><a href="module-src_views_OfficeOrder_OfficeOrderTable.html">src/views/OfficeOrder/OfficeOrderTable</a><ul class='methods'><li data-type='method'><a href="module-src_views_OfficeOrder_OfficeOrderTable.html#~OfficeOrderTable">OfficeOrderTable</a></li></ul></li><li><a href="module-src_views_authentication_auth_encryption.html">src/views/authentication/auth/encryption</a><ul class='methods'><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.authenticateUser">authenticateUser</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.decryptGCM">decryptGCM</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.encryptECB">encryptECB</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getDecryptKeyFromCookies">getDecryptKeyFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getSessionIdFromCookies">getSessionIdFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getUserFromCookies">getUserFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.isUserAuthenticated">isUserAuthenticated</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.logoutUser">logoutUser</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~deleteCookie">deleteCookie</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~generate256BitKey">generate256BitKey</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~getAuthHeaders">getAuthHeaders</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~insertSessionData">insertSessionData</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~saveUserToCookies">saveUserToCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~setCookie">setCookie</a></li></ul></li><li><a href="module-useTracker.html">useTracker</a></li></ul><h3>Global</h3><ul><li><a href="global.html#API_STATIC_TOKEN">API_STATIC_TOKEN</a></li><li><a href="global.html#ActivityTab">ActivityTab</a></li><li><a href="global.html#CommonDataTable">CommonDataTable</a></li><li><a href="global.html#DateInput">DateInput</a></li><li><a href="global.html#DatePicker">DatePicker</a></li><li><a href="global.html#DatePickerField">DatePickerField</a></li><li><a href="global.html#DateRangePicker">DateRangePicker</a></li><li><a href="global.html#DocumentUpload">DocumentUpload</a></li><li><a href="global.html#DocumentsMain">DocumentsMain</a></li><li><a href="global.html#DocumentsTab">DocumentsTab</a></li><li><a href="global.html#DropZone">DropZone</a></li><li><a href="global.html#EmojiRating">EmojiRating</a></li><li><a href="global.html#FancyCircularLoader">FancyCircularLoader</a></li><li><a href="global.html#FeedbackTab">FeedbackTab</a></li><li><a href="global.html#FileUpload">FileUpload</a></li><li><a href="global.html#ImageUpload">ImageUpload</a></li><li><a href="global.html#InlineDateRangePicker">InlineDateRangePicker</a></li><li><a href="global.html#LoaderWrapper">LoaderWrapper</a></li><li><a href="global.html#Login2">Login2</a></li><li><a href="global.html#MenuListProps">MenuListProps</a></li><li><a href="global.html#MultiFileUpload">MultiFileUpload</a></li><li><a href="global.html#MultiSearchableSelect">MultiSearchableSelect</a></li><li><a href="global.html#MultiSelect">MultiSelect</a></li><li><a href="global.html#OverviewTab">OverviewTab</a></li><li><a href="global.html#PDF_ENDPOINT">PDF_ENDPOINT</a></li><li><a href="global.html#PRIORITY_TO_API_ID">PRIORITY_TO_API_ID</a></li><li><a href="global.html#Preview">Preview</a></li><li><a href="global.html#Profile">Profile</a></li><li><a href="global.html#Ring">Ring</a></li><li><a href="global.html#RingA">RingA</a></li><li><a href="global.html#RingB">RingB</a></li><li><a href="global.html#RingC">RingC</a></li><li><a href="global.html#RingD">RingD</a></li><li><a href="global.html#STATUS_TO_API_ID">STATUS_TO_API_ID</a></li><li><a href="global.html#Svg">Svg</a></li><li><a href="global.html#TASK_DETAIL_ENDPOINT">TASK_DETAIL_ENDPOINT</a></li><li><a href="global.html#TASK_SUMMARY_ENDPOINT">TASK_SUMMARY_ENDPOINT</a></li><li><a href="global.html#TaskCards">TaskCards</a></li><li><a href="global.html#Tooltip">Tooltip</a></li><li><a href="global.html#anchorOrigin">anchorOrigin</a></li><li><a href="global.html#base64ToBlob">base64ToBlob</a></li><li><a href="global.html#baseCardStyles">baseCardStyles</a></li><li><a href="global.html#customRoleColors">customRoleColors</a></li><li><a href="global.html#documents">documents</a></li><li><a href="global.html#emojiMap">emojiMap</a></li><li><a href="global.html#executeEncryptedApiCall">executeEncryptedApiCall</a></li><li><a href="global.html#fetchPDFDocument">fetchPDFDocument</a></li><li><a href="global.html#fetchTaskDetails">fetchTaskDetails</a></li><li><a href="global.html#fetchTaskSummary">fetchTaskSummary</a></li><li><a href="global.html#getAuthHeaders">getAuthHeaders</a></li><li><a href="global.html#getContentAnchorEl">getContentAnchorEl</a></li><li><a href="global.html#getEmployeeId">getEmployeeId</a></li><li><a href="global.html#getInitials">getInitials</a></li><li><a href="global.html#getSessionId">getSessionId</a></li><li><a href="global.html#handleChipDelete">handleChipDelete</a></li><li><a href="global.html#handleClearAll">handleClearAll</a></li><li><a href="global.html#mapApiTaskToTaskCard">mapApiTaskToTaskCard</a></li><li><a href="global.html#renderContent">renderContent</a></li><li><a href="global.html#renderSelectedCount">renderSelectedCount</a></li><li><a href="global.html#ringA">ringA</a></li><li><a href="global.html#ringB">ringB</a></li><li><a href="global.html#ringC">ringC</a></li><li><a href="global.html#ringD">ringD</a></li><li><a href="global.html#scrollbarStyles">scrollbarStyles</a></li><li><a href="global.html#selectedCount">selectedCount</a></li><li><a href="global.html#transformOrigin">transformOrigin</a></li><li><a href="global.html#useResponsive">useResponsive</a></li></ul>
+    
+</nav>
+
+<div id="main">
+    
+    <h1 class="page-title">components/ui/MultiSelectDropDown.js</h1>
+    
+
+    
+
+
+
+    
+    <section>
+        <article>
+            <pre class="prettyprint source linenums"><code>// export default MultiSelect; // Export component as default
+/**
+ *
+ * @file            MultiSelectDropDown.js
+ * @fileoverview    A fully reusable, MUI-styled multi-select dropdown component
+ *                  with search functionality, clear icon, and comma-separated
+ *                  selected values. Designed to be visually consistent with
+ *                  MUI TextField components.
+ * @purpose         Provides a flexible dropdown component that supports both
+ *                  single and multi-select modes with search filtering.
+ * @author          Susmitha
+ * @date            07-11-2025
+ *
+ *
+ *
+ * @component
+ * @example
+ * // Single select usage:
+ * &lt;MultiSelect
+ *   label="Choose a Category"
+ *   options={categories}
+ *   value={selectedCategory}
+ *   onChange={setSelectedCategory}
+ *   multiple={false}
+ * />
+ *
+ * @example
+ * // Multi-select usage:
+ * &lt;MultiSelect
+ *   label="Select Tags"
+ *   options={tags}
+ *   value={selectedTags}
+ *   onChange={setSelectedTags}
+ *   multiple={true}
+ *   showSearch={true}
+ * />
+ *
+ * @dependencies    React, MUI (Material-UI), PropTypes
+ * @requires        "@mui/material", "@mui/icons-material", "prop-types", "react"
+ */
+
+import React, { useState, useRef, useEffect } from "react"; // React core library and hooks
+import PropTypes from "prop-types"; // Runtime type checking for React props
+import {
+  TextField, // MUI text input component
+  Popper, // MUI popover positioning component
+  Paper, // MUI paper container for elevation
+  MenuItem, // MUI menu item component
+  InputAdornment, // MUI input adornment for icons
+  IconButton, // MUI icon button component
+  ClickAwayListener, // MUI listener for clicks outside component
+  ListItemText, // MUI text component for list items
+  Box, // MUI layout component
+} from "@mui/material"; // Material-UI component library
+import { ArrowDropDown } from "@mui/icons-material"; // Dropdown arrow icon
+import ClearIcon from "@mui/icons-material/Cancel"; // Clear/close icon
+
+/**
+ * MultiSelect Component
+ *
+ * @description A versatile dropdown component supporting single/multi-select with search
+ * @param {Object} props - Component properties
+ * @param {string} props.label - Label text for the dropdown
+ * @param {Array} props.options - Array of option objects {label, value}
+ * @param {Array|Object|null} props.value - Currently selected value(s)
+ * @param {Function} props.onChange - Callback when selection changes
+ * @param {boolean} [props.multiple=true] - Enable multi-select mode
+ * @param {boolean} [props.showSearch=true] - Enable search functionality
+ * @param {boolean} [props.showClear=true] - Show clear selection button
+ * @param {boolean} [props.disabled=false] - Disable the component
+ * @param {string} [props.error=""] - Error message to display
+ * @param {string} [props.helperText=""] - Helper text to display
+ * @param {Object} [props.sx={}] - Additional MUI sx styles
+ * @returns {JSX.Element} Rendered MultiSelect component
+ */
+const MultiSelect = ({
+  label, // Label text for the dropdown field
+  options = [], // Available options for selection
+  value = [], // Currently selected value(s)
+  onChange, // Callback function when selection changes
+  multiple = true, // Whether multiple selections are allowed
+  showSearch = true, // Whether to show search input
+  showClear = true, // Whether to show clear button
+  disabled = false, // Whether component is disabled
+  error = "", // Error message to display
+  helperText = "", // Helper text below input
+  sx = {}, // Additional custom styles
+}) => {
+  // State hooks for component functionality
+  const [anchorEl, setAnchorEl] = useState(null); // Anchor element for Popper positioning
+  const [open, setOpen] = useState(false); // Controls dropdown visibility
+  const [search, setSearch] = useState(""); // Search input value
+  const [filtered, setFiltered] = useState(options); // Filtered options based on search
+  const [isTyping, setIsTyping] = useState(false); // Track if user is actively typing/searching
+  const inputRef = useRef(null); // Reference to the input element for focus management
+
+  /**
+   * Effect hook to filter options based on search input
+   * @listens search, options, showSearch
+   */
+  useEffect(() => {
+    if (!showSearch) return; // Skip filtering if search is disabled
+    if (!search.trim()) {
+      // If search is empty, show all options
+      setFiltered(options);
+    } else {
+      // Filter options based on case-insensitive search
+      const lower = search.toLowerCase(); // Convert search to lowercase for comparison
+      setFiltered(
+        options.filter((opt) => opt.label.toLowerCase().includes(lower)) // Filter options containing search term
+      );
+    }
+  }, [search, options, showSearch]); // Re-run when search, options, or showSearch changes
+
+  /**
+   * Toggles dropdown visibility
+   * @param {Event} event - Click event object
+   */
+  const handleToggle = (event) => {
+    if (disabled) return; // Do nothing if component is disabled
+    setAnchorEl(event.currentTarget); // Set anchor element for Popper
+    setOpen((prev) => !prev); // Toggle open state
+    // Focus the internal input when opening with slight delay
+    setTimeout(() => {
+      if (inputRef.current) inputRef.current.focus(); // Focus input element
+    }, 0);
+  };
+
+  /**
+   * Handles item selection from dropdown
+   * @param {Object} option - Selected option object
+   */
+  const handleSelect = (option) => {
+    if (multiple) {
+      // Multi-select mode logic
+      const exists = value.some((val) => val.value === option.value); // Check if option is already selected
+      let newValues; // Variable for new selection values
+      if (exists) {
+        // Remove if already selected
+        newValues = value.filter((val) => val.value !== option.value);
+      } else {
+        // Add if not selected
+        newValues = [...value, option];
+      }
+      onChange(newValues); // Call onChange callback with new values
+      setSearch(""); // Clear search after selection
+      setIsTyping(false); // Reset typing state
+    } else {
+      // Single-select mode logic
+      onChange(option); // Call onChange with selected option
+      setOpen(false); // Close dropdown after selection
+      setSearch(""); // Clear search input
+      setIsTyping(false); // Reset typing state
+    }
+  };
+
+  /**
+   * Clears all selections (used by Clear icon)
+   * @param {Event} e - Click event object
+   */
+  const handleClearLastSelection = (e) => {
+    e.stopPropagation();
+
+    if (multiple &amp;&amp; value &amp;&amp; value.length > 0) {
+      const newValues = [...value];
+      newValues.pop(); // remove last selected item
+      onChange(newValues);
+    } else if (!multiple &amp;&amp; value) {
+      onChange(null);
+    }
+
+    setIsTyping(false);
+    if (inputRef.current) inputRef.current.focus();
+  };
+
+  /**
+   * Closes dropdown when clicking outside
+   * @param {Event} event - Click event object
+   */
+  const handleClickAway = (event) => {
+    if (anchorEl &amp;&amp; !anchorEl.contains(event.target)) {
+      // Check if click is outside the component
+      setOpen(false); // Close dropdown
+      // Clear search only if no selections exist and user wasn't typing
+      if (value &amp;&amp; value.length === 0 &amp;&amp; !isTyping) {
+        setSearch("");
+      }
+      setIsTyping(false); // Reset typing state on close
+    }
+  };
+
+  /**
+   * Gets comma-separated string of selected values
+   * @returns {string} Formatted selected values
+   */
+  const getSelectedText = () => {
+    if (!multiple &amp;&amp; value) {
+      // Single select mode
+      return value.label || ""; // Return label or empty string
+    }
+
+    if (multiple &amp;&amp; value &amp;&amp; value.length > 0) {
+      // Multi-select mode with selections
+      return value.map((item) => item.label).join(", "); // Join labels with commas
+    }
+
+    return ""; // Return empty string if no selections
+  };
+
+  /**
+   * Checks if an option is currently selected
+   * @param {Object} option - Option object to check
+   * @returns {boolean} True if option is selected
+   */
+  const isSelected = (option) => {
+    if (multiple) {
+      // Multi-select check
+      return value.some((val) => val.value === option.value);
+    }
+    // Single select check
+    return value &amp;&amp; value.value === option.value;
+  };
+
+  /**
+   * Gets the display value for the input field
+   * @returns {string} Value to display in input
+   */
+  const getDisplayValue = () => {
+    // When user is actively typing/searching, show search text
+    if (isTyping &amp;&amp; search) {
+      return search;
+    }
+
+    // When dropdown is open and user is searching, show search text
+    if (open &amp;&amp; showSearch &amp;&amp; search) {
+      return search;
+    }
+
+    // Otherwise show selected values
+    const selectedText = getSelectedText();
+
+    // Only show selected values if cursor is not in the middle of editing
+    if (document.activeElement === inputRef.current) {
+      // If input is focused and we have search text, show search text
+      if (search) {
+        return search;
+      }
+    }
+
+    return selectedText || "";
+  };
+
+  /**
+   * Handles input field click
+   * @param {Event} e - Click event object
+   */
+  const handleInputClick = (e) => {
+    handleToggle(e); // Toggle dropdown on input click
+  };
+
+  /**
+   * Handles input field value change
+   * @param {Event} e - Change event object
+   */
+  const handleInputChange = (e) => {
+    const newValue = e.target.value;
+    setSearch(newValue);
+    setIsTyping(true);
+
+    // If user starts typing, clear the displayed selected values
+    if (newValue &amp;&amp; !open) {
+      setOpen(true);
+    }
+
+    // Update filtered options immediately
+    if (!showSearch) return;
+    if (!newValue.trim()) {
+      setFiltered(options);
+    } else {
+      const lower = newValue.toLowerCase();
+      setFiltered(
+        options.filter((opt) => opt.label.toLowerCase().includes(lower))
+      );
+    }
+  };
+
+  /**
+   * Handles input field focus
+   * @param {Event} e - Focus event object
+   */
+  const handleInputFocus = (e) => {
+    // Always move cursor to end when focusing
+    e.target.setSelectionRange(e.target.value.length, e.target.value.length);
+
+    if (showSearch) {
+      // When focusing with selections, start a new search
+      if (getSelectedText() &amp;&amp; !search) {
+        setSearch("");
+        setIsTyping(true);
+      }
+    }
+  };
+
+  /**
+   * Handles input field blur
+   * @param {Event} e - Blur event object
+   */
+  const handleInputBlur = (e) => {
+    // Small delay to allow click events to process
+    setTimeout(() => {
+      // Only clear search if user wasn't actively typing
+      if (!isTyping &amp;&amp; !open) {
+        setSearch("");
+      }
+    }, 100);
+  };
+  /**
+   * Removes the last selected item
+   * @param {Event} e - Keyboard event object (optional)
+   */
+  const handleRemoveLastItem = (e) => {
+    if (e) e.preventDefault();
+
+    if (multiple &amp;&amp; value &amp;&amp; value.length > 0) {
+      const newValues = [...value];
+      newValues.pop(); // Remove last item
+      onChange(newValues);
+    } else if (!multiple &amp;&amp; value) {
+      onChange(null); // Clear single selection
+    }
+
+    // Focus input
+    if (inputRef.current) inputRef.current.focus();
+  };
+
+  /**
+   * Handles keyboard events for the input field
+   * @param {Event} e - Keyboard event object
+   */
+  const handleKeyDown = (e) => {
+    // Escape → close dropdown
+    if (e.key === "Escape") {
+      setOpen(false);
+      setIsTyping(false);
+      return;
+    }
+
+    // Enter → select first filtered option
+    if (e.key === "Enter" &amp;&amp; search.trim() &amp;&amp; filtered.length > 0) {
+      e.preventDefault();
+      handleSelect(filtered[0]);
+      return;
+    }
+
+    // ✅ Backspace → allow DEFAULT behavior (character by character)
+    if (e.key === "Backspace") {
+      setIsTyping(true);
+      return; // no preventDefault, no selected-value logic
+    }
+
+    // Tab → close dropdown
+    if (e.key === "Tab") {
+      setOpen(false);
+      setIsTyping(false);
+    }
+  };
+
+  return (
+    &lt;ClickAwayListener onClickAway={handleClickAway}>
+      {/* Wrapper div for full width */}
+      &lt;div style={{ width: "100%" }}>
+        {/* Main TextField acting as dropdown trigger */}
+        &lt;TextField
+          inputRef={inputRef} // Reference for focus management
+          fullWidth // Take full width of container
+          label={label} // Input label
+          value={getDisplayValue()} // Dynamic display value
+          onClick={handleInputClick} // Click handler
+          onChange={handleInputChange} // Change handler
+          onFocus={handleInputFocus} // Focus handler
+          onBlur={handleInputBlur} // Blur handler
+          onKeyDown={handleKeyDown} // Keyboard handler
+          disabled={disabled} // Disabled state
+          error={!!error} // Error state (boolean)
+          helperText={error || helperText} // Helper/error text
+          variant="outlined" // MUI outlined variant
+          InputProps={{
+            readOnly: !showSearch, // Read-only if search disabled
+            endAdornment: (
+              &lt;InputAdornment position="end" sx={{ mr: -1 }}>
+                {/* Clear button - conditionally rendered */}
+                {showClear &amp;&amp;
+                  ((multiple &amp;&amp; value &amp;&amp; value.length > 0) ||
+                    (!multiple &amp;&amp; value) ||
+                    (search &amp;&amp; search.length > 0)) &amp;&amp;
+                  !disabled &amp;&amp; (
+                    &lt;IconButton
+                      size="small" // Small button size
+                      onClick={handleClearLastSelection} // Clear all selections handler
+                      edge="end" // Position at end
+                      sx={{ mr: 0.5 }} // Right margin
+                      title="Clear all selections" // Tooltip
+                    >
+                      &lt;ClearIcon fontSize="small" /> {/* Clear icon */}
+                    &lt;/IconButton>
+                  )}
+                {/* Dropdown toggle button */}
+                &lt;IconButton
+                  size="small" // Small button size
+                  onClick={handleToggle} // Toggle handler
+                  edge="end" // Position at end
+                  sx={{ ml: 0.25 }} // Left margin
+                >
+                  &lt;ArrowDropDown
+                    sx={{
+                      transform: open ? "rotate(180deg)" : "rotate(0deg)", // Rotate arrow when open
+                      transition: "transform 0.2s ease", // Smooth rotation
+                      color: "text.secondary", // Icon color
+                    }}
+                  />
+                &lt;/IconButton>
+              &lt;/InputAdornment>
+            ),
+          }}
+          // Custom styles for TextField
+          sx={{
+            "&amp; .MuiOutlinedInput-root": {
+              height: "auto", // Auto height
+              minHeight: "52px", // Minimum height
+              borderRadius: "8px", // Rounded corners
+              alignItems: "center", // Center align items
+              "&amp;:hover .MuiOutlinedInput-notchedOutline": {
+                borderColor: "#1976d2", // Hover border color
+              },
+              "&amp;.Mui-focused .MuiOutlinedInput-notchedOutline": {
+                borderColor: "#1976d2", // Focus border color
+                borderWidth: "2px", // Thicker border on focus
+              },
+            },
+            "&amp; .MuiOutlinedInput-input": {
+              padding: "10px 14px", // Input padding
+              cursor: showSearch ? "text" : "default", // Cursor type based on search
+              textOverflow: "ellipsis", // Ellipsis for overflow
+              whiteSpace: "nowrap", // No text wrapping
+              overflow: "hidden", // Hide overflow
+            },
+            "&amp; .MuiInputLabel-root": {
+              fontSize: "14px", // Label font size
+            },
+            "&amp; .MuiInputBase-input::placeholder": {
+              color: "text.secondary", // Placeholder color
+              opacity: 0.7, // Slightly transparent
+            },
+            ...sx, // Spread additional custom styles
+          }}
+          InputLabelProps={{
+            shrink: Boolean(
+              search || // user typing
+                (multiple &amp;&amp; value?.length) || // multi select has value
+                (!multiple &amp;&amp; value) // single select has value
+            ),
+          }}
+        />
+
+        {/* Dropdown menu using Popper for positioning */}
+        &lt;Popper
+          open={open} // Control visibility
+          anchorEl={anchorEl} // Anchor element for positioning
+          placement="bottom-start" // Position below and align left
+          style={{ zIndex: 1300, width: anchorEl?.offsetWidth || "100%" }} // High z-index and width matching anchor
+        >
+          {/* Paper container for dropdown menu */}
+          &lt;Paper
+            elevation={4} // Shadow elevation
+            sx={{
+              mt: 0.5, // Margin top
+              borderRadius: "8px", // Rounded corners
+              maxHeight: 250, // Maximum height
+              overflowY: "auto", // Vertical scroll
+              minWidth: 200, // Minimum width
+            }}
+          >
+            {/* Conditional rendering based on filtered options */}
+            {filtered.length > 0 ? (
+              // Map filtered options to MenuItems
+              filtered.map((option) => {
+                const selected = isSelected(option); // Check if option is selected
+                return (
+                  &lt;MenuItem
+                    key={option.value} // Unique key for React
+                    selected={selected} // Selected state
+                    onClick={() => handleSelect(option)} // Click handler
+                    sx={{
+                      fontSize: "15px", // Font size
+                      py: 1, // Vertical padding
+                      backgroundColor: selected ? "action.selected" : "inherit", // Background if selected
+                      position: "relative", // Relative positioning for checkmark
+                      "&amp;::before": selected
+                        ? {
+                            content: '"✓"', // Checkmark for selected items
+                            position: "absolute", // Absolute positioning
+                            left: "12px", // Left position
+                            color: "primary.main", // Primary color
+                            fontWeight: "bold", // Bold checkmark
+                          }
+                        : {},
+                    }}
+                  >
+                    &lt;ListItemText
+                      primary={option.label} // Option label text
+                      sx={{
+                        ml: selected ? "24px" : "0px", // Left margin for checkmark space
+                        color: selected ? "primary.main" : "inherit", // Color if selected
+                        fontWeight: selected ? 600 : 400, // Font weight if selected
+                      }}
+                    />
+                  &lt;/MenuItem>
+                );
+              })
+            ) : (
+              // Show message when no options found
+              &lt;MenuItem
+                disabled // Disabled state
+                sx={{ fontSize: "14px", color: "text.disabled" }} // Styling
+              >
+                No options found {/* No results message */}
+              &lt;/MenuItem>
+            )}
+          &lt;/Paper>
+        &lt;/Popper>
+      &lt;/div>
+    &lt;/ClickAwayListener>
+  );
+};
+
+/**
+ * PropType validation for MultiSelect component
+ * @type {Object}
+ */
+MultiSelect.propTypes = {
+  /** Required label for the dropdown */
+  label: PropTypes.string.isRequired,
+  /** Required array of options with label and value */
+  options: PropTypes.arrayOf(
+    PropTypes.shape({
+      label: PropTypes.string.isRequired,
+      value: PropTypes.any.isRequired,
+    })
+  ).isRequired,
+  /** Current selected value(s) - can be array, object, or null */
+  value: PropTypes.oneOfType([
+    PropTypes.arrayOf(
+      PropTypes.shape({
+        label: PropTypes.string.isRequired,
+        value: PropTypes.any.isRequired,
+      })
+    ),
+    PropTypes.shape({
+      label: PropTypes.string.isRequired,
+      value: PropTypes.any.isRequired,
+    }),
+    PropTypes.oneOf([null]),
+  ]),
+  /** Required callback function when selection changes */
+  onChange: PropTypes.func.isRequired,
+  /** Enable multi-select mode */
+  multiple: PropTypes.bool,
+  /** Enable search functionality */
+  showSearch: PropTypes.bool,
+  /** Show clear selection button */
+  showClear: PropTypes.bool,
+  /** Disable the component */
+  disabled: PropTypes.bool,
+  /** Error message to display */
+  error: PropTypes.string,
+  /** Helper text to display */
+  helperText: PropTypes.string,
+  /** Additional MUI sx styles */
+  sx: PropTypes.object,
+};
+
+/**
+ * Default property values for MultiSelect component
+ * @type {Object}
+ */
+MultiSelect.defaultProps = {
+  value: [], // Default to empty array
+  multiple: true, // Default to multi-select mode
+  showSearch: true, // Default to show search
+  showClear: true, // Default to show clear button
+  disabled: false, // Default to enabled
+};
+
+export default MultiSelect; // Export component as default
+</code></pre>
+        </article>
+    </section>
+
+
+
+
+    
+    
+</div>
+
+<br class="clear">
+
+<footer>
+    Documentation generated by <a href="https://github.com/jsdoc3/jsdoc">JSDoc 4.0.4</a> on Wed Jan 28 2026 15:00:40 GMT+0530 (India Standard Time) using the <a href="https://github.com/clenemt/docdash">docdash</a> theme.
+</footer>
+
+<script>prettyPrint();</script>
+<script src="scripts/polyfill.js"></script>
+<script src="scripts/linenumber.js"></script>
+
+
+
+</body>
+</html>

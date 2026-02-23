@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="utf-8">
+    <title>routes/Router.js - Documentation</title>
+    
+    
+    <script src="scripts/prettify/prettify.js"></script>
+    <script src="scripts/prettify/lang-css.js"></script>
+    <!--[if lt IE 9]>
+      <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+    <link type="text/css" rel="stylesheet" href="styles/prettify.css">
+    <link type="text/css" rel="stylesheet" href="styles/jsdoc.css">
+    <script src="scripts/nav.js" defer></script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<input type="checkbox" id="nav-trigger" class="nav-trigger" />
+<label for="nav-trigger" class="navicon-button x">
+  <div class="navicon"></div>
+</label>
+
+<label for="nav-trigger" class="overlay"></label>
+
+<nav >
+    
+    
+    <h2><a href="index.html">Home</a></h2><h3>Modules</h3><ul><li><a href="module-AdditionalDetails.html">AdditionalDetails</a><ul class='methods'><li data-type='method'><a href="module-AdditionalDetails.html#~AdditionalDetails">AdditionalDetails</a></li><li data-type='method'><a href="module-AdditionalDetails.html#~GenericFileViewerModal">GenericFileViewerModal</a></li></ul></li><li><a href="module-ApprovalForm.html">ApprovalForm</a><ul class='methods'><li data-type='method'><a href="module-ApprovalForm.html#~ApprovalForm">ApprovalForm</a></li><li data-type='method'><a href="module-ApprovalForm.html#~GenericFileViewerModal">GenericFileViewerModal</a></li></ul></li><li><a href="module-ApproverSection.html">ApproverSection</a><ul class='methods'><li data-type='method'><a href="module-ApproverSection.html#~ApproverSection">ApproverSection</a></li><li data-type='method'><a href="module-ApproverSection.html#~ApproverSection">ApproverSection</a></li></ul></li><li></li><li><a href="module-AuthLogin.html">AuthLogin</a><ul class='methods'><li data-type='method'><a href="module-AuthLogin.html#~AuthLogin">AuthLogin</a></li><li data-type='method'><a href="module-AuthLogin.html#~cleanupSession">cleanupSession</a></li><li data-type='method'><a href="module-AuthLogin.html#~performAggressiveCleanup">performAggressiveCleanup</a></li></ul></li><li><a href="module-BlankLayout.html">BlankLayout</a><ul class='methods'><li data-type='method'><a href="module-BlankLayout.html#~BlankLayout">BlankLayout</a></li></ul></li><li><a href="module-CertificateDetails.html">CertificateDetails</a></li><li></li><li><a href="module-CityMaster.html">CityMaster</a></li><li><a href="module-CommentsHistory.html">CommentsHistory</a><ul class='methods'><li data-type='method'><a href="module-CommentsHistory.html#~CommentsHistory">CommentsHistory</a></li></ul></li><li><a href="module-CountryMaster.html">CountryMaster</a></li><li><a href="module-CustomTextField.html">CustomTextField</a></li><li><a href="module-Dashboard.html">Dashboard</a><ul class='methods'><li data-type='method'><a href="module-Dashboard.html#~Dashboard">Dashboard</a></li></ul></li><li><a href="module-DateWithNextDayConstraint.html">DateWithNextDayConstraint</a></li><li><a href="module-DependentSectionCard.html">DependentSectionCard</a><ul class='methods'><li data-type='method'><a href="module-DependentSectionCard.html#~DependentSectionCard">DependentSectionCard</a></li><li data-type='method'><a href="module-DependentSectionCard.html#~DependentSectionCard">DependentSectionCard</a></li></ul></li><li></li><li><a href="module-DocumentGrid.html">DocumentGrid</a><ul class='methods'><li data-type='method'><a href="module-DocumentGrid.html#~DocumentGrid">DocumentGrid</a></li><li data-type='method'><a href="module-DocumentGrid.html#~UploadAction">UploadAction</a></li><li data-type='method'><a href="module-DocumentGrid.html#~getEmpIdFromCookies">getEmpIdFromCookies</a></li><li data-type='method'><a href="module-DocumentGrid.html#~getFiles">getFiles</a></li><li data-type='method'><a href="module-DocumentGrid.html#~sortDocuments">sortDocuments</a></li><li data-type='method'><a href="module-DocumentGrid.html#~validate">validate</a></li><li data-type='method'><a href="module-DocumentGrid.html#~validateFile">validateFile</a></li></ul></li><li></li><li><a href="module-DocumentsDetails.html">DocumentsDetails</a><ul class='methods'><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li></ul></li><li></li><li></li><li><a href="module-EmployeeEfileDataHandlers.html">EmployeeEfileDataHandlers</a><ul class='methods'><li data-type='method'><a href="module-EmployeeEfileDataHandlers.html#~EmployeeEfile">EmployeeEfile</a></li><li data-type='method'><a href="module-EmployeeEfileDataHandlers.html#~EmployeeEfile">EmployeeEfile</a></li></ul></li><li></li><li><a href="module-EmployeeEfilePopup.html">EmployeeEfilePopup</a><ul class='methods'><li data-type='method'><a href="module-EmployeeEfilePopup.html#~EmployeeEfilePopup">EmployeeEfilePopup</a></li></ul></li><li><a href="module-EmployeeVisitForm.html">EmployeeVisitForm</a><ul class='methods'><li data-type='method'><a href="module-EmployeeVisitForm.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~GenericFileViewerModal">GenericFileViewerModal</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~calculateDuration">calculateDuration</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~formatTimestamp">formatTimestamp</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~getToColumnHtml">getToColumnHtml</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~stripNonEnglish">stripNonEnglish</a></li></ul></li><li><a href="module-Error.html">Error</a><ul class='methods'><li data-type='method'><a href="module-Error.html#~Error">Error</a></li></ul></li><li><a href="module-Footer.html">Footer</a><ul class='methods'><li data-type='method'><a href="module-Footer.html#~Footer">Footer</a></li></ul></li><li><a href="module-FullLayout.html">FullLayout</a><ul class='methods'><li data-type='method'><a href="module-FullLayout.html#~FullLayout">FullLayout</a></li></ul></li><li><a href="module-GenericTableGrid.html">GenericTableGrid</a><ul class='methods'><li data-type='method'><a href="module-GenericTableGrid.html#~GenericTableGrid">GenericTableGrid</a></li></ul></li><li><a href="module-Header.html">Header</a><ul class='methods'><li data-type='method'><a href="module-Header.html#~Header">Header</a></li></ul></li><li><a href="module-HeaderData.html">HeaderData</a></li><li><a href="module-HeaderSection.html">HeaderSection</a></li><li></li><li><a href="module-Icons.html">Icons</a><ul class='methods'><li data-type='method'><a href="module-Icons.html#~Icons">Icons</a></li></ul></li><li><a href="module-LivePreviewDropdown.html">LivePreviewDropdown</a></li><li><a href="module-Logo.html">Logo</a><ul class='methods'><li data-type='method'><a href="module-Logo.html#~Logo">Logo</a></li></ul></li><li><a href="module-ModuleRights.html">ModuleRights</a><ul class='methods'><li data-type='method'><a href="module-ModuleRights.html#~callSaveAndUpdateAPI">callSaveAndUpdateAPI</a></li><li data-type='method'><a href="module-ModuleRights.html#~fetchMenus">fetchMenus</a></li><li data-type='method'><a href="module-ModuleRights.html#~fetchRoles">fetchRoles</a></li><li data-type='method'><a href="module-ModuleRights.html#~funSetTableByRole">funSetTableByRole</a></li><li data-type='method'><a href="module-ModuleRights.html#~funSetTableByRole">funSetTableByRole</a></li></ul></li><li><a href="module-MultiSearchableSelect.html">MultiSearchableSelect</a></li><li></li><li><a href="module-NOC.html">NOC</a><ul class='methods'><li data-type='method'><a href="module-NOC.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-NOC.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-NOC.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-NOC.html#~getCookie">getCookie</a></li></ul></li><li></li><li></li><li></li><li><a href="module-OfficeOrderCard.html">OfficeOrderCard</a><ul class='methods'><li data-type='method'><a href="module-OfficeOrderCard.html#~OfficeOrderCard">OfficeOrderCard</a></li><li data-type='method'><a href="module-OfficeOrderCard.html#~OfficeOrderPage">OfficeOrderPage</a></li></ul></li><li><a href="module-OfficeOrderPreview.html">OfficeOrderPreview</a><ul class='methods'><li data-type='method'><a href="module-OfficeOrderPreview.html#~OfficeOrderPreview">OfficeOrderPreview</a></li><li data-type='method'><a href="module-OfficeOrderPreview.html#~base64ToBlob">base64ToBlob</a></li></ul></li><li><a href="module-OtpVerification.html">OtpVerification</a><ul class='methods'><li data-type='method'><a href="module-OtpVerification.html#~OtpVerification">OtpVerification</a></li><li data-type='method'><a href="module-OtpVerification.html#~addTrustedDevice">addTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~checkTrustedDevice">checkTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~clearOtpInputs">clearOtpInputs</a></li><li data-type='method'><a href="module-OtpVerification.html#~focusInput">focusInput</a></li><li data-type='method'><a href="module-OtpVerification.html#~forcePageRefresh">forcePageRefresh</a></li><li data-type='method'><a href="module-OtpVerification.html#~formatDate">formatDate</a></li><li data-type='method'><a href="module-OtpVerification.html#~formatTime">formatTime</a></li><li data-type='method'><a href="module-OtpVerification.html#~generateDeviceFingerprint">generateDeviceFingerprint</a></li><li data-type='method'><a href="module-OtpVerification.html#~getAuthHeaders">getAuthHeaders</a></li><li data-type='method'><a href="module-OtpVerification.html#~getDeviceInfo">getDeviceInfo</a></li><li data-type='method'><a href="module-OtpVerification.html#~getUsername">getUsername</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleKeyDown">handleKeyDown</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleOtpChange">handleOtpChange</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleOtpSubmit">handleOtpSubmit</a></li><li data-type='method'><a href="module-OtpVerification.html#~handlePaste">handlePaste</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleResendOtp">handleResendOtp</a></li><li data-type='method'><a href="module-OtpVerification.html#~registerCurrentTab">registerCurrentTab</a></li><li data-type='method'><a href="module-OtpVerification.html#~removeTrustedDevice">removeTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~skipOtpForTrustedDevice">skipOtpForTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~startOtpTimer">startOtpTimer</a></li></ul></li><li><a href="module-PageContainer.html">PageContainer</a><ul class='methods'><li data-type='method'><a href="module-PageContainer.html#~PageContainer">PageContainer</a></li></ul></li><li><a href="module-PurposeofVisit.html">PurposeofVisit</a></li><li><a href="module-QmsEsateApproval.html">QmsEsateApproval</a></li><li><a href="module-RemarksAndActions.html">RemarksAndActions</a><ul class='methods'><li data-type='method'><a href="module-RemarksAndActions.html#~RemarksAndActions">RemarksAndActions</a></li><li data-type='method'><a href="module-RemarksAndActions.html#~RemarksAndActions">RemarksAndActions</a></li></ul></li><li></li><li></li><li><a href="module-Router.html">Router</a><ul class='methods'><li data-type='method'><a href="module-Router.html#~DynamicComponent">DynamicComponent</a></li><li data-type='method'><a href="module-Router.html#~DynamicRouterProvider">DynamicRouterProvider</a></li><li data-type='method'><a href="module-Router.html#~RouteLoader">RouteLoader</a></li><li data-type='method'><a href="module-Router.html#~requireAuth">requireAuth</a></li></ul></li><li><a href="module-SaveandHold.html">SaveandHold</a><ul class='methods'><li data-type='method'><a href="module-SaveandHold.html#~GenericFileViewerModal">GenericFileViewerModal</a></li><li data-type='method'><a href="module-SaveandHold.html#~SaveandHold">SaveandHold</a></li><li data-type='method'><a href="module-SaveandHold.html#~calculateDuration">calculateDuration</a></li><li data-type='method'><a href="module-SaveandHold.html#~formatTimestamp">formatTimestamp</a></li><li data-type='method'><a href="module-SaveandHold.html#~getToColumnHtml">getToColumnHtml</a></li></ul></li><li><a href="module-Scrollbar.html">Scrollbar</a><ul class='methods'><li data-type='method'><a href="module-Scrollbar.html#~Scrollbar">Scrollbar</a></li></ul></li><li><a href="module-SearchableSelect.html">SearchableSelect</a></li><li><a href="module-Settings.html">Settings</a><ul class='methods'><li data-type='method'><a href="module-Settings.html#~Settings">Settings</a></li><li data-type='method'><a href="module-Settings.html#~decodeUserData">decodeUserData</a></li><li data-type='method'><a href="module-Settings.html#~getCookie">getCookie</a></li></ul></li><li><a href="module-Sidebar.html">Sidebar</a><ul class='methods'><li data-type='method'><a href="module-Sidebar.html#~Sidebar">Sidebar</a></li></ul></li><li><a href="module-SidebarItems.html">SidebarItems</a></li><li><a href="module-StateMaster.html">StateMaster</a></li><li><a href="module-TextEdit.html">TextEdit</a><ul class='methods'><li data-type='method'><a href="module-TextEdit.html#~TextEdit">TextEdit</a></li></ul></li><li><a href="module-Topbar;.html">Topbar;</a><ul class='methods'><li data-type='method'><a href="module-Topbar;.html#~Topbar">Topbar</a></li><li data-type='method'><a href="module-Topbar;.html#~getCookie">getCookie</a></li></ul></li><li><a href="module-UIComponents.html">UIComponents</a><ul class='methods'><li data-type='method'><a href="module-UIComponents.html#~DaysCell">DaysCell</a></li><li data-type='method'><a href="module-UIComponents.html#~OverdueBadge">OverdueBadge</a></li><li data-type='method'><a href="module-UIComponents.html#~PriorityIcon">PriorityIcon</a></li><li data-type='method'><a href="module-UIComponents.html#~ProfileAvatar">ProfileAvatar</a></li><li data-type='method'><a href="module-UIComponents.html#~ProgressBar">ProgressBar</a></li><li data-type='method'><a href="module-UIComponents.html#~SmartTooltip">SmartTooltip</a></li><li data-type='method'><a href="module-UIComponents.html#~getDaysAgo">getDaysAgo</a></li><li data-type='method'><a href="module-UIComponents.html#~getNumericDaysAgo">getNumericDaysAgo</a></li><li data-type='method'><a href="module-UIComponents.html#~getStatusColor">getStatusColor</a></li></ul></li><li><a href="module-components_Roadmap.html">components/Roadmap</a><ul class='methods'><li data-type='method'><a href="module-components_Roadmap.html#~Roadmap">Roadmap</a></li></ul></li><li><a href="module-src_components_UIShowcase.html">src/components/UIShowcase</a><ul class='methods'><li data-type='method'><a href="module-src_components_UIShowcase.html#~UIShowcase">UIShowcase</a></li></ul></li><li><a href="module-src_components_employeeEfile_employeeEfileData.html">src/components/employeeEfile/employeeEfileData</a></li><li></li><li><a href="module-src_components_ui.html">src/components/ui</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui.html#~AnimatedSlide">AnimatedSlide</a></li></ul></li><li></li><li></li><li><a href="module-src_components_ui_Alerts.html">src/components/ui/Alerts</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Alerts.html#~Alerts">Alerts</a></li></ul></li><li><a href="module-src_components_ui_Avatar.html">src/components/ui/Avatar</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Avatar.html#~Avatar">Avatar</a></li></ul></li><li><a href="module-src_components_ui_Badge.html">src/components/ui/Badge</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Badge.html#~Badge">Badge</a></li></ul></li><li><a href="module-src_components_ui_Button.html">src/components/ui/Button</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Button.html#~Button">Button</a></li><li data-type='method'><a href="module-src_components_ui_Button.html#~ButtonGroup">ButtonGroup</a></li><li data-type='method'><a href="module-src_components_ui_Button.html#~NavigationContainer">NavigationContainer</a></li></ul></li><li></li><li><a href="module-src_components_ui_Card.html">src/components/ui/Card</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Card.html#~Card">Card</a></li></ul></li><li><a href="module-src_components_ui_Checkbox.html">src/components/ui/Checkbox</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Checkbox.html#~Checkbox">Checkbox</a></li></ul></li><li><a href="module-src_components_ui_Checkboxes.html">src/components/ui/Checkboxes</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Checkboxes.html#~CommonCheckbox">CommonCheckbox</a></li></ul></li><li><a href="module-src_components_ui_DialogBox.html">src/components/ui/DialogBox</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_DialogBox.html#~DialogBox">DialogBox</a></li></ul></li><li><a href="module-src_components_ui_Input.html">src/components/ui/Input</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Input.html#~Input">Input</a></li></ul></li><li><a href="module-src_components_ui_Pagination.html">src/components/ui/Pagination</a></li><li><a href="module-src_components_ui_PriorityIcon.html">src/components/ui/PriorityIcon</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_PriorityIcon.html#~PriorityIcon">PriorityIcon</a></li></ul></li><li><a href="module-src_components_ui_TextArea.html">src/components/ui/TextArea</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_TextArea.html#~TextArea">TextArea</a></li></ul></li><li><a href="module-src_hooks_useUserMonitor.html">src/hooks/useUserMonitor</a></li><li><a href="module-src_pages_Inbox_Inbox.html">src/pages/Inbox/Inbox</a></li><li><a href="module-src_services_EnhancedDynamicDecryption.html">src/services/EnhancedDynamicDecryption</a><ul class='methods'><li data-type='method'><a href="module-src_services_EnhancedDynamicDecryption.html#~base64ToArrayBuffer">base64ToArrayBuffer</a></li><li data-type='method'><a href="module-src_services_EnhancedDynamicDecryption.html#~getAuthHeaders">getAuthHeaders</a></li></ul></li><li><a href="module-src_utils_decrypt.html">src/utils/decrypt</a><ul class='methods'><li data-type='method'><a href="module-src_utils_decrypt.html#~base64ToArrayBuffer">base64ToArrayBuffer</a></li></ul></li><li><a href="module-src_views_Menus_EFile.html">src/views/Menus/EFile</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DetailItem">DetailItem</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DetailItem">DetailItem</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DocumentStatus">DocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DocumentStatus">DocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~FileChip">FileChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~FileChip">FileChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~StatusChip">StatusChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~StatusChip">StatusChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~TableField">TableField</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~TableField">TableField</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getDocumentStatus">getDocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getDocumentStatus">getDocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInitials">getInitials</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInitials">getInitials</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInsuranceDisplay">getInsuranceDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInsuranceDisplay">getInsuranceDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getLTCDisplay">getLTCDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getLTCDisplay">getLTCDisplay</a></li></ul></li><li></li><li><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html">src/views/Menus/StaffAdditionalDetails/DependentDetails</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html#~DependentDetails">DependentDetails</a></li><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html#~useResponsive">useResponsive</a></li></ul></li><li><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html">src/views/Menus/StaffAdditionalDetails/ExperienceDetails</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html#~ExperienceDetails">ExperienceDetails</a></li><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html#~useResponsive">useResponsive</a></li></ul></li><li><a href="module-src_views_OfficeOrder_OfficeOrderTable.html">src/views/OfficeOrder/OfficeOrderTable</a><ul class='methods'><li data-type='method'><a href="module-src_views_OfficeOrder_OfficeOrderTable.html#~OfficeOrderTable">OfficeOrderTable</a></li></ul></li><li><a href="module-src_views_authentication_auth_encryption.html">src/views/authentication/auth/encryption</a><ul class='methods'><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.authenticateUser">authenticateUser</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.decryptGCM">decryptGCM</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.encryptECB">encryptECB</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getDecryptKeyFromCookies">getDecryptKeyFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getSessionIdFromCookies">getSessionIdFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getUserFromCookies">getUserFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.isUserAuthenticated">isUserAuthenticated</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.logoutUser">logoutUser</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~deleteCookie">deleteCookie</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~generate256BitKey">generate256BitKey</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~getAuthHeaders">getAuthHeaders</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~insertSessionData">insertSessionData</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~saveUserToCookies">saveUserToCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~setCookie">setCookie</a></li></ul></li><li><a href="module-useTracker.html">useTracker</a></li></ul><h3>Global</h3><ul><li><a href="global.html#API_STATIC_TOKEN">API_STATIC_TOKEN</a></li><li><a href="global.html#ActivityTab">ActivityTab</a></li><li><a href="global.html#CommonDataTable">CommonDataTable</a></li><li><a href="global.html#DateInput">DateInput</a></li><li><a href="global.html#DatePicker">DatePicker</a></li><li><a href="global.html#DatePickerField">DatePickerField</a></li><li><a href="global.html#DateRangePicker">DateRangePicker</a></li><li><a href="global.html#DocumentUpload">DocumentUpload</a></li><li><a href="global.html#DocumentsMain">DocumentsMain</a></li><li><a href="global.html#DocumentsTab">DocumentsTab</a></li><li><a href="global.html#DropZone">DropZone</a></li><li><a href="global.html#EmojiRating">EmojiRating</a></li><li><a href="global.html#FancyCircularLoader">FancyCircularLoader</a></li><li><a href="global.html#FeedbackTab">FeedbackTab</a></li><li><a href="global.html#FileUpload">FileUpload</a></li><li><a href="global.html#ImageUpload">ImageUpload</a></li><li><a href="global.html#InlineDateRangePicker">InlineDateRangePicker</a></li><li><a href="global.html#LoaderWrapper">LoaderWrapper</a></li><li><a href="global.html#Login2">Login2</a></li><li><a href="global.html#MenuListProps">MenuListProps</a></li><li><a href="global.html#MultiFileUpload">MultiFileUpload</a></li><li><a href="global.html#MultiSearchableSelect">MultiSearchableSelect</a></li><li><a href="global.html#MultiSelect">MultiSelect</a></li><li><a href="global.html#OverviewTab">OverviewTab</a></li><li><a href="global.html#PDF_ENDPOINT">PDF_ENDPOINT</a></li><li><a href="global.html#PRIORITY_TO_API_ID">PRIORITY_TO_API_ID</a></li><li><a href="global.html#Preview">Preview</a></li><li><a href="global.html#Profile">Profile</a></li><li><a href="global.html#Ring">Ring</a></li><li><a href="global.html#RingA">RingA</a></li><li><a href="global.html#RingB">RingB</a></li><li><a href="global.html#RingC">RingC</a></li><li><a href="global.html#RingD">RingD</a></li><li><a href="global.html#STATUS_TO_API_ID">STATUS_TO_API_ID</a></li><li><a href="global.html#Svg">Svg</a></li><li><a href="global.html#TASK_DETAIL_ENDPOINT">TASK_DETAIL_ENDPOINT</a></li><li><a href="global.html#TASK_SUMMARY_ENDPOINT">TASK_SUMMARY_ENDPOINT</a></li><li><a href="global.html#TaskCards">TaskCards</a></li><li><a href="global.html#Tooltip">Tooltip</a></li><li><a href="global.html#anchorOrigin">anchorOrigin</a></li><li><a href="global.html#base64ToBlob">base64ToBlob</a></li><li><a href="global.html#baseCardStyles">baseCardStyles</a></li><li><a href="global.html#customRoleColors">customRoleColors</a></li><li><a href="global.html#documents">documents</a></li><li><a href="global.html#emojiMap">emojiMap</a></li><li><a href="global.html#executeEncryptedApiCall">executeEncryptedApiCall</a></li><li><a href="global.html#fetchPDFDocument">fetchPDFDocument</a></li><li><a href="global.html#fetchTaskDetails">fetchTaskDetails</a></li><li><a href="global.html#fetchTaskSummary">fetchTaskSummary</a></li><li><a href="global.html#getAuthHeaders">getAuthHeaders</a></li><li><a href="global.html#getContentAnchorEl">getContentAnchorEl</a></li><li><a href="global.html#getEmployeeId">getEmployeeId</a></li><li><a href="global.html#getInitials">getInitials</a></li><li><a href="global.html#getSessionId">getSessionId</a></li><li><a href="global.html#handleChipDelete">handleChipDelete</a></li><li><a href="global.html#handleClearAll">handleClearAll</a></li><li><a href="global.html#mapApiTaskToTaskCard">mapApiTaskToTaskCard</a></li><li><a href="global.html#renderContent">renderContent</a></li><li><a href="global.html#renderSelectedCount">renderSelectedCount</a></li><li><a href="global.html#ringA">ringA</a></li><li><a href="global.html#ringB">ringB</a></li><li><a href="global.html#ringC">ringC</a></li><li><a href="global.html#ringD">ringD</a></li><li><a href="global.html#scrollbarStyles">scrollbarStyles</a></li><li><a href="global.html#selectedCount">selectedCount</a></li><li><a href="global.html#transformOrigin">transformOrigin</a></li><li><a href="global.html#useResponsive">useResponsive</a></li></ul>
+    
+</nav>
+
+<div id="main">
+    
+    <h1 class="page-title">routes/Router.js</h1>
+    
+
+    
+
+
+
+    
+    <section>
+        <article>
+            <pre class="prettyprint source linenums"><code>/**
+ * @fileoverview Main application router configuration using React Router v6.
+ * @module Router
+ * @description Defines the routing structure for the application, including lazy loading, 
+ * layout assignment (FullLayout, BlankLayout), error handling, and a dynamic component loader 
+ * for task-specific pages.
+ * @author Rakshana
+ * @version 1.0.0
+ * @created 01/11/2025
+ * @lastModified 01/11/2025
+ * 
+ * @imports
+ * - React, lazy, Suspense: For code splitting and loading fallback UI.
+ * - createBrowserRouter, Navigate, useLocation: React Router hooks and utilities.
+ * - ComponentMap: A map of component names to actual component references (used for dynamic routing).
+ * 
+ * @layouts
+ * - FullLayout: The main layout with navigation, header, etc.
+ * - BlankLayout: Minimal layout for authentication or error pages.
+ * 
+ * @pages
+ * - Dashboard, Error, Login, Inbox, TaskSummary, Components, OfficeOrder, EmployeeEFile: Core application views.
+ */
+import React, { lazy, Suspense } from "react";
+import { createBrowserRouter, Navigate, useLocation, RouterProvider } from "react-router-dom";
+import ComponentMap from "src/routes/ComponentMap";
+import Cookies from "js-cookie";
+/* Layouts */
+const FullLayout = lazy(() => import("../layouts/full/FullLayout"));
+const BlankLayout = lazy(() => import("../layouts/blank/BlankLayout"));
+
+/* Pages - Lazy Loaded Components for Code Splitting */
+const Dashboard = lazy(() => import("../views/dashboard/Dashboard"));
+const Error = lazy(() => import("../views/authentication/Error"));
+const Login = lazy(() => import("../views/authentication/Login"));
+const Inbox = lazy(() => import("../views/Inbox/Inbox.js"));
+const TaskSummary = lazy(() => import("../views/TaskSummary/TaskSummary.js"));
+const Components = lazy(() => import("../views/Components/index.js"));
+const OfficeOrder = lazy(() => import("../views/Menus/OfficeOrder/OfficeOrder.js"));
+const QmsMasterEu = lazy(() => import("../views/Menus/QmsEu/QmsMasterEu.js"));
+const QmsMasterApproval = lazy(() => import("../views/Menus/QmsEu/QmsMasterApproval.js"));
+const QmsMasterAdditionalDetails = lazy(() => import("../views/Menus/QmsEu/QmsMasterAdditionalDetails.js"));
+const QmsCriteriaMaster = lazy(() => import("../views/Menus/QmsCriteria/QmsCriteriaMaster.js"));
+const QmsCriteriaApproval = lazy(() => import("../views/Menus/QmsCriteria/QmsCriteriaApproval.js"));
+const QmsCriteriaAdditionalDetails = lazy(() => import("../views/Menus/QmsCriteria/QmsCriteriaAdditionalDetails.js"));
+// const QuartersManagementSystem = lazy(() =>
+//   import("../views/Menus/QmsEu/QuartersManagementSystem.js")
+// );
+const ModuleRights = lazy(() =>
+  import("../views/Menus/ModuleRights/ModuleRights.js")
+);
+// eslint-disable-next-line
+const ApprovalScreen = lazy(() => // Not explicitly used in routes but defined
+  import("../views/Menus/OfficeOrder/ApprovalScreen.js")
+);
+// eslint-disable-next-line
+const AdditionalDetails = lazy(() => import("../views/Menus/OfficeOrder/AdditionalDetails.js")); // Not explicitly used in routes but defined
+
+const EmployeeEFile = lazy(() =>
+  import("../views/Menus/EmployeeFile/efile.js")
+);
+
+const Noc = lazy(() => import("../views/Menus/Noc/Noc.js"));
+const NocInbox = lazy(() => import("../views/Menus/Noc/NocInbox.js"));
+const NocApprovalScreen = lazy(() => import("../views/Menus/Noc/NocApprovalScreen.js"));
+
+
+const StaffAdditionalDetails = lazy(() =>
+  import("../views/Menus/StaffAdditionalDetails/StaffAdditionalDetails.js")
+);
+
+/* RouteLoader (Loading UI) */
+/**
+ * @typedef {Object} RouteLoaderProps
+ * @property {string} componentName - The name of the component currently being loaded.
+ */
+/**
+ * @function requireAuth
+ * @description Client-side route guard to enforce full authentication (password + OTP)
+ *              before accessing protected routes.
+ * @returns {Response | null} A redirect Response to login if unauthorized, or null to proceed.
+ */
+const requireAuth = () => {
+  const isAuthenticated = Cookies.get("isAuthenticated") === "true";
+  const sessionId = Cookies.get("session_id");
+  const otpRequired = Cookies.get("otp_required") === "true";
+
+  // Check 1: No basic authentication state
+  if (!isAuthenticated || !Cookies.get("HRToken")) {
+    console.warn("GUARD BLOCKED: Missing HRToken or isAuthenticated");
+    // Redirect to login to start over
+    return new Response("", { status: 302, headers: { Location: "/auth/login" } });
+  }
+
+  // Check 2: Basic auth passed, but OTP is required and session_id (full access marker) is missing.
+  // This is the bypass check: if they are mid-OTP and try to navigate away.
+  if (otpRequired &amp;&amp; !sessionId) {
+    console.warn("GUARD BLOCKED: OTP required but session_id is missing");
+    // Redirect to login, but allow AuthLogin to detect otp_required and display the OTP component.
+    return new Response("", { status: 302, headers: { Location: "/auth/login" } });
+  }
+
+  // Check 3: Full authentication passed (isAuthenticated + sessionId + NO otpRequired)
+  if (isAuthenticated &amp;&amp; sessionId &amp;&amp; !otpRequired) {
+    return null; // All good, proceed
+  }
+
+  // Fallback redirect for any ambiguous state
+  console.warn("GUARD BLOCKED: Ambiguous authentication state");
+  return new Response("", { status: 302, headers: { Location: "/auth/login" } });
+};
+
+/**
+ * RouteLoader Component.
+ * Displays a custom, professional-looking loading animation as a fallback for lazy-loaded routes.
+ * 
+ * @param {RouteLoaderProps} props - The component's props.
+ * @returns {JSX.Element} The loading UI component.
+ */
+const RouteLoader = ({ componentName }) => (
+  &lt;div
+    style={{
+      display: "flex",
+      flexDirection: "column",
+      alignItems: "center",
+      justifyContent: "flex-start",
+      minHeight: "100vh",
+      padding: "8rem 2rem 2rem",
+      backgroundColor: "#fafbfc",
+      fontFamily:
+        '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
+      background: "linear-gradient(180deg, #ffffff 0%, #f8fafc 100%)",
+    }}
+  >
+    &lt;div
+      style={{
+        backgroundColor: "white",
+        borderRadius: "20px",
+        padding: "4rem 3rem",
+        boxShadow:
+          "0 8px 40px rgba(0, 0, 0, 0.08), 0 2px 16px rgba(0, 0, 0, 0.04)",
+        border: "1px solid #e8ecf1",
+        textAlign: "center",
+        minWidth: "420px",
+        position: "relative",
+        overflow: "hidden",
+      }}
+    >
+      &lt;div
+        style={{
+          position: "absolute",
+          top: 0,
+          left: 0,
+          right: 0,
+          height: "3px",
+          background: "linear-gradient(90deg, #3b82f6, #1d4ed8, #3b82f6)",
+          backgroundSize: "200% 100%",
+          animation: "shimmer 3s ease-in-out infinite",
+        }}
+      />
+
+      &lt;div
+        style={{
+          width: "36px",
+          height: "36px",
+          backgroundColor: "#f1f5f9",
+          borderRadius: "16px",
+          margin: "0 auto 2rem",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          border: "2px solid #e2e8f0",
+        }}
+      >
+        &lt;div
+          style={{
+            width: "24px",
+            height: "24px",
+            border: "3px solid #e2e8f0",
+            borderTop: "3px solid #3b82f6",
+            borderRadius: "50%",
+            animation: "spin 1.2s linear infinite",
+          }}
+        />
+      &lt;/div>
+
+      &lt;div style={{ marginBottom: "2rem" }}>
+        &lt;div
+          style={{
+            display: "flex",
+            justifyContent: "space-between",
+            alignItems: "center",
+            marginBottom: "0.75rem",
+          }}
+        >
+          {[1, 2, 3, 4].map((step, index) => (
+            &lt;div
+              key={step}
+              style={{
+                width: "12px",
+                height: "12px",
+                borderRadius: "50%",
+                backgroundColor: index &lt; 2 ? "#3b82f6" : "#e2e8f0",
+                animation:
+                  index === 2 ? "pulse-dot 1.5s ease-in-out infinite" : "none",
+                transition: "background-color 0.3s ease",
+              }}
+            />
+          ))}
+        &lt;/div>
+
+        &lt;div
+          style={{
+            width: "100%",
+            height: "4px",
+            backgroundColor: "#f1f5f9",
+            borderRadius: "2px",
+            overflow: "hidden",
+          }}
+        >
+          &lt;div
+            style={{
+              height: "100%",
+              background: "linear-gradient(90deg, #3b82f6, #1d4ed8)",
+              borderRadius: "2px",
+              animation: "progress-professional 2.5s ease-in-out infinite",
+            }}
+          />
+        &lt;/div>
+      &lt;/div>
+
+      &lt;h1
+        style={{
+          color: "#0f172a",
+          fontSize: "1.375rem",
+          fontWeight: "700",
+          margin: "0 0 0.75rem 0",
+          letterSpacing: "-0.05em",
+          lineHeight: "1.2",
+        }}
+      >
+        Loading {componentName}
+      &lt;/h1>
+      &lt;div
+        style={{
+          display: "inline-flex",
+          alignItems: "center",
+          gap: "0.5rem",
+          padding: "0.5rem 1rem",
+          backgroundColor: "#f0f9ff",
+          border: "1px solid #e0f2fe",
+          borderRadius: "8px",
+          fontSize: "0.8125rem",
+          color: "#0369a1",
+          fontWeight: "500",
+        }}
+      >
+        &lt;div
+          style={{
+            width: "6px",
+            height: "6px",
+            backgroundColor: "#3b82f6",
+            borderRadius: "50%",
+            animation: "pulse-status 2s ease-in-out infinite",
+          }}
+        />
+        Processing...
+      &lt;/div>
+    &lt;/div>
+
+    &lt;style>{`
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      
+      @keyframes progress-professional {
+        0% { width: 0%; transform: translateX(-100%); }
+        45% { width: 100%; transform: translateX(0%); }
+        55% { width: 100%; transform: translateX(0%); }
+        100% { width: 100%; transform: translateX(100%); }
+      }
+      
+      @keyframes shimmer {
+        0% { background-position: -200% 0; }
+        100% { background-position: 200% 0; }
+      }
+      
+      @keyframes pulse-dot {
+        0%, 100% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.2); opacity: 0.8; }
+      }
+      
+      @keyframes pulse-status {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.5; }
+      }
+    `}&lt;/style>
+  &lt;/div>
+);
+
+
+/**
+ * DynamicComponent Functional Component.
+ * A component designed to render dynamically chosen components based on state passed via React Router's `location.state`.
+ * This is primarily used for routing to specific task/workflow pages where the component to load is defined externally.
+ * 
+ * @returns {JSX.Element} The dynamically loaded component wrapped in Suspense.
+ */
+const DynamicComponent = () => {
+  const location = useLocation();
+  const { component, taskData } = location.state || {};
+  const componentName = component || "Error";
+
+  /**
+   * Retrieves the React component from the global ComponentMap based on its name.
+   * @param {string} name - The component name string (key in ComponentMap).
+   * @returns {React.ComponentType} The corresponding React component, or the Error component as fallback.
+   */
+  const getComponentFromMap = (name) => {
+    const Comp = ComponentMap[name];
+    if (!Comp) {
+      return ComponentMap["Error"] || Error;
+    }
+    return Comp;
+  };
+
+  const Component = getComponentFromMap(componentName);
+
+  return (
+    &lt;Suspense fallback={&lt;RouteLoader componentName={componentName} />}>
+      {/* Renders the dynamic component, passing taskData as a prop */}
+      &lt;Component taskData={taskData} />
+    &lt;/Suspense>
+  );
+};
+
+/* Router Definition */
+/**
+ * Main application router instance created using createBrowserRouter.
+ * Defines the entire routing structure.
+ */
+const Router = createBrowserRouter([
+  {
+    path: "/",
+    // Root path element loads the FullLayout with loading fallback
+    element: (
+      &lt;Suspense fallback={&lt;RouteLoader componentName="FullLayout" />}>
+        &lt;FullLayout />
+      &lt;/Suspense>
+    ),
+    // Routes under FullLayout (authenticated/main app routes)
+    children: [
+      { path: "/", element: &lt;Navigate to="/auth/login" replace /> },
+      {
+        path: "/dashboard",
+        loader: requireAuth,
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="Dashboard" />}>
+            &lt;Dashboard />
+          &lt;/Suspense>
+        ),
+      },
+      {
+        path: "/inbox",
+        loader: requireAuth,
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="Inbox" />}>
+            &lt;Inbox />
+          &lt;/Suspense>
+        ),
+      },
+      {
+        path: "/tasksummary",
+        loader: requireAuth,
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="TaskSummary" />}>
+            &lt;TaskSummary />
+          &lt;/Suspense>
+        ),
+      },
+      {
+        path: "/components",
+        loader: requireAuth,
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="Components" />}>
+            &lt;Components />
+          &lt;/Suspense>
+        ),
+      },
+      {
+        path: "/officeorder",
+        loader: requireAuth,
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="OfficeOrder" />}>
+            &lt;OfficeOrder />
+          &lt;/Suspense>
+        ),
+      },
+
+      {
+        path: "/EmployeeEFile",
+        loader: requireAuth,
+
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="EmployeeEFile" />}>
+            &lt;EmployeeEFile />
+          &lt;/Suspense>
+        ),
+      },
+      {
+        path: "/modulerights",
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="ModuleRights" />}>
+            &lt;ModuleRights />
+          &lt;/Suspense>
+        ),
+      },
+      {
+        path: "/staffadditionaldetails",
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="StaffAdditionalDetails" />}>
+            &lt;StaffAdditionalDetails />
+          &lt;/Suspense>
+        ),
+      },
+
+      {
+        path: "/Noc",
+
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="Noc" />}>
+            &lt;Noc />
+          &lt;/Suspense>
+        ),
+      },
+      {
+        path: "/NocInbox",
+
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="NocInbox" />}>
+            &lt;NocInbox />
+          &lt;/Suspense>
+        ),
+      },
+      {
+        path: "/NocApprovalScreen",
+
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="NocApprovalScreen" />}>
+            &lt;NocApprovalScreen />
+          &lt;/Suspense>
+        ),
+      },
+
+      {
+        path: "/:taskPath", // Dynamic path segment for tasks 
+        loader: requireAuth,
+        element: &lt;DynamicComponent />
+      },
+      {
+        path: "/qmsmastereu",
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="Quarters Master" />}>
+            &lt;QmsMasterEu key="qmsmastereu" />
+          &lt;/Suspense>
+        ),
+      },
+      {
+        path: "/qmsmasterapproval",
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="Quarters Master Approval" />}>
+            &lt;QmsMasterApproval />
+          &lt;/Suspense>
+        ),
+      },
+      {
+        path: "/qmsmasteradditionaldetails",
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="Quarters Master Additional Details" />}>
+            &lt;QmsMasterAdditionalDetails />
+          &lt;/Suspense>
+        ),
+      },
+      {
+        path: "/qmscriteriamaster",
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="Quarters Criteria Master" />}>
+            &lt;QmsCriteriaMaster />
+          &lt;/Suspense>
+        ),
+      },
+      {
+        path: "/qmscriteriamasterinbox",
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="Quarters Criteria Master" />}>
+            &lt;QmsCriteriaMaster key="qmscriteriamasterinbox" />
+          &lt;/Suspense>
+        ),
+      },
+      {
+        path: "/qmscriteriaapproval",
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="Quarters Criteria Approval" />}>
+            &lt;QmsCriteriaApproval />
+          &lt;/Suspense>
+        ),
+      },
+      {
+        path: "/qmscriteriaadditionaldetails",
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="Quarters Criteria Approval" />}>
+            &lt;QmsCriteriaAdditionalDetails />
+          &lt;/Suspense>
+        ),
+      },
+      // {
+      //   path: "/quartersmanagementsystem",
+      //   element: (
+      //     &lt;Suspense
+      //       fallback={&lt;RouteLoader componentName="QuartersManagementSystem" />}
+      //     >
+      //       &lt;QuartersManagementSystem />
+      //     &lt;/Suspense>
+      //   ),
+      // },
+      {
+        path: "/qmsmastereuinbox",
+        element: (
+          &lt;Suspense fallback={&lt;RouteLoader componentName="Quarters Master Eu Inbox" />}>
+            &lt;QmsMasterEu />
+          &lt;/Suspense>
+        ),
+      },
+      { path: "*", element: &lt;Navigate to="/auth/404" replace /> }, // Catch all unknown paths in the main layout
+
+    ],
+  },
+  {
+    path: "/auth",
+    // Authentication/Error layout element
+    element: (
+
+      &lt;BlankLayout />
+
+    ),
+    // Routes under BlankLayout
+    children: [
+      { path: "404", element: &lt;Error /> }, // Error page
+      { path: "login", element: &lt;Login /> }, // Login page
+      { path: "*", element: &lt;Navigate to="/auth/404" replace /> }, // Catch all unknown paths under /auth
+    ],
+  },
+]);
+
+/**
+ * DynamicRouterProvider Functional Component.
+ * Wraps the Router instance in React Router's RouterProvider.
+ * Note: This component is defined but not exported/used outside this file's internal logic flow.
+ * 
+ * @returns {JSX.Element} The application wrapped in the router context.
+ */
+const DynamicRouterProvider = () => {
+  return &lt;RouterProvider router={Router} />;
+};
+
+/**
+ * Helper function to navigate to a dynamic task route with necessary state.
+ * Encapsulates the logic for passing the component name and task data through router state.
+ * 
+ * @param {Function} navigate - The `useNavigate` hook function from React Router.
+ * @param {Object} taskData - The data object for the task, expected to contain `Path` and `Component`.
+ * @param {string} taskData.Path - The URL path segment for the task.
+ * @param {string} taskData.Component - The name of the React Component to load.
+ * @param {string} taskData.TaskId - The ID of the task.
+ */
+export const navigateWithTaskData = (navigate, taskData) => {
+  const { Path, Component, ...restData } = taskData;
+
+  if (Path &amp;&amp; Component) {
+    navigate(Path, {
+      state: {
+        component: Component, // The name of the component to load dynamically
+        taskData: restData,   // All other task data for the component
+        taskId: taskData.TaskId,
+      },
+    });
+  } else {
+    navigate("/auth/404");
+  }
+};
+
+export default Router;
+</code></pre>
+        </article>
+    </section>
+
+
+
+
+    
+    
+</div>
+
+<br class="clear">
+
+<footer>
+    Documentation generated by <a href="https://github.com/jsdoc3/jsdoc">JSDoc 4.0.4</a> on Wed Jan 28 2026 15:00:40 GMT+0530 (India Standard Time) using the <a href="https://github.com/clenemt/docdash">docdash</a> theme.
+</footer>
+
+<script>prettyPrint();</script>
+<script src="scripts/polyfill.js"></script>
+<script src="scripts/linenumber.js"></script>
+
+
+
+</body>
+</html>

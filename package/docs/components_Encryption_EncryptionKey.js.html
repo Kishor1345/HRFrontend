@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="utf-8">
+    <title>components/Encryption/EncryptionKey.js - Documentation</title>
+    
+    
+    <script src="scripts/prettify/prettify.js"></script>
+    <script src="scripts/prettify/lang-css.js"></script>
+    <!--[if lt IE 9]>
+      <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+    <link type="text/css" rel="stylesheet" href="styles/prettify.css">
+    <link type="text/css" rel="stylesheet" href="styles/jsdoc.css">
+    <script src="scripts/nav.js" defer></script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<input type="checkbox" id="nav-trigger" class="nav-trigger" />
+<label for="nav-trigger" class="navicon-button x">
+  <div class="navicon"></div>
+</label>
+
+<label for="nav-trigger" class="overlay"></label>
+
+<nav >
+    
+    
+    <h2><a href="index.html">Home</a></h2><h3>Modules</h3><ul><li><a href="module-AdditionalDetails.html">AdditionalDetails</a><ul class='methods'><li data-type='method'><a href="module-AdditionalDetails.html#~AdditionalDetails">AdditionalDetails</a></li><li data-type='method'><a href="module-AdditionalDetails.html#~GenericFileViewerModal">GenericFileViewerModal</a></li></ul></li><li><a href="module-ApprovalForm.html">ApprovalForm</a><ul class='methods'><li data-type='method'><a href="module-ApprovalForm.html#~ApprovalForm">ApprovalForm</a></li><li data-type='method'><a href="module-ApprovalForm.html#~GenericFileViewerModal">GenericFileViewerModal</a></li></ul></li><li><a href="module-ApproverSection.html">ApproverSection</a><ul class='methods'><li data-type='method'><a href="module-ApproverSection.html#~ApproverSection">ApproverSection</a></li><li data-type='method'><a href="module-ApproverSection.html#~ApproverSection">ApproverSection</a></li></ul></li><li></li><li><a href="module-AuthLogin.html">AuthLogin</a><ul class='methods'><li data-type='method'><a href="module-AuthLogin.html#~AuthLogin">AuthLogin</a></li><li data-type='method'><a href="module-AuthLogin.html#~cleanupSession">cleanupSession</a></li><li data-type='method'><a href="module-AuthLogin.html#~performAggressiveCleanup">performAggressiveCleanup</a></li></ul></li><li><a href="module-BlankLayout.html">BlankLayout</a><ul class='methods'><li data-type='method'><a href="module-BlankLayout.html#~BlankLayout">BlankLayout</a></li></ul></li><li><a href="module-CertificateDetails.html">CertificateDetails</a></li><li></li><li><a href="module-CityMaster.html">CityMaster</a></li><li><a href="module-CommentsHistory.html">CommentsHistory</a><ul class='methods'><li data-type='method'><a href="module-CommentsHistory.html#~CommentsHistory">CommentsHistory</a></li></ul></li><li><a href="module-CountryMaster.html">CountryMaster</a></li><li><a href="module-CustomTextField.html">CustomTextField</a></li><li><a href="module-Dashboard.html">Dashboard</a><ul class='methods'><li data-type='method'><a href="module-Dashboard.html#~Dashboard">Dashboard</a></li></ul></li><li><a href="module-DateWithNextDayConstraint.html">DateWithNextDayConstraint</a></li><li><a href="module-DependentSectionCard.html">DependentSectionCard</a><ul class='methods'><li data-type='method'><a href="module-DependentSectionCard.html#~DependentSectionCard">DependentSectionCard</a></li><li data-type='method'><a href="module-DependentSectionCard.html#~DependentSectionCard">DependentSectionCard</a></li></ul></li><li></li><li><a href="module-DocumentGrid.html">DocumentGrid</a><ul class='methods'><li data-type='method'><a href="module-DocumentGrid.html#~DocumentGrid">DocumentGrid</a></li><li data-type='method'><a href="module-DocumentGrid.html#~UploadAction">UploadAction</a></li><li data-type='method'><a href="module-DocumentGrid.html#~getEmpIdFromCookies">getEmpIdFromCookies</a></li><li data-type='method'><a href="module-DocumentGrid.html#~getFiles">getFiles</a></li><li data-type='method'><a href="module-DocumentGrid.html#~sortDocuments">sortDocuments</a></li><li data-type='method'><a href="module-DocumentGrid.html#~validate">validate</a></li><li data-type='method'><a href="module-DocumentGrid.html#~validateFile">validateFile</a></li></ul></li><li></li><li><a href="module-DocumentsDetails.html">DocumentsDetails</a><ul class='methods'><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li></ul></li><li></li><li></li><li><a href="module-EmployeeEfileDataHandlers.html">EmployeeEfileDataHandlers</a><ul class='methods'><li data-type='method'><a href="module-EmployeeEfileDataHandlers.html#~EmployeeEfile">EmployeeEfile</a></li><li data-type='method'><a href="module-EmployeeEfileDataHandlers.html#~EmployeeEfile">EmployeeEfile</a></li></ul></li><li></li><li><a href="module-EmployeeEfilePopup.html">EmployeeEfilePopup</a><ul class='methods'><li data-type='method'><a href="module-EmployeeEfilePopup.html#~EmployeeEfilePopup">EmployeeEfilePopup</a></li></ul></li><li><a href="module-EmployeeVisitForm.html">EmployeeVisitForm</a><ul class='methods'><li data-type='method'><a href="module-EmployeeVisitForm.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~GenericFileViewerModal">GenericFileViewerModal</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~calculateDuration">calculateDuration</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~formatTimestamp">formatTimestamp</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~getToColumnHtml">getToColumnHtml</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~stripNonEnglish">stripNonEnglish</a></li></ul></li><li><a href="module-Error.html">Error</a><ul class='methods'><li data-type='method'><a href="module-Error.html#~Error">Error</a></li></ul></li><li><a href="module-Footer.html">Footer</a><ul class='methods'><li data-type='method'><a href="module-Footer.html#~Footer">Footer</a></li></ul></li><li><a href="module-FullLayout.html">FullLayout</a><ul class='methods'><li data-type='method'><a href="module-FullLayout.html#~FullLayout">FullLayout</a></li></ul></li><li><a href="module-GenericTableGrid.html">GenericTableGrid</a><ul class='methods'><li data-type='method'><a href="module-GenericTableGrid.html#~GenericTableGrid">GenericTableGrid</a></li></ul></li><li><a href="module-Header.html">Header</a><ul class='methods'><li data-type='method'><a href="module-Header.html#~Header">Header</a></li></ul></li><li><a href="module-HeaderData.html">HeaderData</a></li><li><a href="module-HeaderSection.html">HeaderSection</a></li><li></li><li><a href="module-Icons.html">Icons</a><ul class='methods'><li data-type='method'><a href="module-Icons.html#~Icons">Icons</a></li></ul></li><li><a href="module-LivePreviewDropdown.html">LivePreviewDropdown</a></li><li><a href="module-Logo.html">Logo</a><ul class='methods'><li data-type='method'><a href="module-Logo.html#~Logo">Logo</a></li></ul></li><li><a href="module-ModuleRights.html">ModuleRights</a><ul class='methods'><li data-type='method'><a href="module-ModuleRights.html#~callSaveAndUpdateAPI">callSaveAndUpdateAPI</a></li><li data-type='method'><a href="module-ModuleRights.html#~fetchMenus">fetchMenus</a></li><li data-type='method'><a href="module-ModuleRights.html#~fetchRoles">fetchRoles</a></li><li data-type='method'><a href="module-ModuleRights.html#~funSetTableByRole">funSetTableByRole</a></li><li data-type='method'><a href="module-ModuleRights.html#~funSetTableByRole">funSetTableByRole</a></li></ul></li><li><a href="module-MultiSearchableSelect.html">MultiSearchableSelect</a></li><li></li><li><a href="module-NOC.html">NOC</a><ul class='methods'><li data-type='method'><a href="module-NOC.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-NOC.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-NOC.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-NOC.html#~getCookie">getCookie</a></li></ul></li><li></li><li></li><li></li><li><a href="module-OfficeOrderCard.html">OfficeOrderCard</a><ul class='methods'><li data-type='method'><a href="module-OfficeOrderCard.html#~OfficeOrderCard">OfficeOrderCard</a></li><li data-type='method'><a href="module-OfficeOrderCard.html#~OfficeOrderPage">OfficeOrderPage</a></li></ul></li><li><a href="module-OfficeOrderPreview.html">OfficeOrderPreview</a><ul class='methods'><li data-type='method'><a href="module-OfficeOrderPreview.html#~OfficeOrderPreview">OfficeOrderPreview</a></li><li data-type='method'><a href="module-OfficeOrderPreview.html#~base64ToBlob">base64ToBlob</a></li></ul></li><li><a href="module-OtpVerification.html">OtpVerification</a><ul class='methods'><li data-type='method'><a href="module-OtpVerification.html#~OtpVerification">OtpVerification</a></li><li data-type='method'><a href="module-OtpVerification.html#~addTrustedDevice">addTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~checkTrustedDevice">checkTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~clearOtpInputs">clearOtpInputs</a></li><li data-type='method'><a href="module-OtpVerification.html#~focusInput">focusInput</a></li><li data-type='method'><a href="module-OtpVerification.html#~forcePageRefresh">forcePageRefresh</a></li><li data-type='method'><a href="module-OtpVerification.html#~formatDate">formatDate</a></li><li data-type='method'><a href="module-OtpVerification.html#~formatTime">formatTime</a></li><li data-type='method'><a href="module-OtpVerification.html#~generateDeviceFingerprint">generateDeviceFingerprint</a></li><li data-type='method'><a href="module-OtpVerification.html#~getAuthHeaders">getAuthHeaders</a></li><li data-type='method'><a href="module-OtpVerification.html#~getDeviceInfo">getDeviceInfo</a></li><li data-type='method'><a href="module-OtpVerification.html#~getUsername">getUsername</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleKeyDown">handleKeyDown</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleOtpChange">handleOtpChange</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleOtpSubmit">handleOtpSubmit</a></li><li data-type='method'><a href="module-OtpVerification.html#~handlePaste">handlePaste</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleResendOtp">handleResendOtp</a></li><li data-type='method'><a href="module-OtpVerification.html#~registerCurrentTab">registerCurrentTab</a></li><li data-type='method'><a href="module-OtpVerification.html#~removeTrustedDevice">removeTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~skipOtpForTrustedDevice">skipOtpForTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~startOtpTimer">startOtpTimer</a></li></ul></li><li><a href="module-PageContainer.html">PageContainer</a><ul class='methods'><li data-type='method'><a href="module-PageContainer.html#~PageContainer">PageContainer</a></li></ul></li><li><a href="module-PurposeofVisit.html">PurposeofVisit</a></li><li><a href="module-QmsEsateApproval.html">QmsEsateApproval</a></li><li><a href="module-RemarksAndActions.html">RemarksAndActions</a><ul class='methods'><li data-type='method'><a href="module-RemarksAndActions.html#~RemarksAndActions">RemarksAndActions</a></li><li data-type='method'><a href="module-RemarksAndActions.html#~RemarksAndActions">RemarksAndActions</a></li></ul></li><li></li><li></li><li><a href="module-Router.html">Router</a><ul class='methods'><li data-type='method'><a href="module-Router.html#~DynamicComponent">DynamicComponent</a></li><li data-type='method'><a href="module-Router.html#~DynamicRouterProvider">DynamicRouterProvider</a></li><li data-type='method'><a href="module-Router.html#~RouteLoader">RouteLoader</a></li><li data-type='method'><a href="module-Router.html#~requireAuth">requireAuth</a></li></ul></li><li><a href="module-SaveandHold.html">SaveandHold</a><ul class='methods'><li data-type='method'><a href="module-SaveandHold.html#~GenericFileViewerModal">GenericFileViewerModal</a></li><li data-type='method'><a href="module-SaveandHold.html#~SaveandHold">SaveandHold</a></li><li data-type='method'><a href="module-SaveandHold.html#~calculateDuration">calculateDuration</a></li><li data-type='method'><a href="module-SaveandHold.html#~formatTimestamp">formatTimestamp</a></li><li data-type='method'><a href="module-SaveandHold.html#~getToColumnHtml">getToColumnHtml</a></li></ul></li><li><a href="module-Scrollbar.html">Scrollbar</a><ul class='methods'><li data-type='method'><a href="module-Scrollbar.html#~Scrollbar">Scrollbar</a></li></ul></li><li><a href="module-SearchableSelect.html">SearchableSelect</a></li><li><a href="module-Settings.html">Settings</a><ul class='methods'><li data-type='method'><a href="module-Settings.html#~Settings">Settings</a></li><li data-type='method'><a href="module-Settings.html#~decodeUserData">decodeUserData</a></li><li data-type='method'><a href="module-Settings.html#~getCookie">getCookie</a></li></ul></li><li><a href="module-Sidebar.html">Sidebar</a><ul class='methods'><li data-type='method'><a href="module-Sidebar.html#~Sidebar">Sidebar</a></li></ul></li><li><a href="module-SidebarItems.html">SidebarItems</a></li><li><a href="module-StateMaster.html">StateMaster</a></li><li><a href="module-TextEdit.html">TextEdit</a><ul class='methods'><li data-type='method'><a href="module-TextEdit.html#~TextEdit">TextEdit</a></li></ul></li><li><a href="module-Topbar;.html">Topbar;</a><ul class='methods'><li data-type='method'><a href="module-Topbar;.html#~Topbar">Topbar</a></li><li data-type='method'><a href="module-Topbar;.html#~getCookie">getCookie</a></li></ul></li><li><a href="module-UIComponents.html">UIComponents</a><ul class='methods'><li data-type='method'><a href="module-UIComponents.html#~DaysCell">DaysCell</a></li><li data-type='method'><a href="module-UIComponents.html#~OverdueBadge">OverdueBadge</a></li><li data-type='method'><a href="module-UIComponents.html#~PriorityIcon">PriorityIcon</a></li><li data-type='method'><a href="module-UIComponents.html#~ProfileAvatar">ProfileAvatar</a></li><li data-type='method'><a href="module-UIComponents.html#~ProgressBar">ProgressBar</a></li><li data-type='method'><a href="module-UIComponents.html#~SmartTooltip">SmartTooltip</a></li><li data-type='method'><a href="module-UIComponents.html#~getDaysAgo">getDaysAgo</a></li><li data-type='method'><a href="module-UIComponents.html#~getNumericDaysAgo">getNumericDaysAgo</a></li><li data-type='method'><a href="module-UIComponents.html#~getStatusColor">getStatusColor</a></li></ul></li><li><a href="module-components_Roadmap.html">components/Roadmap</a><ul class='methods'><li data-type='method'><a href="module-components_Roadmap.html#~Roadmap">Roadmap</a></li></ul></li><li><a href="module-src_components_UIShowcase.html">src/components/UIShowcase</a><ul class='methods'><li data-type='method'><a href="module-src_components_UIShowcase.html#~UIShowcase">UIShowcase</a></li></ul></li><li><a href="module-src_components_employeeEfile_employeeEfileData.html">src/components/employeeEfile/employeeEfileData</a></li><li></li><li><a href="module-src_components_ui.html">src/components/ui</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui.html#~AnimatedSlide">AnimatedSlide</a></li></ul></li><li></li><li></li><li><a href="module-src_components_ui_Alerts.html">src/components/ui/Alerts</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Alerts.html#~Alerts">Alerts</a></li></ul></li><li><a href="module-src_components_ui_Avatar.html">src/components/ui/Avatar</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Avatar.html#~Avatar">Avatar</a></li></ul></li><li><a href="module-src_components_ui_Badge.html">src/components/ui/Badge</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Badge.html#~Badge">Badge</a></li></ul></li><li><a href="module-src_components_ui_Button.html">src/components/ui/Button</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Button.html#~Button">Button</a></li><li data-type='method'><a href="module-src_components_ui_Button.html#~ButtonGroup">ButtonGroup</a></li><li data-type='method'><a href="module-src_components_ui_Button.html#~NavigationContainer">NavigationContainer</a></li></ul></li><li></li><li><a href="module-src_components_ui_Card.html">src/components/ui/Card</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Card.html#~Card">Card</a></li></ul></li><li><a href="module-src_components_ui_Checkbox.html">src/components/ui/Checkbox</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Checkbox.html#~Checkbox">Checkbox</a></li></ul></li><li><a href="module-src_components_ui_Checkboxes.html">src/components/ui/Checkboxes</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Checkboxes.html#~CommonCheckbox">CommonCheckbox</a></li></ul></li><li><a href="module-src_components_ui_DialogBox.html">src/components/ui/DialogBox</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_DialogBox.html#~DialogBox">DialogBox</a></li></ul></li><li><a href="module-src_components_ui_Input.html">src/components/ui/Input</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Input.html#~Input">Input</a></li></ul></li><li><a href="module-src_components_ui_Pagination.html">src/components/ui/Pagination</a></li><li><a href="module-src_components_ui_PriorityIcon.html">src/components/ui/PriorityIcon</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_PriorityIcon.html#~PriorityIcon">PriorityIcon</a></li></ul></li><li><a href="module-src_components_ui_TextArea.html">src/components/ui/TextArea</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_TextArea.html#~TextArea">TextArea</a></li></ul></li><li><a href="module-src_hooks_useUserMonitor.html">src/hooks/useUserMonitor</a></li><li><a href="module-src_pages_Inbox_Inbox.html">src/pages/Inbox/Inbox</a></li><li><a href="module-src_services_EnhancedDynamicDecryption.html">src/services/EnhancedDynamicDecryption</a><ul class='methods'><li data-type='method'><a href="module-src_services_EnhancedDynamicDecryption.html#~base64ToArrayBuffer">base64ToArrayBuffer</a></li><li data-type='method'><a href="module-src_services_EnhancedDynamicDecryption.html#~getAuthHeaders">getAuthHeaders</a></li></ul></li><li><a href="module-src_utils_decrypt.html">src/utils/decrypt</a><ul class='methods'><li data-type='method'><a href="module-src_utils_decrypt.html#~base64ToArrayBuffer">base64ToArrayBuffer</a></li></ul></li><li><a href="module-src_views_Menus_EFile.html">src/views/Menus/EFile</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DetailItem">DetailItem</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DetailItem">DetailItem</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DocumentStatus">DocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DocumentStatus">DocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~FileChip">FileChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~FileChip">FileChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~StatusChip">StatusChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~StatusChip">StatusChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~TableField">TableField</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~TableField">TableField</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getDocumentStatus">getDocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getDocumentStatus">getDocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInitials">getInitials</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInitials">getInitials</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInsuranceDisplay">getInsuranceDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInsuranceDisplay">getInsuranceDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getLTCDisplay">getLTCDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getLTCDisplay">getLTCDisplay</a></li></ul></li><li></li><li><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html">src/views/Menus/StaffAdditionalDetails/DependentDetails</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html#~DependentDetails">DependentDetails</a></li><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html#~useResponsive">useResponsive</a></li></ul></li><li><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html">src/views/Menus/StaffAdditionalDetails/ExperienceDetails</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html#~ExperienceDetails">ExperienceDetails</a></li><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html#~useResponsive">useResponsive</a></li></ul></li><li><a href="module-src_views_OfficeOrder_OfficeOrderTable.html">src/views/OfficeOrder/OfficeOrderTable</a><ul class='methods'><li data-type='method'><a href="module-src_views_OfficeOrder_OfficeOrderTable.html#~OfficeOrderTable">OfficeOrderTable</a></li></ul></li><li><a href="module-src_views_authentication_auth_encryption.html">src/views/authentication/auth/encryption</a><ul class='methods'><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.authenticateUser">authenticateUser</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.decryptGCM">decryptGCM</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.encryptECB">encryptECB</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getDecryptKeyFromCookies">getDecryptKeyFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getSessionIdFromCookies">getSessionIdFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getUserFromCookies">getUserFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.isUserAuthenticated">isUserAuthenticated</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.logoutUser">logoutUser</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~deleteCookie">deleteCookie</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~generate256BitKey">generate256BitKey</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~getAuthHeaders">getAuthHeaders</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~insertSessionData">insertSessionData</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~saveUserToCookies">saveUserToCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~setCookie">setCookie</a></li></ul></li><li><a href="module-useTracker.html">useTracker</a></li></ul><h3>Global</h3><ul><li><a href="global.html#API_STATIC_TOKEN">API_STATIC_TOKEN</a></li><li><a href="global.html#ActivityTab">ActivityTab</a></li><li><a href="global.html#CommonDataTable">CommonDataTable</a></li><li><a href="global.html#DateInput">DateInput</a></li><li><a href="global.html#DatePicker">DatePicker</a></li><li><a href="global.html#DatePickerField">DatePickerField</a></li><li><a href="global.html#DateRangePicker">DateRangePicker</a></li><li><a href="global.html#DocumentUpload">DocumentUpload</a></li><li><a href="global.html#DocumentsMain">DocumentsMain</a></li><li><a href="global.html#DocumentsTab">DocumentsTab</a></li><li><a href="global.html#DropZone">DropZone</a></li><li><a href="global.html#EmojiRating">EmojiRating</a></li><li><a href="global.html#FancyCircularLoader">FancyCircularLoader</a></li><li><a href="global.html#FeedbackTab">FeedbackTab</a></li><li><a href="global.html#FileUpload">FileUpload</a></li><li><a href="global.html#ImageUpload">ImageUpload</a></li><li><a href="global.html#InlineDateRangePicker">InlineDateRangePicker</a></li><li><a href="global.html#LoaderWrapper">LoaderWrapper</a></li><li><a href="global.html#Login2">Login2</a></li><li><a href="global.html#MenuListProps">MenuListProps</a></li><li><a href="global.html#MultiFileUpload">MultiFileUpload</a></li><li><a href="global.html#MultiSearchableSelect">MultiSearchableSelect</a></li><li><a href="global.html#MultiSelect">MultiSelect</a></li><li><a href="global.html#OverviewTab">OverviewTab</a></li><li><a href="global.html#PDF_ENDPOINT">PDF_ENDPOINT</a></li><li><a href="global.html#PRIORITY_TO_API_ID">PRIORITY_TO_API_ID</a></li><li><a href="global.html#Preview">Preview</a></li><li><a href="global.html#Profile">Profile</a></li><li><a href="global.html#Ring">Ring</a></li><li><a href="global.html#RingA">RingA</a></li><li><a href="global.html#RingB">RingB</a></li><li><a href="global.html#RingC">RingC</a></li><li><a href="global.html#RingD">RingD</a></li><li><a href="global.html#STATUS_TO_API_ID">STATUS_TO_API_ID</a></li><li><a href="global.html#Svg">Svg</a></li><li><a href="global.html#TASK_DETAIL_ENDPOINT">TASK_DETAIL_ENDPOINT</a></li><li><a href="global.html#TASK_SUMMARY_ENDPOINT">TASK_SUMMARY_ENDPOINT</a></li><li><a href="global.html#TaskCards">TaskCards</a></li><li><a href="global.html#Tooltip">Tooltip</a></li><li><a href="global.html#anchorOrigin">anchorOrigin</a></li><li><a href="global.html#base64ToBlob">base64ToBlob</a></li><li><a href="global.html#baseCardStyles">baseCardStyles</a></li><li><a href="global.html#customRoleColors">customRoleColors</a></li><li><a href="global.html#documents">documents</a></li><li><a href="global.html#emojiMap">emojiMap</a></li><li><a href="global.html#executeEncryptedApiCall">executeEncryptedApiCall</a></li><li><a href="global.html#fetchPDFDocument">fetchPDFDocument</a></li><li><a href="global.html#fetchTaskDetails">fetchTaskDetails</a></li><li><a href="global.html#fetchTaskSummary">fetchTaskSummary</a></li><li><a href="global.html#getAuthHeaders">getAuthHeaders</a></li><li><a href="global.html#getContentAnchorEl">getContentAnchorEl</a></li><li><a href="global.html#getEmployeeId">getEmployeeId</a></li><li><a href="global.html#getInitials">getInitials</a></li><li><a href="global.html#getSessionId">getSessionId</a></li><li><a href="global.html#handleChipDelete">handleChipDelete</a></li><li><a href="global.html#handleClearAll">handleClearAll</a></li><li><a href="global.html#mapApiTaskToTaskCard">mapApiTaskToTaskCard</a></li><li><a href="global.html#renderContent">renderContent</a></li><li><a href="global.html#renderSelectedCount">renderSelectedCount</a></li><li><a href="global.html#ringA">ringA</a></li><li><a href="global.html#ringB">ringB</a></li><li><a href="global.html#ringC">ringC</a></li><li><a href="global.html#ringD">ringD</a></li><li><a href="global.html#scrollbarStyles">scrollbarStyles</a></li><li><a href="global.html#selectedCount">selectedCount</a></li><li><a href="global.html#transformOrigin">transformOrigin</a></li><li><a href="global.html#useResponsive">useResponsive</a></li></ul>
+    
+</nav>
+
+<div id="main">
+    
+    <h1 class="page-title">components/Encryption/EncryptionKey.js</h1>
+    
+
+    
+
+
+
+    
+    <section>
+        <article>
+            <pre class="prettyprint source linenums"><code>/**
+ * @file EncryptionKey.js
+ * @description
+ * Unified Encryption/Decryption module for frontend API requests.
+ * - AES-GCM 256-bit encryption (Go-compatible)
+ * - Enhanced dynamic decryption with retry, key cache, and validation helpers
+ * - Includes session-aware error utilities
+ *
+ * @version 1.1.0 
+ * @date 2025-11-10
+ * @author Elakiya
+ */
+
+import Cookies from "js-cookie";
+import { HostName } from "src/assets/host/Host";
+
+// ===== Constants =====
+const STATIC_ENCRYPTION_KEY = "7xPz!qL3vNc#eRb9Wm@f2Zh8Kd$gYp1B";
+let dynamicDecryptionKey = null;
+let keyFetchTime = null;
+const KEY_CACHE_DURATION = 60 * 60 * 1000; // 1 hour
+const MAX_RETRY_ATTEMPTS = 2;
+
+// ===== Browser Support =====
+export const isWebCryptoSupported = () => {
+  return !!(window.crypto &amp;&amp; window.crypto.subtle);
+};
+
+// ===== Validation Helpers (Updated) =====
+export const validateJsonData = (data) => {
+  // If decrypted result is a string → valid for OTP APIs
+  if (typeof data === "string") return true;
+
+  // If it's an object → valid
+  if (data &amp;&amp; typeof data === "object") return true;
+
+  return false;
+};
+
+// ===== Error Utilities =====
+export const isSessionRelatedError = (error) => {
+  if (!error) return false;
+  return (
+    error.isSessionRelated === true ||
+    /token|session|expired|unauthorized/i.test(error.message || "")
+  );
+};
+
+// ===== Utility Functions =====
+function arrayBufferToBase64(buffer) {
+  let binary = "";
+  const bytes = new Uint8Array(buffer);
+  for (let i = 0; i &lt; bytes.byteLength; i++)
+    binary += String.fromCharCode(bytes[i]);
+  return btoa(binary);
+}
+
+function base64ToArrayBuffer(base64) {
+  const binaryString = atob(base64);
+  const bytes = new Uint8Array(binaryString.length);
+  for (let i = 0; i &lt; binaryString.length; i++)
+    bytes[i] = binaryString.charCodeAt(i);
+  return bytes.buffer;
+}
+
+const getAuthHeaders = async () => {
+  const token = Cookies.get("HRToken");
+  if (!token) {
+    const error = new Error("No authentication token found");
+    error.isSessionRelated = true;
+    error.userMessage = "Your session has expired. Please log in again.";
+    throw error;
+  }
+  return {
+    "Content-Type": "application/json",
+    Authorization: `Bearer ${token}`,
+  };
+};
+
+// ===== Cache Handling =====
+export const clearKeyCache = () => {
+  dynamicDecryptionKey = null;
+  keyFetchTime = null;
+  console.info("🔐 Decryption key cache cleared");
+};
+
+// ===== Decryption Core =====
+export const decryptDataWithKey = async (encryptedData, keyString) => {
+  try {
+    if (!isWebCryptoSupported()) {
+      throw new Error("Web Crypto API is not supported in this browser");
+    }
+
+    if (!encryptedData || typeof encryptedData !== "string") {
+      const e = new Error("Invalid encrypted data format");
+      e.userMessage = "Invalid or missing encrypted data.";
+      e.isSessionRelated = false;
+      throw e;
+    }
+
+    const normalizedKey =
+      keyString.length === 32
+        ? keyString
+        : (keyString + "00000000000000000000000000000000").substring(0, 32);
+
+    const key = await window.crypto.subtle.importKey(
+      "raw",
+      new TextEncoder().encode(normalizedKey),
+      { name: "AES-GCM" },
+      false,
+      ["decrypt"]
+    );
+
+    const combined = new Uint8Array(base64ToArrayBuffer(encryptedData));
+    if (combined.length &lt; 12) throw new Error("Ciphertext too short");
+
+    const nonce = combined.slice(0, 12);
+    const ciphertext = combined.slice(12);
+
+    const decryptedBuffer = await window.crypto.subtle.decrypt(
+      { name: "AES-GCM", iv: nonce },
+      key,
+      ciphertext
+    );
+
+    return new TextDecoder().decode(decryptedBuffer);
+  } catch (error) {
+    const wrapped = new Error(`Decryption failed: ${error.message}`);
+    wrapped.isSessionRelated = true;
+    wrapped.userMessage =
+      "Unable to decrypt response. Your session might have expired.";
+    wrapped.originalError = error;
+    throw wrapped;
+  }
+};
+
+// ===== Dynamic Key Fetch =====
+export const fetchDecryptionKey = async (forceRefresh = false) => {
+  if (
+    !forceRefresh &amp;&amp;
+    dynamicDecryptionKey &amp;&amp;
+    keyFetchTime &amp;&amp;
+    Date.now() - keyFetchTime &lt; KEY_CACHE_DURATION
+  ) {
+    return dynamicDecryptionKey;
+  }
+
+  try {
+    const headers = await getAuthHeaders();
+    const sessionId = Cookies.get("session_id");
+    const API_TOKEN = "HRFGVJISOVp1fncC";
+
+    if (!sessionId) {
+      const e = new Error("No session ID found");
+      e.isSessionRelated = true;
+      e.userMessage = "Session not found. Please log in again.";
+      throw e;
+    }
+
+    const response = await fetch(`${HostName}/DatadecryptKey`, {
+      method: "POST",
+      headers,
+      body: JSON.stringify({ token: API_TOKEN, session_id: sessionId }),
+    });
+
+    if (!response.ok) {
+      const e = new Error(`Server error: ${response.status}`);
+      e.isSessionRelated = [401, 403].includes(response.status);
+      e.userMessage = e.isSessionRelated
+        ? "Your session has expired. Please log in again."
+        : "Unable to reach the server. Please try again.";
+      throw e;
+    }
+
+    const encryptedResponse = await response.json();
+    if (!encryptedResponse.Data) {
+      const e = new Error("No key returned from server");
+      e.userMessage = "Server did not return a valid key.";
+      throw e;
+    }
+
+    const decrypted = await decryptDataWithKey(
+      encryptedResponse.Data,
+      STATIC_ENCRYPTION_KEY
+    );
+
+    const parsed = JSON.parse(decrypted);
+    if (parsed.Status !== 200 || !parsed.Data?.Records?.[0]?.decryptkey) {
+      const e = new Error("Invalid key structure received");
+      e.userMessage = "Invalid key structure. Please retry.";
+      throw e;
+    }
+
+    dynamicDecryptionKey = parsed.Data.Records[0].decryptkey;
+    keyFetchTime = Date.now();
+    return dynamicDecryptionKey;
+  } catch (error) {
+    clearKeyCache();
+    if (!error.userMessage)
+      error.userMessage = "Unable to fetch decryption key.";
+    if (!("isSessionRelated" in error)) error.isSessionRelated = true;
+    throw error;
+  }
+};
+
+// ===== Enhanced Decrypt with Retry (Patched) =====
+export const decryptData = async (encryptedPayload, attempt = 1) => {
+  try {
+    if (!encryptedPayload || typeof encryptedPayload !== "string") {
+      throw new Error("Invalid encrypted payload format");
+    }
+
+    const parts = encryptedPayload.split("||");
+    if (parts.length !== 2) {
+      const e = new Error("Malformed encrypted payload");
+      e.userMessage = "Data format mismatch. Please retry.";
+      throw e;
+    }
+
+    const [sessionId, encryptedPart] = parts;
+    const key = await fetchDecryptionKey(attempt > 1);
+
+    // Raw decrypted text
+    const decryptedJSON = await decryptDataWithKey(encryptedPart, key);
+
+    // Clean: Remove padding / null bytes
+    let cleaned = decryptedJSON.trim().replace(/[\x00-\x1F\x7F]+$/g, "");
+
+    let parsed;
+    try {
+      parsed = JSON.parse(cleaned);
+    } catch (e) {
+      // Not JSON → allow string responses (OTP APIs)
+      return cleaned;
+    }
+
+    if (!validateJsonData(parsed)) {
+      const e = new Error("Decrypted response is not valid JSON structure");
+      e.userMessage = "Received unexpected data format from server.";
+      throw e;
+    }
+
+    parsed.session_id = sessionId;
+    return parsed;
+  } catch (error) {
+    if (error.isSessionRelated !== false &amp;&amp; attempt &lt; MAX_RETRY_ATTEMPTS) {
+      console.warn(
+        `🔁 Decryption retry (${attempt}) due to key/session issue...`
+      );
+      clearKeyCache();
+      return await decryptData(encryptedPayload, attempt + 1);
+    }
+    throw error;
+  }
+};
+
+// ===== Encryption Logic =====
+export const encryptDataWithKey = async (plainData, encryptionKey) => {
+  try {
+    const plainText =
+      typeof plainData === "string" ? plainData : JSON.stringify(plainData);
+
+    const keyString =
+      encryptionKey.length === 32
+        ? encryptionKey
+        : (encryptionKey + "00000000000000000000000000000000").substring(0, 32);
+
+    const key = await window.crypto.subtle.importKey(
+      "raw",
+      new TextEncoder().encode(keyString),
+      { name: "AES-GCM" },
+      false,
+      ["encrypt"]
+    );
+
+    const nonce = window.crypto.getRandomValues(new Uint8Array(12));
+    const encodedText = new TextEncoder().encode(plainText);
+    const encryptedBuffer = await window.crypto.subtle.encrypt(
+      { name: "AES-GCM", iv: nonce },
+      key,
+      encodedText
+    );
+
+    const combined = new Uint8Array(nonce.length + encryptedBuffer.byteLength);
+    combined.set(nonce);
+    combined.set(new Uint8Array(encryptedBuffer), nonce.length);
+
+    return arrayBufferToBase64(combined.buffer);
+  } catch (error) {
+    throw new Error(`Encryption failed: ${error.message}`);
+  }
+};
+
+export const encryptPayloadForGo = async (payload) => {
+  try {
+    const sessionId = payload.session_id || Cookies.get("session_id");
+    if (!sessionId) throw new Error("session_id is required for encryption");
+
+    const encryptionKey = await fetchDecryptionKey();
+    const { session_id, ...cleanPayload } = payload;
+
+    const encryptedData = await encryptDataWithKey(cleanPayload, encryptionKey);
+    return `${sessionId}||${encryptedData}`;
+  } catch (error) {
+    throw new Error(`Failed to encrypt payload: ${error.message}`);
+  }
+};
+
+// ===== Send Encrypted API Request =====
+export const sendEncryptedData = async (
+  endpoint,
+  rawData,
+  extraHeaders = {}
+) => {
+  try {
+    const encryptedPayload = await encryptPayloadForGo(rawData);
+
+    const headers = {
+      "Content-Type": "application/json",
+      Authorization: `Bearer ${Cookies.get("HRToken")}`,
+      ...extraHeaders,
+    };
+
+    const response = await fetch(`${HostName}${endpoint}`, {
+      method: "POST",
+      headers,
+      body: JSON.stringify({ Data: encryptedPayload }),
+    });
+
+    if (!response.ok)
+      throw new Error(`API request failed: ${response.statusText}`);
+
+    return await response.json();
+  } catch (error) {
+    throw new Error(`Failed to send encrypted data: ${error.message}`);
+  }
+};
+
+// ===== Exports =====
+export default {
+  decryptData,
+  validateJsonData,
+  isWebCryptoSupported,
+  isSessionRelatedError,
+  clearKeyCache,
+  fetchDecryptionKey,
+  sendEncryptedData,
+  encryptPayloadForGo,
+  encryptDataWithKey,
+};
+
+
+// /**
+//  * @file EncryptionKey.js
+//  * @description
+//  * Unified Encryption/Decryption module for frontend API requests.
+//  * - AES-GCM 256-bit encryption (Go-compatible)
+//  * - Enhanced dynamic decryption with retry, key cache, and validation helpers
+//  * - Includes session-aware error utilities
+//  *
+//  * @version 1.2.0 
+//  * @date 2025-12-26
+//  * @author Elakiya
+//  */
+
+// import Cookies from "js-cookie";
+// import { HostName } from "src/assets/host/Host";
+
+// // ===== Environment Variables =====
+// const LOGIN_KEY = import.meta.env.VITE_LOGIN_KEY; // Key to decrypt the encryption key
+// const API_TOKEN = import.meta.env.VITE_API_TOKEN; // API authentication token
+
+// // Validate environment variables on module load
+// if (!LOGIN_KEY) {
+
+// }
+// if (!API_TOKEN) {
+
+// }
+
+// // ===== Constants =====
+// let staticEncryptionKey = null; // Will be fetched from API
+// let encryptionKeyFetchTime = null;
+// let dynamicDecryptionKey = null;
+// let keyFetchTime = null;
+// const KEY_CACHE_DURATION = 60 * 60 * 1000; // 1 hour
+// const MAX_RETRY_ATTEMPTS = 2;
+
+// // ===== Browser Support =====
+// export const isWebCryptoSupported = () => {
+//   return !!(window.crypto &amp;&amp; window.crypto.subtle);
+// };
+
+// // ===== Validation Helpers =====
+// export const validateJsonData = (data) => {
+//   // If decrypted result is a string → valid for OTP APIs
+//   if (typeof data === "string") return true;
+
+//   // If it's an object → valid
+//   if (data &amp;&amp; typeof data === "object") return true;
+
+//   return false;
+// };
+
+// // ===== Error Utilities =====
+// export const isSessionRelatedError = (error) => {
+//   if (!error) return false;
+//   return (
+//     error.isSessionRelated === true ||
+//     /token|session|expired|unauthorized/i.test(error.message || "")
+//   );
+// };
+
+// // ===== Utility Functions =====
+// function arrayBufferToBase64(buffer) {
+//   let binary = "";
+//   const bytes = new Uint8Array(buffer);
+//   for (let i = 0; i &lt; bytes.byteLength; i++)
+//     binary += String.fromCharCode(bytes[i]);
+//   return btoa(binary);
+// }
+
+// function base64ToArrayBuffer(base64) {
+//   const binaryString = atob(base64);
+//   const bytes = new Uint8Array(binaryString.length);
+//   for (let i = 0; i &lt; binaryString.length; i++)
+//     bytes[i] = binaryString.charCodeAt(i);
+//   return bytes.buffer;
+// }
+
+// const getAuthHeaders = async () => {
+//   const token = Cookies.get("HRToken");
+//   if (!token) {
+//     const error = new Error("No authentication token found");
+//     error.isSessionRelated = true;
+//     error.userMessage = "Your session has expired. Please log in again.";
+//     throw error;
+//   }
+//   return {
+//     "Content-Type": "application/json",
+//     Authorization: `Bearer ${token}`,
+//   };
+// };
+
+// // ===== Cache Handling =====
+// export const clearKeyCache = () => {
+//   dynamicDecryptionKey = null;
+//   keyFetchTime = null;
+
+// };
+
+// export const clearEncryptionKeyCache = () => {
+//   staticEncryptionKey = null;
+//   encryptionKeyFetchTime = null;
+
+// };
+
+// // ===== Decryption Core =====
+// export const decryptDataWithKey = async (encryptedData, keyString) => {
+//   try {
+//     if (!isWebCryptoSupported()) {
+//       throw new Error("Web Crypto API is not supported in this browser");
+//     }
+
+//     if (!encryptedData || typeof encryptedData !== "string") {
+//       const e = new Error("Invalid encrypted data format");
+//       e.userMessage = "Invalid or missing encrypted data.";
+//       e.isSessionRelated = false;
+//       throw e;
+//     }
+
+//     const normalizedKey =
+//       keyString.length === 32
+//         ? keyString
+//         : (keyString + "00000000000000000000000000000000").substring(0, 32);
+
+//     const key = await window.crypto.subtle.importKey(
+//       "raw",
+//       new TextEncoder().encode(normalizedKey),
+//       { name: "AES-GCM" },
+//       false,
+//       ["decrypt"]
+//     );
+
+//     const combined = new Uint8Array(base64ToArrayBuffer(encryptedData));
+//     if (combined.length &lt; 12) throw new Error("Ciphertext too short");
+
+//     const nonce = combined.slice(0, 12);
+//     const ciphertext = combined.slice(12);
+
+//     const decryptedBuffer = await window.crypto.subtle.decrypt(
+//       { name: "AES-GCM", iv: nonce },
+//       key,
+//       ciphertext
+//     );
+
+//     return new TextDecoder().decode(decryptedBuffer);
+//   } catch (error) {
+//     const wrapped = new Error(`Decryption failed: ${error.message}`);
+//     wrapped.isSessionRelated = true;
+//     wrapped.userMessage =
+//       "Unable to decrypt response. Your session might have expired.";
+//     wrapped.originalError = error;
+//     throw wrapped;
+//   }
+// };
+
+// // ===== Fetch Static Encryption Key from API =====
+// export const fetchStaticEncryptionKey = async (forceRefresh = false) => {
+//   if (
+//     !forceRefresh &amp;&amp;
+//     staticEncryptionKey &amp;&amp;
+//     encryptionKeyFetchTime &amp;&amp;
+//     Date.now() - encryptionKeyFetchTime &lt; KEY_CACHE_DURATION
+//   ) {
+//     return staticEncryptionKey;
+//   }
+
+//   try {
+//     const response = await fetch(`${HostName}/login`, {
+//       method: "POST",
+//       headers: {
+//         "Content-Type": "application/json",
+//       },
+//       body: JSON.stringify({
+//         key_code: "E_K_U",
+//         token: API_TOKEN,
+//       }),
+//     });
+
+//     if (!response.ok) {
+//       const e = new Error(`Failed to fetch encryption key: ${response.status}`);
+//       e.userMessage = "Unable to fetch encryption key from server.";
+//       throw e;
+//     }
+
+//     const result = await response.json();
+    
+//     if (result.status !== "success" || !result.value) {
+//       const e = new Error("Invalid encryption key response");
+//       e.userMessage = "Server did not return a valid encryption key.";
+//       throw e;
+//     }
+
+//     // Decrypt the encrypted key using LOGIN_KEY
+//     const decryptedKey = await decryptDataWithKey(result.value, LOGIN_KEY);
+
+//     staticEncryptionKey = decryptedKey.trim();
+//     encryptionKeyFetchTime = Date.now();
+    
+
+//     return staticEncryptionKey;
+//   } catch (error) {
+//     clearEncryptionKeyCache();
+//     if (!error.userMessage)
+//       error.userMessage = "Unable to fetch static encryption key.";
+//     throw error;
+//   }
+// };
+
+// // ===== Dynamic Key Fetch =====
+// export const fetchDecryptionKey = async (forceRefresh = false) => {
+//   if (
+//     !forceRefresh &amp;&amp;
+//     dynamicDecryptionKey &amp;&amp;
+//     keyFetchTime &amp;&amp;
+//     Date.now() - keyFetchTime &lt; KEY_CACHE_DURATION
+//   ) {
+//     return dynamicDecryptionKey;
+//   }
+
+//   try {
+//     const headers = await getAuthHeaders();
+//     const sessionId = Cookies.get("session_id");
+
+//     if (!sessionId) {
+//       const e = new Error("No session ID found");
+//       e.isSessionRelated = true;
+//       e.userMessage = "Session not found. Please log in again.";
+//       throw e;
+//     }
+
+//     // Fetch the static encryption key first
+//     const STATIC_ENCRYPTION_KEY = await fetchStaticEncryptionKey();
+
+//     const response = await fetch(`${HostName}/DatadecryptKey`, {
+//       method: "POST",
+//       headers,
+//       body: JSON.stringify({ token: API_TOKEN, session_id: sessionId }),
+//     });
+
+//     if (!response.ok) {
+//       const e = new Error(`Server error: ${response.status}`);
+//       e.isSessionRelated = [401, 403].includes(response.status);
+//       e.userMessage = e.isSessionRelated
+//         ? "Your session has expired. Please log in again."
+//         : "Unable to reach the server. Please try again.";
+//       throw e;
+//     }
+
+//     const encryptedResponse = await response.json();
+//     if (!encryptedResponse.Data) {
+//       const e = new Error("No key returned from server");
+//       e.userMessage = "Server did not return a valid key.";
+//       throw e;
+//     }
+
+//     const decrypted = await decryptDataWithKey(
+//       encryptedResponse.Data,
+//       STATIC_ENCRYPTION_KEY
+//     );
+
+//     const parsed = JSON.parse(decrypted);
+//     if (parsed.Status !== 200 || !parsed.Data?.Records?.[0]?.decryptkey) {
+//       const e = new Error("Invalid key structure received");
+//       e.userMessage = "Invalid key structure. Please retry.";
+//       throw e;
+//     }
+
+//     dynamicDecryptionKey = parsed.Data.Records[0].decryptkey;
+//     keyFetchTime = Date.now();
+//     return dynamicDecryptionKey;
+//   } catch (error) {
+//     clearKeyCache();
+//     if (!error.userMessage)
+//       error.userMessage = "Unable to fetch decryption key.";
+//     if (!("isSessionRelated" in error)) error.isSessionRelated = true;
+//     throw error;
+//   }
+// };
+
+// // ===== Enhanced Decrypt with Retry =====
+// export const decryptData = async (encryptedPayload, attempt = 1) => {
+//   try {
+//     if (!encryptedPayload || typeof encryptedPayload !== "string") {
+//       throw new Error("Invalid encrypted payload format");
+//     }
+
+//     const parts = encryptedPayload.split("||");
+//     if (parts.length !== 2) {
+//       const e = new Error("Malformed encrypted payload");
+//       e.userMessage = "Data format mismatch. Please retry.";
+//       throw e;
+//     }
+
+//     const [sessionId, encryptedPart] = parts;
+//     const key = await fetchDecryptionKey(attempt > 1);
+
+//     // Raw decrypted text
+//     const decryptedJSON = await decryptDataWithKey(encryptedPart, key);
+
+//     // Clean: Remove padding / null bytes
+//     let cleaned = decryptedJSON.trim().replace(/[\x00-\x1F\x7F]+$/g, "");
+
+//     let parsed;
+//     try {
+//       parsed = JSON.parse(cleaned);
+//     } catch (e) {
+//       // Not JSON → allow string responses (OTP APIs)
+//       return cleaned;
+//     }
+
+//     if (!validateJsonData(parsed)) {
+//       const e = new Error("Decrypted response is not valid JSON structure");
+//       e.userMessage = "Received unexpected data format from server.";
+//       throw e;
+//     }
+
+//     parsed.session_id = sessionId;
+//     return parsed;
+//   } catch (error) {
+//     if (error.isSessionRelated !== false &amp;&amp; attempt &lt; MAX_RETRY_ATTEMPTS) {
+//       clearKeyCache();
+//       return await decryptData(encryptedPayload, attempt + 1);
+//     }
+//     throw error;
+//   }
+// };
+
+// // ===== Encryption Logic =====
+// export const encryptDataWithKey = async (plainData, encryptionKey) => {
+//   try {
+//     const plainText =
+//       typeof plainData === "string" ? plainData : JSON.stringify(plainData);
+
+//     const keyString =
+//       encryptionKey.length === 32
+//         ? encryptionKey
+//         : (encryptionKey + "00000000000000000000000000000000").substring(0, 32);
+
+//     const key = await window.crypto.subtle.importKey(
+//       "raw",
+//       new TextEncoder().encode(keyString),
+//       { name: "AES-GCM" },
+//       false,
+//       ["encrypt"]
+//     );
+
+//     const nonce = window.crypto.getRandomValues(new Uint8Array(12));
+//     const encodedText = new TextEncoder().encode(plainText);
+//     const encryptedBuffer = await window.crypto.subtle.encrypt(
+//       { name: "AES-GCM", iv: nonce },
+//       key,
+//       encodedText
+//     );
+
+//     const combined = new Uint8Array(nonce.length + encryptedBuffer.byteLength);
+//     combined.set(nonce);
+//     combined.set(new Uint8Array(encryptedBuffer), nonce.length);
+
+//     return arrayBufferToBase64(combined.buffer);
+//   } catch (error) {
+//     throw new Error(`Encryption failed: ${error.message}`);
+//   }
+// };
+
+// export const encryptPayloadForGo = async (payload) => {
+//   try {
+//     const sessionId = payload.session_id || Cookies.get("session_id");
+//     if (!sessionId) throw new Error("session_id is required for encryption");
+
+//     const encryptionKey = await fetchDecryptionKey();
+//     const { session_id, ...cleanPayload } = payload;
+
+//     const encryptedData = await encryptDataWithKey(cleanPayload, encryptionKey);
+//     return `${sessionId}||${encryptedData}`;
+//   } catch (error) {
+//     throw new Error(`Failed to encrypt payload: ${error.message}`);
+//   }
+// };
+
+// // ===== Send Encrypted API Request =====
+// export const sendEncryptedData = async (
+//   endpoint,
+//   rawData,
+//   extraHeaders = {}
+// ) => {
+//   try {
+//     const encryptedPayload = await encryptPayloadForGo(rawData);
+
+//     const headers = {
+//       "Content-Type": "application/json",
+//       Authorization: `Bearer ${Cookies.get("HRToken")}`,
+//       ...extraHeaders,
+//     };
+
+//     const response = await fetch(`${HostName}${endpoint}`, {
+//       method: "POST",
+//       headers,
+//       body: JSON.stringify({ Data: encryptedPayload }),
+//     });
+
+//     if (!response.ok)
+//       throw new Error(`API request failed: ${response.statusText}`);
+
+//     return await response.json();
+//   } catch (error) {
+//     throw new Error(`Failed to send encrypted data: ${error.message}`);
+//   }
+// };
+
+// // ===== Exports =====
+// export default {
+//   decryptData,
+//   validateJsonData,
+//   isWebCryptoSupported,
+//   isSessionRelatedError,
+//   clearKeyCache,
+//   clearEncryptionKeyCache,
+//   fetchStaticEncryptionKey,
+//   fetchDecryptionKey,
+//   sendEncryptedData,
+//   encryptPayloadForGo,
+//   encryptDataWithKey,
+// };</code></pre>
+        </article>
+    </section>
+
+
+
+
+    
+    
+</div>
+
+<br class="clear">
+
+<footer>
+    Documentation generated by <a href="https://github.com/jsdoc3/jsdoc">JSDoc 4.0.4</a> on Wed Jan 28 2026 15:00:40 GMT+0530 (India Standard Time) using the <a href="https://github.com/clenemt/docdash">docdash</a> theme.
+</footer>
+
+<script>prettyPrint();</script>
+<script src="scripts/polyfill.js"></script>
+<script src="scripts/linenumber.js"></script>
+
+
+
+</body>
+</html>

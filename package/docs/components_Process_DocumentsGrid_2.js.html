@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="utf-8">
+    <title>components/Process/DocumentsGrid_2.js - Documentation</title>
+    
+    
+    <script src="scripts/prettify/prettify.js"></script>
+    <script src="scripts/prettify/lang-css.js"></script>
+    <!--[if lt IE 9]>
+      <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+    <link type="text/css" rel="stylesheet" href="styles/prettify.css">
+    <link type="text/css" rel="stylesheet" href="styles/jsdoc.css">
+    <script src="scripts/nav.js" defer></script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<input type="checkbox" id="nav-trigger" class="nav-trigger" />
+<label for="nav-trigger" class="navicon-button x">
+  <div class="navicon"></div>
+</label>
+
+<label for="nav-trigger" class="overlay"></label>
+
+<nav >
+    
+    
+    <h2><a href="index.html">Home</a></h2><h3>Modules</h3><ul><li><a href="module-AdditionalDetails.html">AdditionalDetails</a><ul class='methods'><li data-type='method'><a href="module-AdditionalDetails.html#~AdditionalDetails">AdditionalDetails</a></li><li data-type='method'><a href="module-AdditionalDetails.html#~GenericFileViewerModal">GenericFileViewerModal</a></li></ul></li><li><a href="module-ApprovalForm.html">ApprovalForm</a><ul class='methods'><li data-type='method'><a href="module-ApprovalForm.html#~ApprovalForm">ApprovalForm</a></li><li data-type='method'><a href="module-ApprovalForm.html#~GenericFileViewerModal">GenericFileViewerModal</a></li></ul></li><li><a href="module-ApproverSection.html">ApproverSection</a><ul class='methods'><li data-type='method'><a href="module-ApproverSection.html#~ApproverSection">ApproverSection</a></li><li data-type='method'><a href="module-ApproverSection.html#~ApproverSection">ApproverSection</a></li></ul></li><li></li><li><a href="module-AuthLogin.html">AuthLogin</a><ul class='methods'><li data-type='method'><a href="module-AuthLogin.html#~AuthLogin">AuthLogin</a></li><li data-type='method'><a href="module-AuthLogin.html#~cleanupSession">cleanupSession</a></li><li data-type='method'><a href="module-AuthLogin.html#~performAggressiveCleanup">performAggressiveCleanup</a></li></ul></li><li><a href="module-BlankLayout.html">BlankLayout</a><ul class='methods'><li data-type='method'><a href="module-BlankLayout.html#~BlankLayout">BlankLayout</a></li></ul></li><li><a href="module-CertificateDetails.html">CertificateDetails</a></li><li></li><li><a href="module-CityMaster.html">CityMaster</a></li><li><a href="module-CommentsHistory.html">CommentsHistory</a><ul class='methods'><li data-type='method'><a href="module-CommentsHistory.html#~CommentsHistory">CommentsHistory</a></li></ul></li><li><a href="module-CountryMaster.html">CountryMaster</a></li><li><a href="module-CustomTextField.html">CustomTextField</a></li><li><a href="module-Dashboard.html">Dashboard</a><ul class='methods'><li data-type='method'><a href="module-Dashboard.html#~Dashboard">Dashboard</a></li></ul></li><li><a href="module-DateWithNextDayConstraint.html">DateWithNextDayConstraint</a></li><li><a href="module-DependentSectionCard.html">DependentSectionCard</a><ul class='methods'><li data-type='method'><a href="module-DependentSectionCard.html#~DependentSectionCard">DependentSectionCard</a></li><li data-type='method'><a href="module-DependentSectionCard.html#~DependentSectionCard">DependentSectionCard</a></li></ul></li><li></li><li><a href="module-DocumentGrid.html">DocumentGrid</a><ul class='methods'><li data-type='method'><a href="module-DocumentGrid.html#~DocumentGrid">DocumentGrid</a></li><li data-type='method'><a href="module-DocumentGrid.html#~UploadAction">UploadAction</a></li><li data-type='method'><a href="module-DocumentGrid.html#~getEmpIdFromCookies">getEmpIdFromCookies</a></li><li data-type='method'><a href="module-DocumentGrid.html#~getFiles">getFiles</a></li><li data-type='method'><a href="module-DocumentGrid.html#~sortDocuments">sortDocuments</a></li><li data-type='method'><a href="module-DocumentGrid.html#~validate">validate</a></li><li data-type='method'><a href="module-DocumentGrid.html#~validateFile">validateFile</a></li></ul></li><li></li><li><a href="module-DocumentsDetails.html">DocumentsDetails</a><ul class='methods'><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~DocumentsDetails">DocumentsDetails</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li><li data-type='method'><a href="module-DocumentsDetails.html#~useResponsive">useResponsive</a></li></ul></li><li></li><li></li><li><a href="module-EmployeeEfileDataHandlers.html">EmployeeEfileDataHandlers</a><ul class='methods'><li data-type='method'><a href="module-EmployeeEfileDataHandlers.html#~EmployeeEfile">EmployeeEfile</a></li><li data-type='method'><a href="module-EmployeeEfileDataHandlers.html#~EmployeeEfile">EmployeeEfile</a></li></ul></li><li></li><li><a href="module-EmployeeEfilePopup.html">EmployeeEfilePopup</a><ul class='methods'><li data-type='method'><a href="module-EmployeeEfilePopup.html#~EmployeeEfilePopup">EmployeeEfilePopup</a></li></ul></li><li><a href="module-EmployeeVisitForm.html">EmployeeVisitForm</a><ul class='methods'><li data-type='method'><a href="module-EmployeeVisitForm.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~GenericFileViewerModal">GenericFileViewerModal</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~calculateDuration">calculateDuration</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~formatTimestamp">formatTimestamp</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~getToColumnHtml">getToColumnHtml</a></li><li data-type='method'><a href="module-EmployeeVisitForm.html#~stripNonEnglish">stripNonEnglish</a></li></ul></li><li><a href="module-Error.html">Error</a><ul class='methods'><li data-type='method'><a href="module-Error.html#~Error">Error</a></li></ul></li><li><a href="module-Footer.html">Footer</a><ul class='methods'><li data-type='method'><a href="module-Footer.html#~Footer">Footer</a></li></ul></li><li><a href="module-FullLayout.html">FullLayout</a><ul class='methods'><li data-type='method'><a href="module-FullLayout.html#~FullLayout">FullLayout</a></li></ul></li><li><a href="module-GenericTableGrid.html">GenericTableGrid</a><ul class='methods'><li data-type='method'><a href="module-GenericTableGrid.html#~GenericTableGrid">GenericTableGrid</a></li></ul></li><li><a href="module-Header.html">Header</a><ul class='methods'><li data-type='method'><a href="module-Header.html#~Header">Header</a></li></ul></li><li><a href="module-HeaderData.html">HeaderData</a></li><li><a href="module-HeaderSection.html">HeaderSection</a></li><li></li><li><a href="module-Icons.html">Icons</a><ul class='methods'><li data-type='method'><a href="module-Icons.html#~Icons">Icons</a></li></ul></li><li><a href="module-LivePreviewDropdown.html">LivePreviewDropdown</a></li><li><a href="module-Logo.html">Logo</a><ul class='methods'><li data-type='method'><a href="module-Logo.html#~Logo">Logo</a></li></ul></li><li><a href="module-ModuleRights.html">ModuleRights</a><ul class='methods'><li data-type='method'><a href="module-ModuleRights.html#~callSaveAndUpdateAPI">callSaveAndUpdateAPI</a></li><li data-type='method'><a href="module-ModuleRights.html#~fetchMenus">fetchMenus</a></li><li data-type='method'><a href="module-ModuleRights.html#~fetchRoles">fetchRoles</a></li><li data-type='method'><a href="module-ModuleRights.html#~funSetTableByRole">funSetTableByRole</a></li><li data-type='method'><a href="module-ModuleRights.html#~funSetTableByRole">funSetTableByRole</a></li></ul></li><li><a href="module-MultiSearchableSelect.html">MultiSearchableSelect</a></li><li></li><li><a href="module-NOC.html">NOC</a><ul class='methods'><li data-type='method'><a href="module-NOC.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-NOC.html#~EmployeeVisitForm">EmployeeVisitForm</a></li><li data-type='method'><a href="module-NOC.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-NOC.html#~getCookie">getCookie</a></li></ul></li><li></li><li></li><li></li><li><a href="module-OfficeOrderCard.html">OfficeOrderCard</a><ul class='methods'><li data-type='method'><a href="module-OfficeOrderCard.html#~OfficeOrderCard">OfficeOrderCard</a></li><li data-type='method'><a href="module-OfficeOrderCard.html#~OfficeOrderPage">OfficeOrderPage</a></li></ul></li><li><a href="module-OfficeOrderPreview.html">OfficeOrderPreview</a><ul class='methods'><li data-type='method'><a href="module-OfficeOrderPreview.html#~OfficeOrderPreview">OfficeOrderPreview</a></li><li data-type='method'><a href="module-OfficeOrderPreview.html#~base64ToBlob">base64ToBlob</a></li></ul></li><li><a href="module-OtpVerification.html">OtpVerification</a><ul class='methods'><li data-type='method'><a href="module-OtpVerification.html#~OtpVerification">OtpVerification</a></li><li data-type='method'><a href="module-OtpVerification.html#~addTrustedDevice">addTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~checkTrustedDevice">checkTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~clearOtpInputs">clearOtpInputs</a></li><li data-type='method'><a href="module-OtpVerification.html#~focusInput">focusInput</a></li><li data-type='method'><a href="module-OtpVerification.html#~forcePageRefresh">forcePageRefresh</a></li><li data-type='method'><a href="module-OtpVerification.html#~formatDate">formatDate</a></li><li data-type='method'><a href="module-OtpVerification.html#~formatTime">formatTime</a></li><li data-type='method'><a href="module-OtpVerification.html#~generateDeviceFingerprint">generateDeviceFingerprint</a></li><li data-type='method'><a href="module-OtpVerification.html#~getAuthHeaders">getAuthHeaders</a></li><li data-type='method'><a href="module-OtpVerification.html#~getDeviceInfo">getDeviceInfo</a></li><li data-type='method'><a href="module-OtpVerification.html#~getUsername">getUsername</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleKeyDown">handleKeyDown</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleOtpChange">handleOtpChange</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleOtpSubmit">handleOtpSubmit</a></li><li data-type='method'><a href="module-OtpVerification.html#~handlePaste">handlePaste</a></li><li data-type='method'><a href="module-OtpVerification.html#~handleResendOtp">handleResendOtp</a></li><li data-type='method'><a href="module-OtpVerification.html#~registerCurrentTab">registerCurrentTab</a></li><li data-type='method'><a href="module-OtpVerification.html#~removeTrustedDevice">removeTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~skipOtpForTrustedDevice">skipOtpForTrustedDevice</a></li><li data-type='method'><a href="module-OtpVerification.html#~startOtpTimer">startOtpTimer</a></li></ul></li><li><a href="module-PageContainer.html">PageContainer</a><ul class='methods'><li data-type='method'><a href="module-PageContainer.html#~PageContainer">PageContainer</a></li></ul></li><li><a href="module-PurposeofVisit.html">PurposeofVisit</a></li><li><a href="module-QmsEsateApproval.html">QmsEsateApproval</a></li><li><a href="module-RemarksAndActions.html">RemarksAndActions</a><ul class='methods'><li data-type='method'><a href="module-RemarksAndActions.html#~RemarksAndActions">RemarksAndActions</a></li><li data-type='method'><a href="module-RemarksAndActions.html#~RemarksAndActions">RemarksAndActions</a></li></ul></li><li></li><li></li><li><a href="module-Router.html">Router</a><ul class='methods'><li data-type='method'><a href="module-Router.html#~DynamicComponent">DynamicComponent</a></li><li data-type='method'><a href="module-Router.html#~DynamicRouterProvider">DynamicRouterProvider</a></li><li data-type='method'><a href="module-Router.html#~RouteLoader">RouteLoader</a></li><li data-type='method'><a href="module-Router.html#~requireAuth">requireAuth</a></li></ul></li><li><a href="module-SaveandHold.html">SaveandHold</a><ul class='methods'><li data-type='method'><a href="module-SaveandHold.html#~GenericFileViewerModal">GenericFileViewerModal</a></li><li data-type='method'><a href="module-SaveandHold.html#~SaveandHold">SaveandHold</a></li><li data-type='method'><a href="module-SaveandHold.html#~calculateDuration">calculateDuration</a></li><li data-type='method'><a href="module-SaveandHold.html#~formatTimestamp">formatTimestamp</a></li><li data-type='method'><a href="module-SaveandHold.html#~getToColumnHtml">getToColumnHtml</a></li></ul></li><li><a href="module-Scrollbar.html">Scrollbar</a><ul class='methods'><li data-type='method'><a href="module-Scrollbar.html#~Scrollbar">Scrollbar</a></li></ul></li><li><a href="module-SearchableSelect.html">SearchableSelect</a></li><li><a href="module-Settings.html">Settings</a><ul class='methods'><li data-type='method'><a href="module-Settings.html#~Settings">Settings</a></li><li data-type='method'><a href="module-Settings.html#~decodeUserData">decodeUserData</a></li><li data-type='method'><a href="module-Settings.html#~getCookie">getCookie</a></li></ul></li><li><a href="module-Sidebar.html">Sidebar</a><ul class='methods'><li data-type='method'><a href="module-Sidebar.html#~Sidebar">Sidebar</a></li></ul></li><li><a href="module-SidebarItems.html">SidebarItems</a></li><li><a href="module-StateMaster.html">StateMaster</a></li><li><a href="module-TextEdit.html">TextEdit</a><ul class='methods'><li data-type='method'><a href="module-TextEdit.html#~TextEdit">TextEdit</a></li></ul></li><li><a href="module-Topbar;.html">Topbar;</a><ul class='methods'><li data-type='method'><a href="module-Topbar;.html#~Topbar">Topbar</a></li><li data-type='method'><a href="module-Topbar;.html#~getCookie">getCookie</a></li></ul></li><li><a href="module-UIComponents.html">UIComponents</a><ul class='methods'><li data-type='method'><a href="module-UIComponents.html#~DaysCell">DaysCell</a></li><li data-type='method'><a href="module-UIComponents.html#~OverdueBadge">OverdueBadge</a></li><li data-type='method'><a href="module-UIComponents.html#~PriorityIcon">PriorityIcon</a></li><li data-type='method'><a href="module-UIComponents.html#~ProfileAvatar">ProfileAvatar</a></li><li data-type='method'><a href="module-UIComponents.html#~ProgressBar">ProgressBar</a></li><li data-type='method'><a href="module-UIComponents.html#~SmartTooltip">SmartTooltip</a></li><li data-type='method'><a href="module-UIComponents.html#~getDaysAgo">getDaysAgo</a></li><li data-type='method'><a href="module-UIComponents.html#~getNumericDaysAgo">getNumericDaysAgo</a></li><li data-type='method'><a href="module-UIComponents.html#~getStatusColor">getStatusColor</a></li></ul></li><li><a href="module-components_Roadmap.html">components/Roadmap</a><ul class='methods'><li data-type='method'><a href="module-components_Roadmap.html#~Roadmap">Roadmap</a></li></ul></li><li><a href="module-src_components_UIShowcase.html">src/components/UIShowcase</a><ul class='methods'><li data-type='method'><a href="module-src_components_UIShowcase.html#~UIShowcase">UIShowcase</a></li></ul></li><li><a href="module-src_components_employeeEfile_employeeEfileData.html">src/components/employeeEfile/employeeEfileData</a></li><li></li><li><a href="module-src_components_ui.html">src/components/ui</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui.html#~AnimatedSlide">AnimatedSlide</a></li></ul></li><li></li><li></li><li><a href="module-src_components_ui_Alerts.html">src/components/ui/Alerts</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Alerts.html#~Alerts">Alerts</a></li></ul></li><li><a href="module-src_components_ui_Avatar.html">src/components/ui/Avatar</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Avatar.html#~Avatar">Avatar</a></li></ul></li><li><a href="module-src_components_ui_Badge.html">src/components/ui/Badge</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Badge.html#~Badge">Badge</a></li></ul></li><li><a href="module-src_components_ui_Button.html">src/components/ui/Button</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Button.html#~Button">Button</a></li><li data-type='method'><a href="module-src_components_ui_Button.html#~ButtonGroup">ButtonGroup</a></li><li data-type='method'><a href="module-src_components_ui_Button.html#~NavigationContainer">NavigationContainer</a></li></ul></li><li></li><li><a href="module-src_components_ui_Card.html">src/components/ui/Card</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Card.html#~Card">Card</a></li></ul></li><li><a href="module-src_components_ui_Checkbox.html">src/components/ui/Checkbox</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Checkbox.html#~Checkbox">Checkbox</a></li></ul></li><li><a href="module-src_components_ui_Checkboxes.html">src/components/ui/Checkboxes</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Checkboxes.html#~CommonCheckbox">CommonCheckbox</a></li></ul></li><li><a href="module-src_components_ui_DialogBox.html">src/components/ui/DialogBox</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_DialogBox.html#~DialogBox">DialogBox</a></li></ul></li><li><a href="module-src_components_ui_Input.html">src/components/ui/Input</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_Input.html#~Input">Input</a></li></ul></li><li><a href="module-src_components_ui_Pagination.html">src/components/ui/Pagination</a></li><li><a href="module-src_components_ui_PriorityIcon.html">src/components/ui/PriorityIcon</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_PriorityIcon.html#~PriorityIcon">PriorityIcon</a></li></ul></li><li><a href="module-src_components_ui_TextArea.html">src/components/ui/TextArea</a><ul class='methods'><li data-type='method'><a href="module-src_components_ui_TextArea.html#~TextArea">TextArea</a></li></ul></li><li><a href="module-src_hooks_useUserMonitor.html">src/hooks/useUserMonitor</a></li><li><a href="module-src_pages_Inbox_Inbox.html">src/pages/Inbox/Inbox</a></li><li><a href="module-src_services_EnhancedDynamicDecryption.html">src/services/EnhancedDynamicDecryption</a><ul class='methods'><li data-type='method'><a href="module-src_services_EnhancedDynamicDecryption.html#~base64ToArrayBuffer">base64ToArrayBuffer</a></li><li data-type='method'><a href="module-src_services_EnhancedDynamicDecryption.html#~getAuthHeaders">getAuthHeaders</a></li></ul></li><li><a href="module-src_utils_decrypt.html">src/utils/decrypt</a><ul class='methods'><li data-type='method'><a href="module-src_utils_decrypt.html#~base64ToArrayBuffer">base64ToArrayBuffer</a></li></ul></li><li><a href="module-src_views_Menus_EFile.html">src/views/Menus/EFile</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DetailItem">DetailItem</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DetailItem">DetailItem</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DocumentStatus">DocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~DocumentStatus">DocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~FileChip">FileChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~FileChip">FileChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~StatusChip">StatusChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~StatusChip">StatusChip</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~TableField">TableField</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~TableField">TableField</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getDocumentStatus">getDocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getDocumentStatus">getDocumentStatus</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInitials">getInitials</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInitials">getInitials</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInsuranceDisplay">getInsuranceDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getInsuranceDisplay">getInsuranceDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getLTCDisplay">getLTCDisplay</a></li><li data-type='method'><a href="module-src_views_Menus_EFile.html#~getLTCDisplay">getLTCDisplay</a></li></ul></li><li></li><li><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html">src/views/Menus/StaffAdditionalDetails/DependentDetails</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html#~DependentDetails">DependentDetails</a></li><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_DependentDetails.html#~useResponsive">useResponsive</a></li></ul></li><li><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html">src/views/Menus/StaffAdditionalDetails/ExperienceDetails</a><ul class='methods'><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html#~ExperienceDetails">ExperienceDetails</a></li><li data-type='method'><a href="module-src_views_Menus_StaffAdditionalDetails_ExperienceDetails.html#~useResponsive">useResponsive</a></li></ul></li><li><a href="module-src_views_OfficeOrder_OfficeOrderTable.html">src/views/OfficeOrder/OfficeOrderTable</a><ul class='methods'><li data-type='method'><a href="module-src_views_OfficeOrder_OfficeOrderTable.html#~OfficeOrderTable">OfficeOrderTable</a></li></ul></li><li><a href="module-src_views_authentication_auth_encryption.html">src/views/authentication/auth/encryption</a><ul class='methods'><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.authenticateUser">authenticateUser</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.decryptGCM">decryptGCM</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.encryptECB">encryptECB</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getDecryptKeyFromCookies">getDecryptKeyFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getSessionIdFromCookies">getSessionIdFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.getUserFromCookies">getUserFromCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.isUserAuthenticated">isUserAuthenticated</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#.logoutUser">logoutUser</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~deleteCookie">deleteCookie</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~generate256BitKey">generate256BitKey</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~getAuthHeaders">getAuthHeaders</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~getCookie">getCookie</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~insertSessionData">insertSessionData</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~saveUserToCookies">saveUserToCookies</a></li><li data-type='method'><a href="module-src_views_authentication_auth_encryption.html#~setCookie">setCookie</a></li></ul></li><li><a href="module-useTracker.html">useTracker</a></li></ul><h3>Global</h3><ul><li><a href="global.html#API_STATIC_TOKEN">API_STATIC_TOKEN</a></li><li><a href="global.html#ActivityTab">ActivityTab</a></li><li><a href="global.html#CommonDataTable">CommonDataTable</a></li><li><a href="global.html#DateInput">DateInput</a></li><li><a href="global.html#DatePicker">DatePicker</a></li><li><a href="global.html#DatePickerField">DatePickerField</a></li><li><a href="global.html#DateRangePicker">DateRangePicker</a></li><li><a href="global.html#DocumentUpload">DocumentUpload</a></li><li><a href="global.html#DocumentsMain">DocumentsMain</a></li><li><a href="global.html#DocumentsTab">DocumentsTab</a></li><li><a href="global.html#DropZone">DropZone</a></li><li><a href="global.html#EmojiRating">EmojiRating</a></li><li><a href="global.html#FancyCircularLoader">FancyCircularLoader</a></li><li><a href="global.html#FeedbackTab">FeedbackTab</a></li><li><a href="global.html#FileUpload">FileUpload</a></li><li><a href="global.html#ImageUpload">ImageUpload</a></li><li><a href="global.html#InlineDateRangePicker">InlineDateRangePicker</a></li><li><a href="global.html#LoaderWrapper">LoaderWrapper</a></li><li><a href="global.html#Login2">Login2</a></li><li><a href="global.html#MenuListProps">MenuListProps</a></li><li><a href="global.html#MultiFileUpload">MultiFileUpload</a></li><li><a href="global.html#MultiSearchableSelect">MultiSearchableSelect</a></li><li><a href="global.html#MultiSelect">MultiSelect</a></li><li><a href="global.html#OverviewTab">OverviewTab</a></li><li><a href="global.html#PDF_ENDPOINT">PDF_ENDPOINT</a></li><li><a href="global.html#PRIORITY_TO_API_ID">PRIORITY_TO_API_ID</a></li><li><a href="global.html#Preview">Preview</a></li><li><a href="global.html#Profile">Profile</a></li><li><a href="global.html#Ring">Ring</a></li><li><a href="global.html#RingA">RingA</a></li><li><a href="global.html#RingB">RingB</a></li><li><a href="global.html#RingC">RingC</a></li><li><a href="global.html#RingD">RingD</a></li><li><a href="global.html#STATUS_TO_API_ID">STATUS_TO_API_ID</a></li><li><a href="global.html#Svg">Svg</a></li><li><a href="global.html#TASK_DETAIL_ENDPOINT">TASK_DETAIL_ENDPOINT</a></li><li><a href="global.html#TASK_SUMMARY_ENDPOINT">TASK_SUMMARY_ENDPOINT</a></li><li><a href="global.html#TaskCards">TaskCards</a></li><li><a href="global.html#Tooltip">Tooltip</a></li><li><a href="global.html#anchorOrigin">anchorOrigin</a></li><li><a href="global.html#base64ToBlob">base64ToBlob</a></li><li><a href="global.html#baseCardStyles">baseCardStyles</a></li><li><a href="global.html#customRoleColors">customRoleColors</a></li><li><a href="global.html#documents">documents</a></li><li><a href="global.html#emojiMap">emojiMap</a></li><li><a href="global.html#executeEncryptedApiCall">executeEncryptedApiCall</a></li><li><a href="global.html#fetchPDFDocument">fetchPDFDocument</a></li><li><a href="global.html#fetchTaskDetails">fetchTaskDetails</a></li><li><a href="global.html#fetchTaskSummary">fetchTaskSummary</a></li><li><a href="global.html#getAuthHeaders">getAuthHeaders</a></li><li><a href="global.html#getContentAnchorEl">getContentAnchorEl</a></li><li><a href="global.html#getEmployeeId">getEmployeeId</a></li><li><a href="global.html#getInitials">getInitials</a></li><li><a href="global.html#getSessionId">getSessionId</a></li><li><a href="global.html#handleChipDelete">handleChipDelete</a></li><li><a href="global.html#handleClearAll">handleClearAll</a></li><li><a href="global.html#mapApiTaskToTaskCard">mapApiTaskToTaskCard</a></li><li><a href="global.html#renderContent">renderContent</a></li><li><a href="global.html#renderSelectedCount">renderSelectedCount</a></li><li><a href="global.html#ringA">ringA</a></li><li><a href="global.html#ringB">ringB</a></li><li><a href="global.html#ringC">ringC</a></li><li><a href="global.html#ringD">ringD</a></li><li><a href="global.html#scrollbarStyles">scrollbarStyles</a></li><li><a href="global.html#selectedCount">selectedCount</a></li><li><a href="global.html#transformOrigin">transformOrigin</a></li><li><a href="global.html#useResponsive">useResponsive</a></li></ul>
+    
+</nav>
+
+<div id="main">
+    
+    <h1 class="page-title">components/Process/DocumentsGrid_2.js</h1>
+    
+
+    
+
+
+
+    
+    <section>
+        <article>
+            <pre class="prettyprint source linenums"><code>/**
+ * @file DocumentGrid.js
+ * @description
+ * React component for displaying managed document requirements.
+ * Updated to FETCH table data from API but DOES NOT perform the insert/upload operation.
+ * Upload logic is handled by the parent component.
+ * @module DocumentGrid
+ */
+
+import React, { useState, useRef, useEffect, useCallback, useImperativeHandle, forwardRef } from "react";
+import {
+  Stack,
+  Typography,
+  IconButton,
+  Box,
+  Chip,
+  Table,
+  TableBody,
+  TableCell,
+  TableContainer,
+  TableHead,
+  TableRow,
+  Paper,
+  LinearProgress,
+  Button,
+  Skeleton,
+  useMediaQuery,
+  Select,
+  MenuItem,
+  CircularProgress,
+  Dialog,
+  DialogTitle,
+  DialogContent,
+  Alert,
+} from "@mui/material";
+import {
+  Close as CloseIcon,
+  CloudUploadOutlined,
+  Add as AddIcon,
+  DescriptionOutlined,
+  InsertDriveFileOutlined,
+  Save as SaveIcon,
+  Cancel as CancelIcon,
+  DeleteForeverOutlined,
+  WarningAmberRounded,
+} from "@mui/icons-material";
+import TextSnippetOutlinedIcon from "@mui/icons-material/TextSnippetOutlined";
+import { useTheme, alpha, styled, keyframes } from "@mui/material/styles";
+import FeedbackAlert from "src/components/ui/Alert2";
+import {
+  decryptData,
+  validateJsonData,
+  encryptPayloadForGo,
+} from "src/components/Encryption/EncryptionKey";
+
+const API_URL = "https://wftest1.iitm.ac.in:5555/FetchDocdetails";
+const FILE_DOWNLOAD_API = "https://wftest1.iitm.ac.in:5555/FileDownload";
+
+// --- Helper Functions ---
+
+const sortDocuments = (docs) => {
+  return [...docs].sort((a, b) => {
+    if (a.isMandatory &amp;&amp; !b.isMandatory) return -1;
+    if (!a.isMandatory &amp;&amp; b.isMandatory) return 1;
+    return a.documentType.localeCompare(b.documentType);
+  });
+};
+
+const validateFile = (file, allowedTypesStr, maxSizeMB) => {
+  if (!file) return { valid: false, msg: "No file selected" };
+  const fileSizeMB = file.size / (1024 * 1024);
+  if (fileSizeMB > maxSizeMB) {
+    return { valid: false, msg: `File exceeds maximum size of ${maxSizeMB} MB` };
+  }
+  if (allowedTypesStr &amp;&amp; allowedTypesStr !== "*") {
+    const fileExt = file.name.split(".").pop().toLowerCase();
+    const allowed = allowedTypesStr.toLowerCase().split(",").map(t => t.trim().replace('.', ''));
+    const isImage = file.type.startsWith("image/");
+    if (allowed.includes("image") &amp;&amp; isImage) return { valid: true };
+
+    if (!allowed.includes(fileExt)) {
+      return { valid: false, msg: `Invalid file type. Allowed: ${allowedTypesStr}` };
+    }
+  }
+  return { valid: true };
+};
+
+// --- Styled Components ---
+
+const fadeInUp = keyframes`
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+`;
+
+const GlassCard = styled(Paper)(({ theme }) => ({
+  borderRadius: 16,
+  background: `linear-gradient(145deg, ${alpha(theme.palette.background.paper, 0.9)}, ${alpha(theme.palette.background.paper, 0.95)})`,
+  backdropFilter: "blur(10px)",
+  border: `1px solid ${alpha(theme.palette.divider, 0.1)}`,
+  boxShadow: `0 8px 32px 0 ${alpha(theme.palette.common.black, 0.08)}`,
+  overflow: "hidden",
+  transition: "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+  animation: `${fadeInUp} 0.6s ease-out`,
+}));
+
+const StyledTableHead = styled(TableHead)(({ theme }) => ({
+  background: `linear-gradient(135deg, ${alpha(theme.palette.primary.main, 0.03)}, ${alpha(theme.palette.primary.main, 0.08)})`,
+  "&amp; .MuiTableCell-root": {
+    color: theme.palette.text.primary,
+    fontWeight: 700,
+    fontSize: "0.75rem",
+    textTransform: "uppercase",
+    paddingTop: theme.spacing(2),
+    paddingBottom: theme.spacing(2),
+    borderBottom: "none",
+  },
+}));
+
+const StyledTableRow = styled(TableRow)(({ theme }) => ({
+  "&amp; .MuiTableCell-root": {
+    paddingTop: theme.spacing(2),
+    paddingBottom: theme.spacing(2),
+    fontSize: "0.875rem",
+    borderBottom: `1px solid ${alpha(theme.palette.divider, 0.05)}`,
+    verticalAlign: "middle",
+  },
+  "&amp;:hover": {
+    backgroundColor: alpha(theme.palette.primary.main, 0.02),
+  },
+}));
+
+const FileIconBox = styled(Box, {
+  shouldForwardProp: (prop) => prop !== "uploaded" &amp;&amp; prop !== "color"
+})(({ theme, color, uploaded }) => ({
+  width: 48, 
+  height: 48, 
+  borderRadius: 12, 
+  display: "flex", 
+  alignItems: "center", 
+  justifyContent: "center",
+  background: uploaded
+    ? `linear-gradient(135deg, ${alpha(color, 0.1)}, ${alpha(color, 0.2)})`
+    : `linear-gradient(135deg, ${alpha(theme.palette.action.active, 0.05)}, ${alpha(theme.palette.action.active, 0.1)})`,
+  color: uploaded ? color : theme.palette.action.active, 
+  position: "relative",
+}));
+
+const UploadZone = styled(Box, {
+  shouldForwardProp: (prop) => prop !== "isDragging" &amp;&amp; prop !== "hasFile" &amp;&amp; prop !== "compact",
+})(({ theme, isDragging, hasFile, color, compact }) => ({
+  border: `2px dashed ${isDragging ? color : hasFile ? alpha(color, 0.5) : alpha(theme.palette.divider, 0.3)}`,
+  borderRadius: 12,
+  background: isDragging ? `linear-gradient(135deg, ${alpha(color, 0.1)}, ${alpha(color, 0.2)})` : hasFile ? alpha(theme.palette.success.main, 0.02) : "transparent",
+  padding: compact ? theme.spacing(0.5) : theme.spacing(3),
+  textAlign: "center", cursor: hasFile ? "default" : "pointer", transition: "all 0.2s ease", position: "relative",
+  overflow: "hidden", display: "flex", alignItems: "center", justifyContent: "center", minHeight: compact ? 45 : "auto", width: "100%",
+  transform: isDragging ? "scale(1.02)" : "scale(1)",
+  "&amp;:hover": !hasFile &amp;&amp; { borderColor: color, background: alpha(color, 0.02) },
+}));
+
+const ActionButton = styled(IconButton)(({ theme }) => ({
+  transition: "all 0.2s ease",
+  "&amp;:hover": { transform: "scale(1.1)" },
+}));
+
+// --- Sub-Component: UploadAction ---
+const UploadAction = ({ onFileSelect, selectedFile, color, onError, compact = false, allowedTypes = "pdf", maxSizeMB = 5, disabled = false }) => {
+  const [uploading, setUploading] = useState(false);
+  const [isDragging, setIsDragging] = useState(false);
+  const inputRef = useRef(null);
+  const hasFile = !!selectedFile;
+  const fileName = selectedFile ? selectedFile.name : "";
+  const acceptString = allowedTypes ? allowedTypes.split(',').map(t => t.trim().startsWith('.') ? t : `.${t}`).join(',') : "*";
+
+  const handleFileSelect = (file) => {
+    if (disabled || !file) return;
+    setUploading(true);
+    const validation = validateFile(file, allowedTypes, maxSizeMB);
+    if (!validation.valid) { if (onError) onError(validation.msg); setUploading(false); return; }
+    setTimeout(() => { onFileSelect(file); setUploading(false); }, 600);
+  };
+
+  return (
+    &lt;UploadZone
+      onClick={() => { if (!disabled &amp;&amp; !hasFile) inputRef.current.click(); }}
+      onDragOver={(e) => { if(!disabled) { e.preventDefault(); setIsDragging(true); } }}
+      onDragLeave={(e) => { if(!disabled) { e.preventDefault(); setIsDragging(false); } }}
+      onDrop={(e) => { if(!disabled) { e.preventDefault(); setIsDragging(false); if(e.dataTransfer.files[0]) handleFileSelect(e.dataTransfer.files[0]); } }}
+      hasFile={hasFile} isDragging={isDragging} color={color} compact={compact}
+      sx={{ opacity: disabled ? 0.6 : 1, cursor: disabled ? 'not-allowed' : (hasFile ? 'default' : 'pointer'), "&amp;:hover": !disabled &amp;&amp; !hasFile &amp;&amp; { borderColor: color, background: alpha(color, 0.02) } }}
+    >
+      &lt;input ref={inputRef} type="file" hidden accept={acceptString} onChange={(e) => handleFileSelect(e.target.files[0])} disabled={disabled} />
+      {uploading &amp;&amp; &lt;LinearProgress sx={{ position: "absolute", top: 0, left: 0, right: 0, height: 3 }} />}
+      {hasFile ? (
+        &lt;Stack direction="row" alignItems="center" justifyContent="space-between" spacing={1} sx={{ width: "100%", px: 1 }}>
+          &lt;Stack direction="row" alignItems="center" spacing={1} sx={{ overflow: "hidden" }}>
+            &lt;InsertDriveFileOutlined sx={{ color: color, fontSize: 20 }} />
+            &lt;Box textAlign="left" sx={{ minWidth: 0, maxWidth: compact ? 100 : 200 }}>&lt;Typography variant="caption" fontWeight={700} noWrap display="block">{fileName}&lt;/Typography>&lt;/Box>
+          &lt;/Stack>
+          &lt;ActionButton size="small" onClick={(e) => { e.stopPropagation(); if(!disabled) { onFileSelect(null); if(inputRef.current) inputRef.current.value=""; } }} color="error" sx={{ p: 0.5 }} disabled={disabled}>&lt;CloseIcon fontSize="small" />&lt;/ActionButton>
+        &lt;/Stack>
+      ) : (
+        &lt;Stack spacing={1} alignItems="center" direction="row">
+          &lt;CloudUploadOutlined sx={{ fontSize: 24, color: isDragging ? color : alpha(color, 0.7) }} />
+          &lt;Typography variant="caption" fontWeight={700} color="text.secondary">{isDragging ? "Drop" : disabled ? "Read Only" : "Upload"}&lt;/Typography>
+        &lt;/Stack>
+      )}
+    &lt;/UploadZone>
+  );
+};
+
+// --- Main Component ---
+const DocumentGrid = forwardRef(({ color = "#1976d2", apiPayload, onSubmitStateChange }, ref) => {
+  const theme = useTheme();
+  const isMobile = useMediaQuery(theme.breakpoints.down("sm"));
+  const [loading, setLoading] = useState(true);
+  const [documents, setDocuments] = useState([]);
+  const [availableDocTypes, setAvailableDocTypes] = useState([]);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [previewOpen, setPreviewOpen] = useState(false);
+  const [previewData, setPreviewData] = useState({ url: null, type: null, name: "" });
+  const [isAdding, setIsAdding] = useState(false);
+  const [newDocName, setNewDocName] = useState(""); 
+  const [newDocFile, setNewDocFile] = useState(null);
+  const [selectedAvailableDoc, setSelectedAvailableDoc] = useState(null);
+  const [toast, setToast] = useState({ open: false, message: "", severity: "info" });
+
+  const showToast = useCallback((message, severity = "info") => setToast({ open: true, message, severity }), []);
+  const handleCloseToast = useCallback(() => setToast((prev) => ({ ...prev, open: false })), []);
+  
+  const pendingCount = documents.filter((d) => d.status === "pending").length;
+  const missingMandatoryDocs = documents.filter(d => d.isMandatory &amp;&amp; (d.status === "missing" || !d.file));
+  const isMissingMandatory = missingMandatoryDocs.length > 0;
+
+// Inside DocumentGrid.js
+
+useImperativeHandle(ref, () => ({
+    /**
+     * @method getFiles
+     * @description Returns the list of NEW files that need to be uploaded.
+     * The parent component will handle the actual API submission.
+     */
+    getFiles: () => {
+        // Filter only documents that have a rawFile (user selected) and are not already uploaded
+        return documents
+            .filter(doc => doc.rawFile &amp;&amp; doc.status === "pending")
+            .map(doc => ({
+                file: doc.rawFile,
+                documentType: doc.documentType,
+                isMandatory: doc.isMandatory
+            }));
+    },
+    
+    /**
+     * @method validate
+     * @description Checks if mandatory documents are present
+     */
+    validate: () => {
+        const missing = documents.filter(d => d.isMandatory &amp;&amp; (d.status === "missing" || (!d.file &amp;&amp; !d.filePath)));
+        return missing.length === 0;
+    },
+
+    // Optional: Keep these for UI consistency if needed
+    getDocumentsStatus: () => {
+        const pendingCount = documents.filter((d) => d.status === "pending").length;
+        const missingMandatory = documents.filter(d => d.isMandatory &amp;&amp; (d.status === "missing"));
+        return {
+            hasPendingDocuments: pendingCount > 0,
+            missingMandatory: missingMandatory.length,
+            isReadyForSubmit: missingMandatory.length === 0
+        };
+    }
+}), [documents]);
+
+  // --- Initial Data Fetch (Kept to populate the table) ---
+  useEffect(() => {
+    const controller = new AbortController();
+    const fetchDocuments = async () => {
+      if (!apiPayload) { setLoading(false); return; }
+      try {
+        setLoading(true);
+        const encryptedPayload = await encryptPayloadForGo(apiPayload);
+        const response = await fetch(API_URL, {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ Data: encryptedPayload }), signal: controller.signal,
+        });
+        if (!response.ok) throw new Error("API Error");
+        const encResp = await response.json();
+        const decResp = await decryptData(encResp?.Data);
+        const parsedData = validateJsonData(decResp) ? decResp : JSON.parse(decResp);
+        const records = parsedData.Data.Records || [];
+
+        if (!controller.signal.aborted) {
+          const tableDocs = [];
+          const dropdownDocs = [];
+          records.forEach((r, index) => {
+            const hasFile = r.document_name &amp;&amp; r.document_path;
+            const isMandatory = r.is_mandatory === 1;
+            const docRW = r.document_read_write; 
+            if (hasFile || isMandatory) {
+                tableDocs.push({
+                    id: `doc-${index}-${Date.now()}`,
+                    documentType: r.doc_type,
+                    file: hasFile ? { name: r.document_name } : null,
+                    rawFile: null, 
+                    filePath: hasFile ? r.document_path : null,
+                    uploadDate: hasFile ? new Date().toLocaleDateString("en-GB") : null,
+                    status: hasFile ? "uploaded" : "missing",
+                    isMandatory: isMandatory,
+                    documentReadWrite: docRW,
+                    fileNameFormat: r.file_name_format,
+                    isPhoto: r.allowed_file_types?.includes("image") || false,
+                    allowedFileTypes: r.allowed_file_types,
+                    maxSizeMB: r.doc_size_mb || 5
+                });
+            } else if (docRW === 2) { 
+                dropdownDocs.push({
+                    doc_type: r.doc_type,
+                    is_mandatory: r.is_mandatory,
+                    file_name_format: r.file_name_format,
+                    isPhoto: r.allowed_file_types?.includes("image") || false,
+                    allowed_file_types: r.allowed_file_types,
+                    doc_size_mb: r.doc_size_mb || 5
+                });
+            }
+          });
+          setDocuments(sortDocuments(tableDocs));
+          setAvailableDocTypes(dropdownDocs);
+        }
+      } catch (err) { if (err.name !== "AbortError") console.error("Fetch Doc Error:", err); } 
+      finally { if (!controller.signal.aborted) setLoading(false); }
+    };
+    fetchDocuments();
+    return () => controller.abort();
+  }, [JSON.stringify(apiPayload)]); 
+
+  // --- UI Handlers ---
+  const handlePreview = async (doc) => {
+    if (doc.rawFile instanceof File) {
+      setPreviewData({ url: URL.createObjectURL(doc.rawFile), type: doc.documentType, name: doc.rawFile.name });
+      setPreviewOpen(true); return;
+    }
+    if (!apiPayload || !doc.filePath) return;
+    try {
+      const directoryPath = doc.filePath.replace(`/${doc.file.name}`, '');
+      const downloadPayload = { "token": "HRFGVJISOVp1fncC", "P_id": apiPayload.P_id, "file_name": doc.file.name, "file_path": directoryPath };
+      const encryptedPayload = await encryptPayloadForGo(downloadPayload);
+      const response = await fetch(FILE_DOWNLOAD_API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ Data: encryptedPayload }) });
+      if (!response.ok) throw new Error("Download failed");
+      const blob = await response.blob();
+      setPreviewData({ url: URL.createObjectURL(blob), type: doc.documentType, name: doc.file.name });
+      setPreviewOpen(true);
+    } catch (err) { showToast(err.message, "error"); }
+  };
+  
+  const handleClosePreview = () => { setPreviewOpen(false); if (previewData.url) URL.revokeObjectURL(previewData.url); setPreviewData({ url: null, type: null, name: "" }); };
+  const handleAddRow = () => { setIsAdding(true); setNewDocName(""); setNewDocFile(null); setSelectedAvailableDoc(null); };
+  const handleCancelAdd = () => { setIsAdding(false); setNewDocName(""); setNewDocFile(null); setSelectedAvailableDoc(null); };
+  
+  const handleCategoryChange = (e) => {
+      const val = e.target.value;
+      if (val === "Other") { setNewDocName("Other"); setSelectedAvailableDoc({ doc_type: "Other", file_name_format: "others_&lt;employee_id>", is_mandatory: 0, document_read_write: 2, isPhoto: false, allowed_file_types: "pdf", doc_size_mb: 5 }); }
+      else { const obj = availableDocTypes.find(d => d.doc_type === val); setNewDocName(val); setSelectedAvailableDoc(obj); setNewDocFile(null); }
+  };
+
+  const handleSaveNewDoc = () => {
+      if (!newDocName.trim() || !newDocFile) return;
+      const newDoc = {
+        id: Date.now(),
+        documentType: newDocName === "Other" ? "Others" : newDocName,
+        file: newDocFile, rawFile: newDocFile, uploadDate: new Date().toLocaleDateString("en-GB"), status: "pending", filePath: null,
+        isMandatory: selectedAvailableDoc?.is_mandatory === 1, documentReadWrite: 2, fileNameFormat: selectedAvailableDoc?.file_name_format,
+        isPhoto: selectedAvailableDoc?.isPhoto, allowedFileTypes: selectedAvailableDoc?.allowed_file_types, maxSizeMB: selectedAvailableDoc?.doc_size_mb
+      };
+      setDocuments(sortDocuments([...documents, newDoc]));
+      if (newDocName !== "Other") setAvailableDocTypes(prev => prev.filter(d => d.doc_type !== newDocName));
+      handleCancelAdd();
+  };
+
+  const handleRemoveRow = (rowId) => {
+    const docToRemove = documents.find(d => d.id === rowId);
+    if(docToRemove?.documentReadWrite === 1) return;
+    if (window.confirm("Remove this document?")) {
+        setDocuments(documents.filter((d) => d.id !== rowId));
+        if (docToRemove &amp;&amp; docToRemove.documentType !== "Others") {
+            const restored = { doc_type: docToRemove.documentType, is_mandatory: docToRemove.isMandatory?1:0, file_name_format: docToRemove.fileNameFormat, isPhoto: docToRemove.isPhoto, allowed_file_types: docToRemove.allowedFileTypes, doc_size_mb: docToRemove.maxSizeMB };
+            setAvailableDocTypes(prev => [...prev, restored].sort((a,b)=>a.doc_type.localeCompare(b.doc_type)));
+        }
+    }
+  };
+
+  // const handleDirectUpload = useCallback((file, rowData) => {
+  //   if (rowData.documentReadWrite === 1) return;
+  //   if (!file) return;
+  //   // Just update local state, DO NOT UPLOAD to server
+  //   setTimeout(() => {
+  //       setDocuments(docs => sortDocuments(docs.map(doc => {
+  //           if (doc.id === rowData.id) return { ...doc, file: { name: file.name }, rawFile: file, status: "pending", uploadDate: new Date().toLocaleDateString("en-GB") };
+  //           return doc;
+  //       })));
+  //   }, 600);
+  // }, []);
+
+
+  const handleDirectUpload = useCallback((file, rowData) => {
+  if (rowData.documentReadWrite === 1) return;
+
+  setDocuments(docs =>
+    sortDocuments(
+      docs.map(doc => {
+        if (doc.id !== rowData.id) return doc;
+
+        // ✅ REMOVE FILE
+        if (!file) {
+          return {
+            ...doc,
+            file: null,
+            rawFile: null,
+            status: doc.isMandatory ? "missing" : "missing",
+            uploadDate: null,
+          };
+        }
+
+        // ✅ ADD / REPLACE FILE
+        return {
+          ...doc,
+          file: { name: file.name },
+          rawFile: file,
+          status: "pending",
+          uploadDate: new Date().toLocaleDateString("en-GB"),
+        };
+      })
+    )
+  );
+}, []);
+
+
+  if (loading) return &lt;Box sx={{ p: 4 }}>&lt;Skeleton variant="rectangular" height={200} />&lt;/Box>;
+
+  return (
+    &lt;Box sx={{ width: "100%", p: isMobile ? 2 : 4, minHeight: "auto" }}>
+      &lt;FeedbackAlert open={toast.open} message={toast.message} severity={toast.severity} onClose={handleCloseToast} />
+      &lt;Stack direction="row" justifyContent="space-between" alignItems="center" sx={{ mb: 2, mt: -3 }}>
+         &lt;h3 style={{ marginBottom: "16px", fontSize: "18px", fontWeight: "600", color: "#374151" }}>Documents&lt;/h3>
+        &lt;Button variant="contained" startIcon={&lt;AddIcon />} onClick={handleAddRow} disabled={isAdding || isSubmitting || availableDocTypes.length === 0} sx={{ background: `linear-gradient(135deg, ${color}, ${alpha(color, 0.8)})` }}>Add Document&lt;/Button>
+      &lt;/Stack>
+      {/* {isMissingMandatory &amp;&amp; !loading &amp;&amp; &lt;Box sx={{ mb: 2 }}>&lt;Alert severity="error" icon={&lt;WarningAmberRounded />}>Missing mandatory: &lt;b>{missingMandatoryDocs.map(d => d.documentType).join(", ")}&lt;/b>&lt;/Alert>&lt;/Box>} */}
+      
+      &lt;GlassCard>
+        &lt;TableContainer>
+          &lt;Table>
+            &lt;StyledTableHead>
+              &lt;TableRow>
+                &lt;TableCell width="30%">Document Name&lt;/TableCell>&lt;TableCell width="15%">Status&lt;/TableCell>&lt;TableCell width="25%">File Info&lt;/TableCell>&lt;TableCell width="30%">Actions&lt;/TableCell>
+              &lt;/TableRow>
+            &lt;/StyledTableHead>
+            &lt;TableBody>
+              {documents.length === 0 &amp;&amp; !isAdding ? &lt;TableRow>&lt;TableCell colSpan={4} align="center">&lt;Typography color="text.secondary" sx={{ py: 4 }}>No documents uploaded.&lt;/Typography>&lt;/TableCell>&lt;/TableRow> :
+                documents.map((row) => (
+                    &lt;StyledTableRow key={row.id}>
+                        &lt;TableCell>
+                            &lt;Stack direction="row" spacing={2} alignItems="center">
+                                &lt;FileIconBox color={color} uploaded={row.status !== "missing"}>&lt;DescriptionOutlined />&lt;/FileIconBox>
+                                &lt;Box>&lt;Typography variant="body2" fontWeight={700}>{row.documentType}{row.isMandatory &amp;&amp; &lt;Typography component="span" color="error">*&lt;/Typography>}&lt;/Typography>&lt;Typography variant="caption" color="text.secondary">Max: {row.maxSizeMB}MB&lt;/Typography>&lt;/Box>
+                            &lt;/Stack>
+                        &lt;/TableCell>
+                        &lt;TableCell>&lt;Chip label={row.status === "missing" ? "Required" : row.status === "uploaded" ? "Uploaded" : "Pending"} color={row.status === "uploaded" ? "success" : row.status === "missing" ? "error" : "info"} size="small" variant="outlined" />&lt;/TableCell>
+                        &lt;TableCell>{row.status !== "missing" &amp;&amp; &lt;Typography variant="body2">{row.file?.name}&lt;/Typography>}&lt;/TableCell>
+                        &lt;TableCell>&lt;Stack direction="row" spacing={1}>&lt;UploadAction selectedFile={row.file} color={color} compact onFileSelect={(f) => handleDirectUpload(f, row)} disabled={row.documentReadWrite === 1 || isSubmitting} />{row.status !== "missing" &amp;&amp; &lt;IconButton size="small" onClick={() => handlePreview(row)}>&lt;TextSnippetOutlinedIcon />&lt;/IconButton>}{!row.isMandatory &amp;&amp; row.documentReadWrite !== 1 &amp;&amp; &lt;IconButton size="small" onClick={() => handleRemoveRow(row.id)} disabled={isSubmitting}>&lt;DeleteForeverOutlined />&lt;/IconButton>}&lt;/Stack>&lt;/TableCell>
+                    &lt;/StyledTableRow>
+                ))
+              }
+              {isAdding &amp;&amp; &lt;StyledTableRow>&lt;TableCell colSpan={4}>&lt;Stack direction="row" spacing={2}>&lt;Select size="small" value={newDocName} onChange={handleCategoryChange} displayEmpty sx={{minWidth:200}}>&lt;MenuItem value="" disabled>Select&lt;/MenuItem>{availableDocTypes.map(d=>&lt;MenuItem key={d.doc_type} value={d.doc_type}>{d.doc_type}&lt;/MenuItem>)}&lt;MenuItem value="Other">Other&lt;/MenuItem>&lt;/Select>&lt;UploadAction selectedFile={newDocFile} color={color} compact onFileSelect={setNewDocFile} />&lt;IconButton color="success" onClick={handleSaveNewDoc}>&lt;SaveIcon />&lt;/IconButton>&lt;IconButton color="error" onClick={handleCancelAdd}>&lt;CancelIcon />&lt;/IconButton>&lt;/Stack>&lt;/TableCell>&lt;/StyledTableRow>}
+            &lt;/TableBody>
+          &lt;/Table>
+        &lt;/TableContainer>
+      &lt;/GlassCard>
+      &lt;Dialog open={previewOpen} onClose={handleClosePreview} 
+      // maxWidth="md" 
+       fullWidth
+  maxWidth={false}
+  PaperProps={{
+    sx: {
+      width: "60%",
+      maxWidth: "60%",
+      borderRadius: "10px",
+      
+    },
+  }}>
+        &lt;DialogTitle>&lt;Stack direction="row" justifyContent="space-between">&lt;h3>Preview&lt;/h3>
+&lt;Button
+  onClick={handleClosePreview}
+  startIcon={&lt;span style={{ fontSize: "16px", lineHeight: 1 }}>✕&lt;/span>}
+  sx={{
+    backgroundColor: "#ef4444",
+    color: "#fff",
+    height: "36px",
+    padding: "6px 14px",
+    borderRadius: "8px",
+    fontSize: "14px",
+    fontWeight: 500,
+    textTransform: "none",
+    minWidth: "auto",
+    marginTop: '10px',
+    boxShadow: "none",
+    "&amp;:hover": {
+      backgroundColor: "#dc2626",
+      boxShadow: "none",
+    },
+  }}
+>
+  Close
+&lt;/Button>
+
+          &lt;/Stack>
+          &lt;/DialogTitle>
+          &lt;DialogContent sx={{ p: 0, height: '80vh' }}>{previewData.url ? &lt;iframe src={previewData.url} style={{ width: '100%', height: '100%', border: 'none' }} title="preview" /> : &lt;CircularProgress />}&lt;/DialogContent>&lt;/Dialog>
+    &lt;/Box>
+  );
+});
+const sectionHeadingStyle = { marginBottom: "16px", fontSize: "18px", fontWeight: "600", color: "#374151" };
+export default DocumentGrid;</code></pre>
+        </article>
+    </section>
+
+
+
+
+    
+    
+</div>
+
+<br class="clear">
+
+<footer>
+    Documentation generated by <a href="https://github.com/jsdoc3/jsdoc">JSDoc 4.0.4</a> on Wed Jan 28 2026 15:00:40 GMT+0530 (India Standard Time) using the <a href="https://github.com/clenemt/docdash">docdash</a> theme.
+</footer>
+
+<script>prettyPrint();</script>
+<script src="scripts/polyfill.js"></script>
+<script src="scripts/linenumber.js"></script>
+
+
+
+</body>
+</html>
